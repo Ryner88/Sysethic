@@ -1,0 +1,18 @@
+test_duplicate_json_fields_rejected (__main__.Frames.test_duplicate_json_fields_rejected) ... ok
+test_existing_socket_identity_cannot_be_redefined (__main__.Frames.test_existing_socket_identity_cannot_be_redefined) ... ok
+test_non_root_socket_peer_rejected (__main__.Frames.test_non_root_socket_peer_rejected) ... ok
+test_operation_path_injection_rejected (__main__.Frames.test_operation_path_injection_rejected) ... ok
+test_plain_frame (__main__.Frames.test_plain_frame) ... ok
+test_real_readonly_descriptor_transfer (__main__.Frames.test_real_readonly_descriptor_transfer) ... ok
+test_received_fd_budget_failure_not_refunded (__main__.Frames.test_received_fd_budget_failure_not_refunded) ... ok
+test_startup_accounting_wrong_context_rejected (__main__.Frames.test_startup_accounting_wrong_context_rejected) ... ok
+test_startup_metadata_overflow_rejected_before_endpoint (__main__.Frames.test_startup_metadata_overflow_rejected_before_endpoint) ... ok
+test_truncated_packet_rejected (__main__.Frames.test_truncated_packet_rejected) ... ok
+test_two_descriptors_rejected (__main__.Frames.test_two_descriptors_rejected) ... ok
+test_unapproved_endpoint_permissions_rejected (__main__.Frames.test_unapproved_endpoint_permissions_rejected) ... ok
+test_unexpected_descriptor_rejected_and_closed (__main__.Frames.test_unexpected_descriptor_rejected_and_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.019s
+
+OK

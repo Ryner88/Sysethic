@@ -1,0 +1,18 @@
+{
+  "scope": "SYNTHETIC_CONTENT_REAL_PATH_SHAPE_NOT_PRODUCTION_VERIFICATION",
+  "status": "VERIFIED_NONATOMIC",
+  "records": 8191,
+  "data_only_links": 0,
+  "observed_since_monotonic": 53183.316626092,
+  "atomic_consistency": false,
+  "used": {
+    "content": 1358946,
+    "metadata": 119526462,
+    "directories": 1452,
+    "namespace": 17832,
+    "fds": 4,
+    "tracked": 16382,
+    "symlinks": 8
+  },
+  "peak_fds": 29
+}

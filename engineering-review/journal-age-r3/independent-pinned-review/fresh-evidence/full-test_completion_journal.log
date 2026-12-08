@@ -1,0 +1,36 @@
+test_changed_marker_content_rejected (__main__.Durable.test_changed_marker_content_rejected) ... ok
+test_close_releases_descriptors (__main__.Durable.test_close_releases_descriptors) ... ok
+test_complete_marker_anchor_verified (__main__.Durable.test_complete_marker_anchor_verified) ... ok
+test_complete_marker_cannot_precede_steps (__main__.Durable.test_complete_marker_cannot_precede_steps) ... ok
+test_concurrent_claim_rejected (__main__.Durable.test_concurrent_claim_rejected) ... ok
+test_directory_fsync_failure_rejects_acceptance (__main__.Durable.test_directory_fsync_failure_rejects_acceptance) ... ok
+test_directory_substitution_rejected (__main__.Durable.test_directory_substitution_rejected) ... ok
+test_duplicate_step_rejected (__main__.Durable.test_duplicate_step_rejected) ... ok
+test_duration_budget_failure_rejected (__main__.Durable.test_duration_budget_failure_rejected) ... ok
+test_exact_complete_hash_chain (__main__.Durable.test_exact_complete_hash_chain) ... ok
+test_fsync_failure_never_advances (__main__.Durable.test_fsync_failure_never_advances) ... ok
+test_marker_hardlink_rejected (__main__.Durable.test_marker_hardlink_rejected) ... ok
+test_marker_mutation_at_sync_rejected (__main__.Durable.test_marker_mutation_at_sync_rejected) ... ok
+test_marker_oversize_rejected (__main__.Durable.test_marker_oversize_rejected) ... ok
+test_marker_permissions_rejected (__main__.Durable.test_marker_permissions_rejected) ... ok
+test_marker_symlink_rejected (__main__.Durable.test_marker_symlink_rejected) ... ok
+test_metadata_budget_failure_rejected (__main__.Durable.test_metadata_budget_failure_rejected) ... ok
+test_namespace_mutation_at_sync_rejected (__main__.Durable.test_namespace_mutation_at_sync_rejected) ... ok
+test_operation_mismatch_before_guard (__main__.Durable.test_operation_mismatch_before_guard) ... ok
+test_out_of_order_rejected (__main__.Durable.test_out_of_order_rejected) ... ok
+test_parent_substitution_rejected (__main__.Durable.test_parent_substitution_rejected) ... ok
+test_parent_sync_failure_rejected (__main__.Durable.test_parent_sync_failure_rejected) ... ok
+test_post_rename_process_exit_requires_reader_sync (__main__.Durable.test_post_rename_process_exit_requires_reader_sync) ... ok
+test_record_fsync_failure_rejects_acceptance (__main__.Durable.test_record_fsync_failure_rejects_acceptance) ... ok
+test_rename_failure_preserves_pending (__main__.Durable.test_rename_failure_preserves_pending) ... ok
+test_report_substitution_rejected (__main__.Durable.test_report_substitution_rejected) ... ok
+test_restart_never_resumes (__main__.Durable.test_restart_never_resumes) ... ok
+test_symlink_operation_rejected (__main__.Durable.test_symlink_operation_rejected) ... ok
+test_truncated_marker_rejected (__main__.Durable.test_truncated_marker_rejected) ... ok
+test_uncertain_later_record_rejects_visible_marker (__main__.Durable.test_uncertain_later_record_rejects_visible_marker) ... ok
+test_verifier_syncs_records_and_both_directories (__main__.Durable.test_verifier_syncs_records_and_both_directories) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.873s
+
+OK

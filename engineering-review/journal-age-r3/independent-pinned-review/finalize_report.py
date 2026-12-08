@@ -1,0 +1,79 @@
+import pathlib,json,hashlib,re,datetime,shutil
+R=pathlib.Path(__file__).resolve().parent;C=R.parent/'candidate-journal-age-r3';sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+run=json.loads((R/'full-run-command.json').read_text());assert run['exit']==0
+summary=json.loads((R/'copy/evidence/full-regression-results.json').read_text());assert summary['all_suites_pass'] and summary['tests']==953 and len(summary['suites'])==33
+for row in summary['suites']:
+ raw=(R/'copy/evidence'/('full-'+row['suite']+'.log')).read_bytes();assert hashlib.sha256(raw).hexdigest()==row['log_sha256'];assert row['returncode']==0
+ assert not re.search(rb'(?:skipped|skips)=[1-9]|FAILED|\bERROR:',raw),row['suite']
+for row in json.loads((R/'copy/evidence/regression-summary.json').read_text()).values():assert row['returncode']==0
+helpers=json.loads((R/'copy/evidence/helpers-summary.json').read_text());assert helpers['skips']==helpers['failures']==helpers['errors']==0
+age=(R/'copy/evidence/full-helpers.log').read_text();assert 'test_real_age_public_recipient_encryption (tests.test_offhost_recovery.OffhostTests.test_real_age_public_recipient_encryption) ... ok' in age
+for line in (C/'SHA256SUMS').read_text().splitlines():
+ h,n=line.split(maxsplit=1);assert sha(C/n)==h
+assert sha(C/'SHA256SUMS')=='8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58'
+# Reauthenticate every immutable source-manifest entry in the executed copy.
+for row in json.loads((C/'SOURCE-MANIFEST.json').read_text())['files']:assert sha(R/'copy'/row['path'])==row['sha256'],row['path']
+result={'reviewer':'independent_r3_reviewer, delegated AI technical reviewer, separate from implementer, same VPS environment','cryptographic_signature':False,'decision':'APPROVE ATTESTATION r3 IMPLEMENTATION','decision_scope':'technical implementation only; operational gates remain HOLD','candidate_manifest':sha(C/'SHA256SUMS'),'archive_sha256':sha(R.parent/'candidate-journal-age-r3.tar.gz'),'source_manifest_sha256':sha(C/'SOURCE-MANIFEST.json'),'independent_full_suite':{'tests':953,'suites':33,'failures':0,'errors':0,'skips':0,'actual_privileged_execution':False,'actual_systemd_execution':False},'additional_recorded_own_probes':{'journal_observations':6,'attempt_rpc_assertions':9,'failures':0,'skips':0,'note':'Supplemental probes ran twice; final captured runs recorded in probe-commands.json; excluded from953 total.'},'historical_operator_root':{'passes':59,'skips':0,'independently_executed_by_this_reviewer':0,'manifest':'a2e292d4f17aaa5ea150d00a67c2d59d00aaa8168a06fc9a075252ae3fde3c72'},'pinned_age_assertion':'independently executed PASS; encryption only','production_operations':0,'b2_requests':0,'systemd_units_started':0,'root_staging_tested':False,'independent_actual_uid_gid_transition_tested':False,'preservation':'original candidate, archive, source entries reauthenticated unchanged; executed-copy source-manifest entries unchanged','remaining_gates':['Authenticate root-controlled staging','Separate authorized synthetic systemd/runtime rehearsal and independent runtime acceptance','Fresh production compatibility/preflight and exact attestation approval','Separate Gate1 capture and Gate2 transport approvals','Separate recovery/decryption/restore preparation and authorization'],'findings':[{'severity':'low','finding':'Journal enumeration materializes root-controlled directory entries before exact-set rejection; synchronous I/O can stall. Confirm runtime bounds/cancellation/storage separately; no control relaxation.'},{'severity':'informational','finding':'Metadata/lineage rechecks are bounded race detection, not atomic snapshot or defense against concurrent privileged ABA mutation.'},{'severity':'informational','finding':'No independent actual root/service UID transition executed. Functional fixture mapping is explicit;59 historical root passes are authenticated evidence only.'}],'completed_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+(R/'RESULT.json').write_text(json.dumps(result,indent=2)+'\n')
+report=f'''# Independent pinned-tool technical security review
+
+**Decision: APPROVE ATTESTATION r3 IMPLEMENTATION — technical implementation only. Gate 1 and Gate 2 remain HOLD.**
+
+Reviewer: independent_r3_reviewer, delegated AI technical reviewer, separate from implementer, same VPS environment. Executed as atlas UID/GID1000. This is an identified AI review, not a human/operator acceptance, cryptographic signature, independent host, or operational authorization.
+
+Exact candidate manifest: `{result['candidate_manifest']}`. Candidate archive: `{result['archive_sha256']}`. Source manifest: `{result['source_manifest_sha256']}`. Parent manifest970e65658c9c1b1314b5e76fcef084d880825667763be9542a0d2b3fbd1cefc4.
+
+Authentication independently verified all415 indexed files and exact416-file candidate namespace, all416 archive payloads,128 source-manifest entries, and19 declared before/after changes. An independently generated complete parent-to-r3 diff is retained, with focused source delta reviewed. The source index omits eight previously indexed paths: six unchanged files plus REPORT.json and startup-contract.json changed with declared before/after hashes; outer-manifest coverage remains exact (source-index-omissions.json). Generated entry bindings and deterministic build were exercised by the copied regression suite. Root-attempt observer, transport, helpers and finalizer source remain inherited byte identities. Original candidate/archive and executed-copy source-manifest entries were reauthenticated after execution.
+
+Pinned executables independently measured: `/usr/bin/python3.12` version3.12.3 SHA2566aadb2fdb67d93edade833a074619e6be6b060d25ef47b0cebb6f0aa952bd410; `/usr/bin/age` version1.1.1 SHA256529450dfeaf3055cb24d76789d0b1f5eb8cd23e03dc4add64f84776df1272b02. Both root-owned regular0755 files. See authentication.json for versions, metadata and exit codes.
+
+## Actual independent execution
+
+The authenticated candidate was copied exclusively under this review directory. The sealed original was never executed through its writing driver. `/usr/bin/python3.12 -I -S -B <review>/copy/run_all.py` completed33 suite groups,953 test executions, zero failures/errors/skips. Nested group results and log hashes were reconciled independently, including286 capture/attestation,306 baseline and65 helper executions. These counts overlap inherited assertions and do not represent953 unique security properties. Every fresh output and exit status is preserved in copy/evidence, full-run.stdout, full-run.stderr and full-run-command.json. The driver explicitly models root and manager observations where required.
+
+The formerly skipped installed-age assertion actually executed and passed in fresh full-helpers.log. This accepts this exact installed age1.1.1 for synthetic public-recipient encryption coverage only. No private age identity was created, no decrypt/recovery/restore was attempted, and no production data was encrypted.
+
+My separately authored probes (probes.py) used fresh synthetic journals rather than the author's reproduction script: valid controls accepted on r2/r3; replacing actual complete.json with {{}} was wrongly accepted by r2 and rejected by r3 (completion_marker_report_mismatch); reader fsync unavailable was wrongly accepted by r2 and rejected by r3 (OSError). Final recorded probe runs contain six observations. Own attempt_probe.py passed nine RPC/guard assertions: legacy/early/path/replay rejection, exact operation/auth/capture receipt binding, absent actual actor observation rejection, late symlink occupancy rejection, no attempt allocation and no FD leak. These supplemental probes ran twice; final structured commands/results are retained and excluded from953.
+
+ROOT_UID/GID policies were mapped only within disposable atlas-owned synthetic fixtures. This reproduces root-side logic and actor protocol behavior independently, **not actual root/service UID996 privilege transitions**. Independently executed test_attempt_generation additionally uses an atlas-inaccessible chmod000 synthetic attempt directory and confirms the generator does not traverse it, but it is not a root-owned0700 privilege proof. Historical exported root59 passes are authenticated separately (17-file handoff and nested8-file manifests plus six log digests/counts), not independently rerun and never added to953. Root staging and systemd runtime were not provisioned or tested.
+
+## Security assessment
+
+The r3 reader validates the actual marker rather than trusting the supplied report. It opens through no-follow directory descriptors; checks owner/mode/type/link-count and bounded size; compares metadata before/after read and against the pathname; validates exact namespace, operation, sequence/type, chain and report anchor; fsyncs all eight regular records plus operation and parent directories; and rechecks identities/namespace/lineage. Sync errors propagate. Journal publication uncertainty retains HOLD/pending state and forbids automatic adoption/retry. Fresh31-test journal execution includes file/directory/parent fsync failures, malformed/oversized/linked markers, namespace/content mutations and child process exit after rename. Process exit injection is not hardware power-loss testing.
+
+Inherited Guard requires the root policy, authenticated operation, authorization/capture digests, shared original budget and current context. It walks no-follow descriptors, enforces authoritative root0700 ownership, mount/lineage identity and exact operation leaf absence, and closes descriptors even when accounting fails. RPC has one phase argument, captured/preflight authorization and ordered single-use observations. The actor receives exact-schema bound non-authorizing receipts; root controller separately requires both observations before seal and rechecks after adoption and completion. No observation allocates an attempt. The unchanged v3 exclusive attempt allocation remains the eventual concurrency boundary.
+
+Inspected finalizer_launcher.wait requires loaded matching invocation, inactive successful Result/ExecMainStatus0/MainPID0, validated completion marker/chain and exact journal unit/PID/invocation binding. A visible marker alone does not authorize success or transport. This is source inspection plus synthetic coverage, not an observed systemd completion.
+
+Resource profiles remain reductions-only with finite counts and original deadlines; integer/type/finite-value validation prevents extending budgets. Root context checks and same-budget charging remain in Guard. Record reading is capped at1MiB each; eight records and a small descriptor working set bound normal content work. Conservative reservations and synthetic scale tests do not prove runtime memory/FD/time peaks.
+
+No new acceptance-blocking vulnerability was identified in this scope. Dot's specific missing independent pinned-tool execution condition is satisfied by this review's actual run. This decision approves the exact r3 implementation, not a runtime environment or production operation.
+
+## Residual findings and required operational gates
+
+- Low: both journal directory enumerations materialize all root-controlled entries before exact-set rejection. A record-byte cap does not independently bound directory work; synchronous filesystem I/O can stall. Separately authorized runtime qualification must confirm cancellation, timeout and storage behavior without weakening controls.
+- Informational: descriptor/namespace rechecks detect observed races but are not an atomic filesystem snapshot or a proof against concurrent privileged mutation/ABA. Negative attempt observations are not reservations.
+- Informational: independent actual root/service UID transition, authenticated root staging, PID1 provenance, sandbox properties, delivery/SCM_RIGHTS, runtime peaks, cancellation and cleanup remain untested here. Authenticated historical root evidence is useful but is not my independent privilege execution.
+
+Next gates remain authenticated root-controlled staging, separately authorized synthetic systemd rehearsal and independent runtime acceptance, fresh production compatibility/preflight, exact attestation creation approval, separate Gate1/Gate2 authorization, and separately authorized recovery/decryption/restore. Nothing in this report authorizes installation, service starts, capture, transport, scheduling or restore. No production DB, credentials, B2/network, production capture or restore was accessed.
+
+## Evidence and command provenance
+
+review.py contains authentication/copy/execution orchestration. provenance.py records source/delta authentication; independent-full.diff and source-delta.diff retain comparisons. verify_export.py and historical-root-authentication.json reconcile operator records. probe-commands.json contains exact recorded probe argv, cwd, environment and exit codes; stdout is probes-parent.json, probes-r3.json and attempt-probe.json, stderr in corresponding .stderr files. full-run-command.json records the exact full-driver execution and exit; full-run.stdout records each suite command outcome/hash/count, with underlying output in copy/evidence. All verification/probe scripts completed exit0. Read-only exploratory shell lookups of nonexistent AGENTS.md, capture_completion.py and completion_controller.py returned missing-file errors and were corrected to the actual gate1_completion.py; these are not security-test failures. One exploratory source-index check incorrectly assumed every omitted path was unchanged and asserted; the corrected eight-path comparison records six unchanged plus the two already-declared changed paths. This is a corrected reviewer diagnostic assumption, not a candidate failure. The final SHA256SUMS covers all retained review artifacts, including the authenticated source copy and fresh outputs.
+'''
+report=report.replace('All verification/probe scripts completed exit0.', 'All verification/probe scripts completed exit0.')
+report=report.replace('The final SHA256SUMS covers all retained review artifacts, including the authenticated source copy and fresh outputs.', 'The final SHA256SUMS covers the bounded publishable review packet. Disposable copy/ and tmp/ are explicitly excluded. Fresh outputs are copied into fresh-evidence/ and listed in EVIDENCE-INDEX.json; source copy provenance is authenticated above. Do not publish copy/ or tmp/.')
+(R/'REPORT.md').write_text(report)
+fresh=R/'fresh-evidence';fresh.mkdir(exist_ok=True)
+names={'full-regression-results.json','regression-summary.json','baseline-summary.json','helpers-summary.json','full-size-scale-result.json','scale-result.json'}
+names.update('full-'+row['suite']+'.log' for row in summary['suites'])
+names.update(k+'-regression.log' for k in json.loads((R/'copy/evidence/regression-summary.json').read_text()))
+for name in sorted(names):
+ source=R/'copy/evidence'/name
+ if source.exists():shutil.copyfile(source,fresh/name)
+index={'publish_scope':'all files in SHA256SUMS plus SHA256SUMS itself','excluded_disposable_directories':['copy/','tmp/'],'fresh_outputs':sorted(str(p.relative_to(R)) for p in fresh.iterdir()),'run_command':'full-run-command.json','probe_commands':'probe-commands.json','source_authentication':['authentication.json','provenance.json'],'historical_operator_only':'historical-root-authentication.json'}
+(R/'EVIDENCE-INDEX.json').write_text(json.dumps(index,indent=2)+'\n')
+manifest=[]
+for p in sorted(R.rglob('*')):
+ if p.is_file() and p!=R/'SHA256SUMS' and p.relative_to(R).parts[0] not in {'copy','tmp'}:manifest.append(sha(p)+'  '+str(p.relative_to(R))+'\n')
+(R/'SHA256SUMS').write_text(''.join(manifest));print(json.dumps({'decision':result['decision'],'manifest':sha(R/'SHA256SUMS'),'report_sha256':sha(R/'REPORT.md'),'result_sha256':sha(R/'RESULT.json'),'files':len(manifest)},indent=2))

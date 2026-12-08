@@ -1,0 +1,26 @@
+test_all_phases_and_adoption_rechecks (__main__.Attempts.test_all_phases_and_adoption_rechecks) ... ok
+test_budget_exhaustion_fails_closed (__main__.Attempts.test_budget_exhaustion_fails_closed) ... ok
+test_changed_root_identity_rejected (__main__.Attempts.test_changed_root_identity_rejected) ... ok
+test_context_revocation_rejected (__main__.Attempts.test_context_revocation_rejected) ... ok
+test_exact_operation_receipt_no_allocation (__main__.Attempts.test_exact_operation_receipt_no_allocation) ... ok
+test_existing_directory_rejected (__main__.Attempts.test_existing_directory_rejected) ... ok
+test_existing_regular_file_rejected (__main__.Attempts.test_existing_regular_file_rejected) ... ok
+test_failure_immediately_after_open_does_not_leak (__main__.Attempts.test_failure_immediately_after_open_does_not_leak) ... ok
+test_late_addition_rejected (__main__.Attempts.test_late_addition_rejected) ... ok
+test_legacy_rpc_cannot_observe_attempt (__main__.Attempts.test_legacy_rpc_cannot_observe_attempt) ... ok
+test_missing_actor_observations_rejected (__main__.Attempts.test_missing_actor_observations_rejected) ... ok
+test_mount_change_rejected (__main__.Attempts.test_mount_change_rejected) ... ok
+test_operation_mismatch_rejected (__main__.Attempts.test_operation_mismatch_rejected) ... ok
+test_out_of_order_phase_rejected (__main__.Attempts.test_out_of_order_phase_rejected) ... ok
+test_replaced_root_symlink_rejected (__main__.Attempts.test_replaced_root_symlink_rejected) ... ok
+test_replayed_actor_phase_rejected (__main__.Attempts.test_replayed_actor_phase_rejected) ... ok
+test_rpc_cannot_check_before_preflight (__main__.Attempts.test_rpc_cannot_check_before_preflight) ... ok
+test_rpc_cannot_supply_path (__main__.Attempts.test_rpc_cannot_supply_path) ... ok
+test_rpc_returns_only_root_backend_observation (__main__.Attempts.test_rpc_returns_only_root_backend_observation) ... ok
+test_symlink_not_followed (__main__.Attempts.test_symlink_not_followed) ... ok
+test_wrong_mode_rejected (__main__.Attempts.test_wrong_mode_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.057s
+
+OK

@@ -3,8 +3,8 @@
   "archive": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-journal-age-r3.tar.gz",
   "archive_sha256": "2cd177fd0c0a469e10d1ee33026f1e1e37bff5b50717ea3a64111e55e3b0a46c",
   "root_retest": "59_PASS_ZERO_SKIPS_AUTHENTICATED_EXPORTED",
-  "independent_reproduction": "PENDING_DOT",
-  "independent_acceptance": false,
+  "independent_reproduction": "COMPLETED_BY_SEPARATE_PINNED_TOOL_AI_REVIEWER",
+  "independent_acceptance": true,
   "gate_1": "HOLD",
   "gate_2": "HOLD",
   "root_evidence_manifest": "a2e292d4f17aaa5ea150d00a67c2d59d00aaa8168a06fc9a075252ae3fde3c72",
@@ -64,8 +64,17 @@
     "protected_artifacts_unchanged": true
   },
   "runtime_staging": "NOT_CHECKED_NO_R3_RUNTIME_STAGING_PROVISIONED_BY_THIS_TASK",
-  "independent_review_decision": "BLOCKED",
-  "independent_execution": "NOT_PERFORMED_PER_DOT_REPORT",
-  "systemd_rehearsal": "BLOCKED_DO_NOT_START",
-  "review_provenance": "user-supplied Dot review text; no detached signature supplied"
+  "independent_acceptance_scope": "technical implementation only; no operational or human acceptance",
+  "independent_reviewer": "independent_r3_reviewer, delegated AI technical reviewer, separate from implementer, same VPS environment",
+  "independent_review_decision": "APPROVE ATTESTATION r3 IMPLEMENTATION",
+  "independent_review_manifest": "aaf8c6dc6f8f9d49a5d6cc97ef7ec4edb93f18d2a24e2e892a3228c889c5c2a2",
+  "independent_review_archive_sha256": "edee7e300e43464e622b59c074152b592cf6932cb5ff3e7373ce211e0ee2590f",
+  "independent_tests": 953,
+  "independent_failures": 0,
+  "independent_skips": 0,
+  "independent_actual_root_transitions": 0,
+  "operational_acceptance": false,
+  "human_operator_acceptance": false,
+  "production_authorized": false,
+  "prior_dot_decision": "BLOCKED; preserved unchanged; no new Dot decision"
 }

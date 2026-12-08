@@ -1,0 +1,23 @@
+{
+  "candidate": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-journal-age-r3",
+  "fixture_policy": "root UID/GID mapped only to current fixture owner; not actual privilege transitions",
+  "results": [
+    {
+      "case": "valid",
+      "accepted": true,
+      "exception": null
+    },
+    {
+      "case": "marker_replaced",
+      "accepted": false,
+      "exception": "Stop",
+      "reason": "completion_marker_report_mismatch"
+    },
+    {
+      "case": "fsync_unavailable",
+      "accepted": false,
+      "exception": "OSError",
+      "reason": "independent reviewer injected sync unavailable"
+    }
+  ]
+}

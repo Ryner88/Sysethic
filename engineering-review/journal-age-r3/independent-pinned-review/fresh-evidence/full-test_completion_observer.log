@@ -1,0 +1,12 @@
+test_changed_invocation_prevents_copy (__main__.Observer.test_changed_invocation_prevents_copy) ... ok
+test_failed_unit_prevents_verification_copy (__main__.Observer.test_failed_unit_prevents_verification_copy) ... ok
+test_interrupted_verification_not_retried (__main__.Observer.test_interrupted_verification_not_retried) ... ok
+test_read_store_has_no_authority_issuing_methods (__main__.Observer.test_read_store_has_no_authority_issuing_methods) ... ok
+test_real_private_copy_and_supported_local_verify (__main__.Observer.test_real_private_copy_and_supported_local_verify) ... ok
+test_symlink_artifact_rejected_before_copy (__main__.Observer.test_symlink_artifact_rejected_before_copy) ... ok
+test_wrong_versions_rejected (__main__.Observer.test_wrong_versions_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 8.294s
+
+OK

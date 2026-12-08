@@ -1,0 +1,40 @@
+{
+  "identity": "independent_r3_reviewer, delegated AI technical reviewer, separate from implementer, same VPS environment",
+  "uid": 1000,
+  "gid": 1000,
+  "candidate": {
+    "manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+    "entries": 415,
+    "exact_namespace": true
+  },
+  "parent": {
+    "manifest": "970e65658c9c1b1314b5e76fcef084d880825667763be9542a0d2b3fbd1cefc4",
+    "entries": 355,
+    "exact_namespace": true
+  },
+  "root_export": {
+    "manifest": "a2e292d4f17aaa5ea150d00a67c2d59d00aaa8168a06fc9a075252ae3fde3c72",
+    "entries": 8,
+    "exact_namespace": true
+  },
+  "tools": {
+    "/usr/bin/python3.12": {
+      "sha256": "6aadb2fdb67d93edade833a074619e6be6b060d25ef47b0cebb6f0aa952bd410",
+      "version": "Python 3.12.3",
+      "stderr": "",
+      "exit": 0,
+      "uid": 0,
+      "mode": "0o100755"
+    },
+    "/usr/bin/age": {
+      "sha256": "529450dfeaf3055cb24d76789d0b1f5eb8cd23e03dc4add64f84776df1272b02",
+      "version": "1.1.1",
+      "stderr": "",
+      "exit": 0,
+      "uid": 0,
+      "mode": "0o100755"
+    }
+  },
+  "archive": "2cd177fd0c0a469e10d1ee33026f1e1e37bff5b50717ea3a64111e55e3b0a46c",
+  "archive_members_authenticated": 416
+}

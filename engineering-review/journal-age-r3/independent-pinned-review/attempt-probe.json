@@ -1,0 +1,16 @@
+{
+  "identity": "independent reviewer authored probe",
+  "fixture_policy": "UID/GID root constants mapped to atlas in synthetic fixture only; not an actual root or UID996 privilege test",
+  "passed_assertions": 9,
+  "checks": [
+    "actor before preflight",
+    "caller path forbidden",
+    "forged actor observations absent",
+    "receipt binds operation auth capture phase authority",
+    "replayed phase",
+    "late symlink occupied",
+    "no transport attempt allocated",
+    "no descriptor leaks",
+    "legacy RPC"
+  ]
+}

@@ -1,0 +1,7 @@
+test_complete_fragmented_frame (__main__.RPC.test_complete_fragmented_frame) ... ok
+test_slow_fragmentation_cannot_reset_deadline (__main__.RPC.test_slow_fragmentation_cannot_reset_deadline) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK

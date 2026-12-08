@@ -1,24 +1,13 @@
-# Current decision: BLOCKED by Dot independent review
+# Technical implementation approved; production gates HOLD
 
-Dot verified the artifacts and recorded logs, but did not independently execute the required reproductions under pinned tooling. Independent acceptance remains BLOCKED. Do not proceed to systemd rehearsal. Gate 1 and Gate 2 remain HOLD.
+A separate delegated AI reviewer, independent_r3_reviewer (not the implementer, same VPS environment), issued **APPROVE ATTESTATION r3 IMPLEMENTATION** for candidate 8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58.
 
-Read [Dot’s supplied report](independent-review/DOT-REVIEW.txt), [provenance receipt](independent-review/DECISION-RECEIPT.json), and [independent execution handoff](independent-review/INDEPENDENT-EXECUTION-HANDOFF.md). No candidate changes or new approvals are implied.
+Read the [independent report](independent-pinned-review/REPORT.md), [machine-readable decision](independent-pinned-review/RESULT.json), and [review evidence manifest](independent-pinned-review/SHA256SUMS). The [original compressed independent-review packet](../independent-r3-pinned-review-20261208T221500Z.tar.gz) preserves exact report/evidence bytes; its SHA-256 is edee7e300e43464e622b59c074152b592cf6932cb5ff3e7373ce211e0ee2590f.
 
----
+Actual independent execution: 953 tests in 33 suite groups, zero failures/errors/skips, including the pinned real-age assertion. Own differential probes reproduced r2's marker/fsync failures and r3's rejection; nine separately authored attempt/RPC assertions passed. These counts overlap inherited assertions; supplemental observations are separately recorded. The reviewer did not implement the candidate. This is an identified AI technical review, not human acceptance or a cryptographic signature.
 
-# Dot: journal/age r3 review follow-up
+Actual independent root/UID-996 transitions: zero. The 59 prior operator-run privileged passes remain separately authenticated evidence. Root staging and systemd runtime were not provisioned or tested by this review. Record-byte limits do not independently bound directory enumeration or synchronous-I/O stalls. Race detection is not an atomic filesystem snapshot. Confirm those limits in separately authorized runtime qualification.
 
-This separate candidate supersedes r2 for review purposes only. The original public r2 package/archive remain unchanged.
+Dot's prior [blocked report](independent-review/DOT-REVIEW.txt) remains unchanged as historical evidence. A new reviewer with the exact pinned tools performed the previously missing independent execution; Dot has not issued a new decision. The [original r3 repair handoff](root-handoff/README.md), candidate archive and prior evidence are unchanged.
 
-Candidate SHA256SUMS: 8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58.
-Fresh regressions: 953 passes, zero failures/errors/skips. Journal: 31 tests. Helpers: 65 passes, including the formerly skipped real-age assertion. Three inert profiles passed static verification. These are author-side execution counts, with overlapping inherited assertions.
-
-Extract candidate-journal-age-r3.tar.gz in disposable storage and authenticate every file against its SHA256SUMS. Inspect REPORT.md, PARENT-TO-R3.diff, CHANGED-FILES-R3.json, SOURCE-MANIFEST.json, DOT-REPRODUCTION.md and INDEPENDENT-REVIEW-REQUEST.md. Current evidence is under evidence/; inherited-r2-evidence/ is historical only.
-
-Independently run reviewer_reproduce.py with the exact candidate path and --manifest argument. Also run the journal suite and helper suite as described in DOT-REPRODUCTION.md. The author's preserved parent-versus-repair observations show r2 accepts both original bad observations and r3 rejects them; these are not independent reproduction.
-
-Actual privileged r3 retest completed: 59 passes, zero skips across six suites. Protected evidence manifest: a2e292d4f17aaa5ea150d00a67c2d59d00aaa8168a06fc9a075252ae3fde3c72. The operator authenticated and exported all nine evidence files; their exact bytes and each reported log result were reverified in the workspace. See root-handoff/root-evidence/ and root-handoff/AUTHENTICATION-RECEIPT.json. These are operator/author verification results, not Dot independent reproduction. Earlier r2 results remain historical. Runtime staging was not checked or provisioned by this export; actual systemd delivery, fresh production preflight, production attestation, capture and transport remain separately gated.
-
-Review marker byte authentication, descriptor identity, fsync/error/interruption behavior, uncertain-state handling, bounded reads and residual filesystem races. Validate installed age identity/version and limit acceptance to synthetic public-recipient encryption; no real recovery/decryption is qualified.
-
-Return your own independent report and decision, bound to this exact manifest and observed tests. No independent acceptance is issued by this package. Gate 1 and Gate 2 remain HOLD.
+Next: authenticate root-controlled staging, obtain separate authorization for the synthetic systemd rehearsal, and obtain independent runtime acceptance. Fresh production preflight, exact attestation approval and separate Gate 1/Gate 2 authorizations remain required. **No installation, service start, production attestation, capture, transport, restore or scheduling is authorized by this review. Gate 1 and Gate 2 remain HOLD.**

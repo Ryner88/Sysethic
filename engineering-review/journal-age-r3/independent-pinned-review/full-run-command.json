@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/usr/bin/python3.12",
+    "-I",
+    "-S",
+    "-B",
+    "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/independent-r3-pinned-review-20261208T221500Z/copy/run_all.py"
+  ],
+  "cwd": "/tmp",
+  "exit": 0,
+  "elapsed_seconds": 387.808393239975,
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "HOME": "/nonexistent",
+    "LANG": "C.UTF-8",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "TMPDIR": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/independent-r3-pinned-review-20261208T221500Z/tmp"
+  }
+}

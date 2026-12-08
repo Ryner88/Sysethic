@@ -1,0 +1,78 @@
+test_dns_length_limits_and_empty_ports_rejected (tests.test_offhost_recovery.B2EndpointTests.test_dns_length_limits_and_empty_ports_rejected) ... ok
+test_documented_backblaze_upload_hosts_and_existing_endpoints (tests.test_offhost_recovery.B2EndpointTests.test_documented_backblaze_upload_hosts_and_existing_endpoints) ... ok
+test_documented_upload_endpoint_reaches_upload_and_checks_acknowledgement (tests.test_offhost_recovery.B2EndpointTests.test_documented_upload_endpoint_reaches_upload_and_checks_acknowledgement) ... ok
+test_invalid_configuration_rejected_before_credentials_or_network (tests.test_offhost_recovery.B2EndpointTests.test_invalid_configuration_rejected_before_credentials_or_network) ... ok
+test_native_api_requires_exact_bucket_prefix_and_capabilities (tests.test_offhost_recovery.B2EndpointTests.test_native_api_requires_exact_bucket_prefix_and_capabilities) ... ok
+test_nested_destination_under_exact_authorized_prefix (tests.test_offhost_recovery.B2EndpointTests.test_nested_destination_under_exact_authorized_prefix) ... ok
+test_production_prefix_requires_matching_restricted_key (tests.test_offhost_recovery.B2EndpointTests.test_production_prefix_requires_matching_restricted_key) ... ok
+test_public_bucket_rejected (tests.test_offhost_recovery.B2EndpointTests.test_public_bucket_rejected) ... ok
+test_reconciliation_requires_separate_exact_read_only_scope (tests.test_offhost_recovery.B2EndpointTests.test_reconciliation_requires_separate_exact_read_only_scope) ... ok
+test_redirects_remain_rejected_even_to_trusted_hosts (tests.test_offhost_recovery.B2EndpointTests.test_redirects_remain_rejected_even_to_trusted_hosts) ... ok
+test_untrusted_network_endpoint_rejected (tests.test_offhost_recovery.B2EndpointTests.test_untrusted_network_endpoint_rejected) ... ok
+test_upload_acknowledgement_mismatch_rejected (tests.test_offhost_recovery.B2EndpointTests.test_upload_acknowledgement_mismatch_rejected) ... ok
+test_upload_endpoint_lookalikes_and_unsafe_urls_rejected (tests.test_offhost_recovery.B2EndpointTests.test_upload_endpoint_lookalikes_and_unsafe_urls_rejected) ... ok
+test_version_lookup_is_exact_and_incomplete_results_fail_closed (tests.test_offhost_recovery.B2EndpointTests.test_version_lookup_is_exact_and_incomplete_results_fail_closed) ... ok
+test_evidence_for_another_release_rejected (tests.test_offhost_recovery.OffhostTests.test_evidence_for_another_release_rejected) ... ok
+test_failed_decryption_removes_partial_plaintext (tests.test_offhost_recovery.OffhostTests.test_failed_decryption_removes_partial_plaintext) ... ok
+test_failed_encryption_has_no_published_package (tests.test_offhost_recovery.OffhostTests.test_failed_encryption_has_no_published_package) ... ok
+test_failed_upload_never_publishes_completion (tests.test_offhost_recovery.OffhostTests.test_failed_upload_never_publishes_completion) ... ok
+test_incomplete_readback_never_publishes_completion (tests.test_offhost_recovery.OffhostTests.test_incomplete_readback_never_publishes_completion) ... ok
+test_invalid_backup_rejected_even_with_matching_manifest_hash (tests.test_offhost_recovery.OffhostTests.test_invalid_backup_rejected_even_with_matching_manifest_hash) ... ok
+test_local_ciphertext_mismatch_prevents_network_calls (tests.test_offhost_recovery.OffhostTests.test_local_ciphertext_mismatch_prevents_network_calls) ... ok
+test_missing_recipient_rejected_before_encryption (tests.test_offhost_recovery.OffhostTests.test_missing_recipient_rejected_before_encryption) ... ok
+test_public_configuration_requires_trusted_permissions (tests.test_offhost_recovery.OffhostTests.test_public_configuration_requires_trusted_permissions) ... ok
+test_real_age_public_recipient_encryption (tests.test_offhost_recovery.OffhostTests.test_real_age_public_recipient_encryption) ... ok
+test_recovery_double_roundtrip_verifies_bundle_and_private_configuration (tests.test_offhost_recovery.OffhostTests.test_recovery_double_roundtrip_verifies_bundle_and_private_configuration) ... ok
+test_remote_mismatch_never_publishes_completion (tests.test_offhost_recovery.OffhostTests.test_remote_mismatch_never_publishes_completion) ... ok
+test_retrieval_checks_external_receipt_hash_and_cleans_failure (tests.test_offhost_recovery.OffhostTests.test_retrieval_checks_external_receipt_hash_and_cleans_failure) ... ok
+test_seal_permissions_and_metadata_hide_configuration_values (tests.test_offhost_recovery.OffhostTests.test_seal_permissions_and_metadata_hide_configuration_values) ... ok
+test_source_host_decryption_rejected_before_identity_read (tests.test_offhost_recovery.OffhostTests.test_source_host_decryption_rejected_before_identity_read) ... ok
+test_unsafe_and_incomplete_archives_fail_without_publication (tests.test_offhost_recovery.OffhostTests.test_unsafe_and_incomplete_archives_fail_without_publication) ... ok
+test_untrusted_manifest_rejected (tests.test_offhost_recovery.OffhostTests.test_untrusted_manifest_rejected) ... ok
+test_upload_completion_is_last_and_duplicate_upload_rejected (tests.test_offhost_recovery.OffhostTests.test_upload_completion_is_last_and_duplicate_upload_rejected) ... ok
+test_wrong_ciphertext_header_rejected (tests.test_offhost_recovery.OffhostTests.test_wrong_ciphertext_header_rejected) ... ok
+test_changed_source_or_destination_cannot_reuse_intent (tests.test_offhost_retry.UploadRetryTests.test_changed_source_or_destination_cannot_reuse_intent) ... ok
+test_concurrent_uploads_allow_at_most_one_active_operation (tests.test_offhost_retry.UploadRetryTests.test_concurrent_uploads_allow_at_most_one_active_operation) ... ok
+test_corrupt_intent_fails_closed_without_network_mutation (tests.test_offhost_retry.UploadRetryTests.test_corrupt_intent_fails_closed_without_network_mutation) ... ok
+test_crash_before_transmission_reuses_durable_prepared_intent (tests.test_offhost_retry.UploadRetryTests.test_crash_before_transmission_reuses_durable_prepared_intent) ... ok
+test_intent_and_marker_are_durable_before_each_transmission (tests.test_offhost_retry.UploadRetryTests.test_intent_and_marker_are_durable_before_each_transmission) ... ok
+test_legacy_package_is_preserved_and_requires_operator_reconciliation (tests.test_offhost_retry.UploadRetryTests.test_legacy_package_is_preserved_and_requires_operator_reconciliation) ... ok
+test_lookup_unavailable_blocks_recovery_and_retry (tests.test_offhost_retry.UploadRetryTests.test_lookup_unavailable_blocks_recovery_and_retry) ... ok
+test_marker_success_with_lost_ack_recovers_without_any_upload (tests.test_offhost_retry.UploadRetryTests.test_marker_success_with_lost_ack_recovers_without_any_upload) ... ok
+test_matching_ciphertext_reused_after_lost_ack_without_upload (tests.test_offhost_retry.UploadRetryTests.test_matching_ciphertext_reused_after_lost_ack_without_upload) ... ok
+test_mismatched_remote_object_rejected (tests.test_offhost_retry.UploadRetryTests.test_mismatched_remote_object_rejected) ... ok
+test_multiple_versions_rejected_even_with_identical_content (tests.test_offhost_retry.UploadRetryTests.test_multiple_versions_rejected_even_with_identical_content) ... ok
+test_process_crash_immediately_before_receipt_cannot_upload_again (tests.test_offhost_retry.UploadRetryTests.test_process_crash_immediately_before_receipt_cannot_upload_again) ... ok
+test_receipt_directory_sync_failure_leaves_complete_recoverable_receipt (tests.test_offhost_retry.UploadRetryTests.test_receipt_directory_sync_failure_leaves_complete_recoverable_receipt) ... ok
+test_uncertain_absence_never_authorizes_retransmission (tests.test_offhost_retry.UploadRetryTests.test_uncertain_absence_never_authorizes_retransmission) ... ok
+test_write_ahead_state_failure_prevents_transmission (tests.test_offhost_retry.UploadRetryTests.test_write_ahead_state_failure_prevents_transmission) ... ok
+test_archive_excludes_even_tracked_sensitive_paths (tests.test_recovery.RecoveryTests.test_archive_excludes_even_tracked_sensitive_paths) ... ok
+test_archive_symlink_rejected (tests.test_recovery.RecoveryTests.test_archive_symlink_rejected) ... ok
+test_bundle_symlink_rejected (tests.test_recovery.RecoveryTests.test_bundle_symlink_rejected) ... ok
+test_dirty_release_rejected (tests.test_recovery.RecoveryTests.test_dirty_release_rejected) ... ok
+test_failed_archive_sync_removes_staging (tests.test_recovery.RecoveryTests.test_failed_archive_sync_removes_staging) ... ok
+test_failed_schema_check_publishes_nothing (tests.test_recovery.RecoveryTests.test_failed_schema_check_publishes_nothing) ... ok
+test_manifest_traversal_rejected (tests.test_recovery.RecoveryTests.test_manifest_traversal_rejected) ... ok
+test_missing_source_not_created (tests.test_recovery.RecoveryTests.test_missing_source_not_created) ... ok
+test_permissive_backup_root_rejected (tests.test_recovery.RecoveryTests.test_permissive_backup_root_rejected) ... ok
+test_restore_test_checks_version_schema_auth_and_preserves_snapshot (tests.test_recovery.RecoveryTests.test_restore_test_checks_version_schema_auth_and_preserves_snapshot) ... ok
+test_snapshot_timeout_publishes_nothing (tests.test_recovery.RecoveryTests.test_snapshot_timeout_publishes_nothing) ... ok
+test_source_aliases_and_existing_destination_rejected (tests.test_recovery.RecoveryTests.test_source_aliases_and_existing_destination_rejected) ... ok
+test_storage_inside_deployment_rejected (tests.test_recovery.RecoveryTests.test_storage_inside_deployment_rejected) ... ok
+test_symlink_backup_root_rejected (tests.test_recovery.RecoveryTests.test_symlink_backup_root_rejected) ... ok
+test_symlink_source_rejected (tests.test_recovery.RecoveryTests.test_symlink_source_rejected) ... ok
+test_tampered_snapshot_rejected (tests.test_recovery.RecoveryTests.test_tampered_snapshot_rejected) ... ok
+test_wal_snapshot_includes_committed_not_uncommitted_data (tests.test_recovery.RecoveryTests.test_wal_snapshot_includes_committed_not_uncommitted_data) ... ok
+
+----------------------------------------------------------------------
+Ran 65 tests in 31.162s
+
+OK
+{"published": "20261208T225505Z-f37a409b", "commit": "7ec49ce42d9e9bb54341184832a0aa4086012cd0", "integrity": "ok", "application_health": "not_tested"}
+{"published": "20261208T225506Z-248b6b96", "commit": "90284cc61a2ae7e8a6cb9fc70292c97eacc654c3", "integrity": "ok", "application_health": "not_tested"}
+{"published": "20261208T225507Z-aca1c863", "commit": "93c40614a31b35949dd1cb35b01110e602c58cb8", "integrity": "ok", "application_health": "not_tested"}
+{"published": "20261208T225508Z-cfca08ab", "commit": "4ba260558601c1a3ce8f7a11dbce29f82dcf43d8", "integrity": "ok", "application_health": "not_tested"}
+{"verified_at": "2026-12-08T22:55:08.690598+00:00", "bundle": "20261208T225508Z-cfca08ab", "commit": "4ba260558601c1a3ce8f7a11dbce29f82dcf43d8", "integrity": "ok", "schema_preflight": "ok", "application_health": "ok", "application_version": "test-version", "unauthenticated_access": "denied", "schema_unchanged_after_startup": true, "runtime_matches_manifest": true, "schema_sha256": "2acc3bf7b947b8650be083425ddb5c5382995883f079311cf8b1a877d8a1fc00", "snapshot_sha256": "9728862d82e6382b5011dd55f3cabcec4730b6e3ba2ea52e2cafa6b97fd8fb5a", "release_sha256": "aa8435cd458fcd18d6152587edc48825fc409b0e3250344982775e9362855e1f", "scope": "startup-health-auth-guard; full workflows and config recovery not tested"}
+{"published": "20261208T225509Z-212a068a", "commit": "fa35d1fb144391b0e4bf588d74b819269695089e", "integrity": "ok", "application_health": "not_tested"}
+{"published": "20261208T225510Z-73c52945", "commit": "7ceb5ba145e42178550354cbd43be1d789dbeed6", "integrity": "ok", "application_health": "not_tested"}
+{"scope": "inherited tests executed against current candidate components", "tests": 65, "passes": 65, "failures": 0, "errors": 0, "skips": 0, "skip_reasons": []}

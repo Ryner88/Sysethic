@@ -1,0 +1,7 @@
+{
+  "scope": "authenticated historical operator records only, independently executed root tests: 0",
+  "handoff_manifest": "15c5df69ed4a691b7bd9a3e48c29fc83042295120efd7b451c94d1327d8108f5",
+  "files": 16,
+  "recorded_passes": 59,
+  "recorded_skips": 0
+}

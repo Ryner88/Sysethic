@@ -1,0 +1,50 @@
+[
+  {
+    "path": "BASELINE.json",
+    "unchanged": true,
+    "parent_sha256": "e9b7600bcdd0030b408a8244216542d1666f190eae8dcd1ce82647cc5f317adf",
+    "r3_sha256": "e9b7600bcdd0030b408a8244216542d1666f190eae8dcd1ce82647cc5f317adf"
+  },
+  {
+    "path": "REPAIR-PARENT.json",
+    "unchanged": true,
+    "parent_sha256": "dbeb8b7de89d6615e9837e4f458690a70b51878476bc059f908cc3e7b0b98cf6",
+    "r3_sha256": "dbeb8b7de89d6615e9837e4f458690a70b51878476bc059f908cc3e7b0b98cf6"
+  },
+  {
+    "path": "REPORT.json",
+    "unchanged": false,
+    "parent_sha256": "768c36396455ff37424d250783d43ad326634410a261531c42c87be788eabacf",
+    "r3_sha256": "83503b6488929aed37de7f736919d2dd71cac2cd8eac3abd6c70289fb2b74e29"
+  },
+  {
+    "path": "baseline-test-modules.json",
+    "unchanged": true,
+    "parent_sha256": "c0baa00dd5abdde7288c92aaad0872624f172c63f5ce4fb5cdab0bc64be3f827",
+    "r3_sha256": "c0baa00dd5abdde7288c92aaad0872624f172c63f5ce4fb5cdab0bc64be3f827"
+  },
+  {
+    "path": "component-hashes.json",
+    "unchanged": true,
+    "parent_sha256": "9bb9f8bc05d78d02f0d5580258ade98fe29ce7cdffc3d2ddf204e4e3d66fc95d",
+    "r3_sha256": "9bb9f8bc05d78d02f0d5580258ade98fe29ce7cdffc3d2ddf204e4e3d66fc95d"
+  },
+  {
+    "path": "operational/root-completion-diagnostic.py",
+    "unchanged": true,
+    "parent_sha256": "1757affd23b021823f55747f7c78c174d95cde9bffda6c0a970793b74fe8f45f",
+    "r3_sha256": "1757affd23b021823f55747f7c78c174d95cde9bffda6c0a970793b74fe8f45f"
+  },
+  {
+    "path": "operational/source-get-probe.py",
+    "unchanged": true,
+    "parent_sha256": "5be1fb2c604b6381d0178ae905231803e27c3c8a1c8bac120d4373e09d5310ce",
+    "r3_sha256": "5be1fb2c604b6381d0178ae905231803e27c3c8a1c8bac120d4373e09d5310ce"
+  },
+  {
+    "path": "startup-contract.json",
+    "unchanged": false,
+    "parent_sha256": "709cfcba42f9a74a4e0ab8356a4743e06fcff89b837a273589779844cdc2e735",
+    "r3_sha256": "05325b67c62d9969a343d15c11ea8d491ed85fea28364811faa7255fbb7f577c"
+  }
+]

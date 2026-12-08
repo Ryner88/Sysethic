@@ -1,0 +1,40 @@
+test_attestation_publication_is_not_capture (__main__.SessionTests.test_attestation_publication_is_not_capture) ... ok
+test_caller_boolean_pid_rejected (__main__.SessionTests.test_caller_boolean_pid_rejected) ... ok
+test_capture_scope_cannot_be_transport (__main__.SessionTests.test_capture_scope_cannot_be_transport) ... ok
+test_changed_attestation_rejected_before_backup (__main__.SessionTests.test_changed_attestation_rejected_before_backup) ... ok
+test_changed_source_attestation_invocation (__main__.SessionTests.test_changed_source_attestation_invocation) ... ok
+test_cross_operation_ticket (__main__.SessionTests.test_cross_operation_ticket) ... ok
+test_deployment_root_substitution (__main__.SessionTests.test_deployment_root_substitution) ... ok
+test_duplicate_phase_grant (__main__.SessionTests.test_duplicate_phase_grant) ... ok
+test_expired_ticket (__main__.SessionTests.test_expired_ticket) ... ok
+test_forged_cgroup_rejected (__main__.SessionTests.test_forged_cgroup_rejected) ... ok
+test_future_operation_clock_rejected (__main__.SessionTests.test_future_operation_clock_rejected) ... ok
+test_new_session_cannot_reset_budget (__main__.SessionTests.test_new_session_cannot_reset_budget) ... ok
+test_old_operation_clock_cannot_reset (__main__.SessionTests.test_old_operation_clock_cannot_reset) ... ok
+test_output_symlink_rejected_before_backup (__main__.SessionTests.test_output_symlink_rejected_before_backup) ... ok
+test_oversized_root_duration_rejected (__main__.SessionTests.test_oversized_root_duration_rejected) ... ok
+test_partitioned_global_envelope (__main__.SessionTests.test_partitioned_global_envelope) ... ok
+test_phase_grant_cross_operation (__main__.SessionTests.test_phase_grant_cross_operation) ... ok
+test_postcapture_verification_failure_retains_snapshot (__main__.SessionTests.test_postcapture_verification_failure_retains_snapshot) ... ok
+test_real_consumer_descriptor_phases_one_backup (__main__.SessionTests.test_real_consumer_descriptor_phases_one_backup) ... ok
+test_received_descriptor_budget_failure_closes_without_refund (__main__.SessionTests.test_received_descriptor_budget_failure_closes_without_refund) ... ok
+test_reduced_root_duration_inherited (__main__.SessionTests.test_reduced_root_duration_inherited) ... ok
+test_root_coordinator_not_available_to_actor (__main__.SessionTests.test_root_coordinator_not_available_to_actor) ... ok
+test_schema_substitution (__main__.SessionTests.test_schema_substitution) ... ok
+test_shared_metadata_exhaustion (__main__.SessionTests.test_shared_metadata_exhaustion) ... ok
+test_single_session_cannot_run_twice (__main__.SessionTests.test_single_session_cannot_run_twice) ... ok
+test_source_invocation_rejected_before_descriptor (__main__.SessionTests.test_source_invocation_rejected_before_descriptor) ... ok
+test_source_service_pid_changed (__main__.SessionTests.test_source_service_pid_changed) ... ok
+test_stale_source_binding (__main__.SessionTests.test_stale_source_binding) ... ok
+test_ticket_mutation_after_validation (__main__.SessionTests.test_ticket_mutation_after_validation) ... ok
+test_transport_authority_forbidden (__main__.SessionTests.test_transport_authority_forbidden) ... ok
+test_worker_cannot_take_root_metadata_reserve (__main__.SessionTests.test_worker_cannot_take_root_metadata_reserve) ... ok
+test_worker_identity_checked_before_consuming_descriptor (__main__.SessionTests.test_worker_identity_checked_before_consuming_descriptor) ... ok
+test_worker_inherits_older_root_start (__main__.SessionTests.test_worker_inherits_older_root_start) ... ok
+test_wrong_phase_descriptor_rejected (__main__.SessionTests.test_wrong_phase_descriptor_rejected) ... ok
+test_wrong_phase_nonce_rejected (__main__.SessionTests.test_wrong_phase_nonce_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 2.820s
+
+OK

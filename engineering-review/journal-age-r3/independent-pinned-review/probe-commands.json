@@ -1,0 +1,61 @@
+[
+  {
+    "name": "probes-parent",
+    "argv": [
+      "/usr/bin/python3.12",
+      "-I",
+      "-S",
+      "-B",
+      "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/independent-r3-pinned-review-20261208T221500Z/probes.py",
+      "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-attempt-guard-r2"
+    ],
+    "cwd": "/tmp",
+    "env": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/nonexistent",
+      "LANG": "C.UTF-8",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "TMPDIR": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/independent-r3-pinned-review-20261208T221500Z/tmp"
+    },
+    "exit": 0
+  },
+  {
+    "name": "probes-r3",
+    "argv": [
+      "/usr/bin/python3.12",
+      "-I",
+      "-S",
+      "-B",
+      "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/independent-r3-pinned-review-20261208T221500Z/probes.py",
+      "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-journal-age-r3"
+    ],
+    "cwd": "/tmp",
+    "env": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/nonexistent",
+      "LANG": "C.UTF-8",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "TMPDIR": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/independent-r3-pinned-review-20261208T221500Z/tmp"
+    },
+    "exit": 0
+  },
+  {
+    "name": "attempt-probe",
+    "argv": [
+      "/usr/bin/python3.12",
+      "-I",
+      "-S",
+      "-B",
+      "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/independent-r3-pinned-review-20261208T221500Z/attempt_probe.py"
+    ],
+    "cwd": "/tmp",
+    "env": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/nonexistent",
+      "LANG": "C.UTF-8",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "TMPDIR": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/independent-r3-pinned-review-20261208T221500Z/tmp"
+    },
+    "exit": 0
+  }
+]

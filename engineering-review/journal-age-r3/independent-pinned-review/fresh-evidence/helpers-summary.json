@@ -1,0 +1,9 @@
+{
+  "scope": "inherited tests executed against current candidate components",
+  "tests": 65,
+  "passes": 65,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "skip_reasons": []
+}

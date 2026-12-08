@@ -1,0 +1,17 @@
+test_all_28_exact_names_versions_order (__main__.Inventory.test_all_28_exact_names_versions_order) ... ok
+test_application_package_not_imported (__main__.Inventory.test_application_package_not_imported) ... ok
+test_cross_component_budget_exhaustion (__main__.Inventory.test_cross_component_budget_exhaustion) ... ok
+test_directory_budget_exhaustion (__main__.Inventory.test_directory_budget_exhaustion) ... ok
+test_fd_budget_exhaustion (__main__.Inventory.test_fd_budget_exhaustion) ... ok
+test_invalid_duplicate_distribution_rejected (__main__.Inventory.test_invalid_duplicate_distribution_rejected) ... ok
+test_metadata_symlink_rejected (__main__.Inventory.test_metadata_symlink_rejected) ... ok
+test_namespace_mutation_rejected (__main__.Inventory.test_namespace_mutation_rejected) ... ok
+test_original_functions_and_os_unchanged (__main__.Inventory.test_original_functions_and_os_unchanged) ... ok
+test_pth_code_not_executed (__main__.Inventory.test_pth_code_not_executed) ... ok
+test_scans_share_cumulative_accounting (__main__.Inventory.test_scans_share_cumulative_accounting) ... ok
+test_third_inventory_cannot_reset_context (__main__.Inventory.test_third_inventory_cannot_reset_context) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.135s
+
+OK

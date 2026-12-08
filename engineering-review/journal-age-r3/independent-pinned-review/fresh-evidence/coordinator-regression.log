@@ -1,0 +1,17 @@
+test_cross_attestation_before_claim (__main__.CoordinatorTests.test_cross_attestation_before_claim) ... ok
+test_duplicate_prepare_not_retried (__main__.CoordinatorTests.test_duplicate_prepare_not_retried) ... ok
+test_durable_capture_claim_and_phase_bindings (__main__.CoordinatorTests.test_durable_capture_claim_and_phase_bindings) ... ok
+test_existing_budget_reservation_cannot_reset (__main__.CoordinatorTests.test_existing_budget_reservation_cannot_reset) ... ok
+test_existing_consumed_capture_cannot_be_reused (__main__.CoordinatorTests.test_existing_consumed_capture_cannot_be_reused) ... ok
+test_manager_rejects_before_capture_claim (__main__.CoordinatorTests.test_manager_rejects_before_capture_claim) ... ok
+test_phase_caller_mismatch_before_claim (__main__.CoordinatorTests.test_phase_caller_mismatch_before_claim) ... ok
+test_phase_digest_mismatch_before_claim (__main__.CoordinatorTests.test_phase_digest_mismatch_before_claim) ... ok
+test_phase_scope_cannot_be_capture (__main__.CoordinatorTests.test_phase_scope_cannot_be_capture) ... ok
+test_postcapture_cannot_precede_preflight (__main__.CoordinatorTests.test_postcapture_cannot_precede_preflight) ... ok
+test_source_rejects_before_capture_claim (__main__.CoordinatorTests.test_source_rejects_before_capture_claim) ... ok
+test_unprepared_cannot_deliver (__main__.CoordinatorTests.test_unprepared_cannot_deliver) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.447s
+
+OK

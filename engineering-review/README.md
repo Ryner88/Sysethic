@@ -1,10 +1,7 @@
-# SysEthic independent review handoff
+# SysEthic review evidence
 
-Start with [Dot review instructions](dot-review-20261208/START-HERE.md).
+Current candidate: journal/age r3, manifest `8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58`.
 
-Candidate manifest: `970e65658c9c1b1314b5e76fcef084d880825667763be9542a0d2b3fbd1cefc4`.
-Packet manifest: `ac790de6db54297f1efaf20f635d38df5d1c06e26bae759219a02ffc08249073`.
+[Current scoped technical review and next gates](journal-age-r3/README.md). A separate AI reviewer independently ran953 tests, zero failures/skips, and approved technical implementation only. Actual independent root/UID transitions and systemd runtime remain untested. Root staging and all operational approvals remain separate. Gate1 and Gate2 remain HOLD.
 
-938 synthetic passes, one retained skip; 28 authenticated privileged passes. Independent acceptance is pending, root staging absent, systemd delivery unverified for this candidate. Gate 1 and Gate 2 remain HOLD.
-
-Files are preserved byte-for-byte. Git checkout modes do not establish root-controlled ownership or runtime installation.
+[Original Dot/r2 handoff](dot-review-20261208/START-HERE.md) and both original candidate archives are historical artifacts, preserved unchanged. Dot’s later r3 blocked review is retained under journal-age-r3/independent-review/. The newer reviewer’s report does not rewrite Dot’s decision or grant human/production authority.

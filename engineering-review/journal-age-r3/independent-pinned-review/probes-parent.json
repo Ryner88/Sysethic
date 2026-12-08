@@ -1,0 +1,21 @@
+{
+  "candidate": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-attempt-guard-r2",
+  "fixture_policy": "root UID/GID mapped only to current fixture owner; not actual privilege transitions",
+  "results": [
+    {
+      "case": "valid",
+      "accepted": true,
+      "exception": null
+    },
+    {
+      "case": "marker_replaced",
+      "accepted": true,
+      "exception": null
+    },
+    {
+      "case": "fsync_unavailable",
+      "accepted": true,
+      "exception": null
+    }
+  ]
+}

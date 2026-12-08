@@ -1,0 +1,40 @@
+test_any_real_subprocess_forbidden (__main__.ReleaseTests.test_any_real_subprocess_forbidden) ... ok
+test_attestation_substitution (__main__.ReleaseTests.test_attestation_substitution) ... ok
+test_borrowed_attestation_not_a_raw_string (__main__.ReleaseTests.test_borrowed_attestation_not_a_raw_string) ... ok
+test_callback_cannot_change_scope (__main__.ReleaseTests.test_callback_cannot_change_scope) ... ok
+test_current_uid_descriptor_does_not_imply_root (__main__.ReleaseTests.test_current_uid_descriptor_does_not_imply_root) ... ok
+test_file_above_old_16_mib_limit_streams (__main__.ReleaseTests.test_file_above_old_16_mib_limit_streams) ... ok
+test_git_metadata_not_read_or_executed (__main__.ReleaseTests.test_git_metadata_not_read_or_executed) ... ok
+test_helper_failure_poisons_budget (__main__.ReleaseTests.test_helper_failure_poisons_budget) ... ok
+test_helper_modules_restored_after_failure (__main__.ReleaseTests.test_helper_modules_restored_after_failure) ... ok
+test_incomplete_reference_receipt_rejected (__main__.ReleaseTests.test_incomplete_reference_receipt_rejected) ... ok
+test_missing_verifier_receipt_rejected (__main__.ReleaseTests.test_missing_verifier_receipt_rejected) ... ok
+test_mutated_tracked_file_stops_before_snapshot (__main__.ReleaseTests.test_mutated_tracked_file_stops_before_snapshot) ... ok
+test_native_connection_witness_matches_source (__main__.ReleaseTests.test_native_connection_witness_matches_source) ... ok
+test_new_budget_cannot_substitute (__main__.ReleaseTests.test_new_budget_cannot_substitute) ... ok
+test_new_context_cannot_reset_budget (__main__.ReleaseTests.test_new_context_cannot_reset_budget) ... ok
+test_old_verification_cannot_be_reused_for_postcapture (__main__.ReleaseTests.test_old_verification_cannot_be_reused_for_postcapture) ... ok
+test_operation_mismatch (__main__.ReleaseTests.test_operation_mismatch) ... ok
+test_out_of_order_blob (__main__.ReleaseTests.test_out_of_order_blob) ... ok
+test_phase_authorization_before_snapshot (__main__.ReleaseTests.test_phase_authorization_before_snapshot) ... ok
+test_pinned_helper_one_real_sqlite_backup (__main__.ReleaseTests.test_pinned_helper_one_real_sqlite_backup) ... ok
+test_post_snapshot_mutation_retains_single_snapshot (__main__.ReleaseTests.test_post_snapshot_mutation_retains_single_snapshot) ... ok
+test_preexisting_source_fd_is_not_a_connection_proof (__main__.ReleaseTests.test_preexisting_source_fd_is_not_a_connection_proof) ... ok
+test_real_8191_path_shape_synthetic_data (__main__.ReleaseTests.test_real_8191_path_shape_synthetic_data) ... ok
+test_reference_substitution (__main__.ReleaseTests.test_reference_substitution) ... ok
+test_release_reference_cannot_omit_member (__main__.ReleaseTests.test_release_reference_cannot_omit_member) ... ok
+test_root_owned_descriptor_is_required_by_api (__main__.ReleaseTests.test_root_owned_descriptor_is_required_by_api) ... ok
+test_shared_budget_not_reset (__main__.ReleaseTests.test_shared_budget_not_reset) ... ok
+test_snapshot_failure_retains_pending_evidence (__main__.ReleaseTests.test_snapshot_failure_retains_pending_evidence) ... ok
+test_source_path_aba_cannot_fake_native_connection (__main__.ReleaseTests.test_source_path_aba_cannot_fake_native_connection) ... ok
+test_stale_phase_verification_rejected (__main__.ReleaseTests.test_stale_phase_verification_rejected) ... ok
+test_state_is_poisoned_after_failure (__main__.ReleaseTests.test_state_is_poisoned_after_failure) ... ok
+test_symlink_record_cannot_replace_release_file (__main__.ReleaseTests.test_symlink_record_cannot_replace_release_file) ... ok
+test_unknown_blob_not_read (__main__.ReleaseTests.test_unknown_blob_not_read) ... ok
+test_unknown_git_command_rejected (__main__.ReleaseTests.test_unknown_git_command_rejected) ... ok
+test_wrong_source_path_rejected_before_snapshot (__main__.ReleaseTests.test_wrong_source_path_rejected_before_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 29.271s
+
+OK

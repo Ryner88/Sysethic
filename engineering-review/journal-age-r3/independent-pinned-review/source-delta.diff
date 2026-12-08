@@ -1,0 +1,210 @@
+--- r2/components/completion_journal.py
++++ r3/components/completion_journal.py
+@@ -70,7 +70,48 @@
+    self.failed=True;raise
+ 
+ def verify_complete(directory,report):
+- directory=w.private_dir(directory);paths=list(directory.iterdir());w.require(len(paths)==len(STEPS)+2 and {p.name for p in paths}=={'complete.json',*[str(i).zfill(2)+'.json' for i in range(len(STEPS)+1)]},'completion_namespace_uncertain');previous='0'*64
+- for index,state in enumerate(('CLAIMED',*STEPS)):
+-  path=directory/(str(index).zfill(2)+'.json');raw=w.private_file(path).read_bytes();w.require(len(raw)<=1024*1024,'completion_record_limit');row=w.parse(raw);w.exact(row,{'format','operation_id','sequence','state','previous_sha256','evidence'});w.require(row['format']=='sysethic-gate1-completion-journal-v1' and row['operation_id']==report['operation_id'] and row['sequence']==index and row['state']==state and row['previous_sha256']==previous,'completion_chain_invalid');previous=w.digest(raw)
+- expected=dict(report);expected.pop('completion_journal_sha256',None);w.require(previous==report.get('completion_journal_sha256') and row['evidence']==expected,'completion_anchor_invalid');return True
++ """Authenticate actual marker bytes and synchronize validated evidence before acceptance.
++ This is bounded race detection, not an atomic filesystem snapshot. An fsync
++ error rejects this observation; it never authorizes retry or journal repair.
++ """
++ directory=w.canonical(directory);w.require(type(report) is dict,'completion_report_shape')
++ w.require(directory.name==w.operation(report.get('operation_id')),'completion_directory_operation')
++ names={'complete.json',*[str(i).zfill(2)+'.json' for i in range(len(STEPS)+1)]}
++ parent=d.open_directory(directory.parent);root=None
++ signature=lambda s:(s.st_dev,s.st_ino,s.st_mode,s.st_uid,s.st_gid,s.st_nlink,s.st_size,s.st_mtime_ns,s.st_ctime_ns)
++ try:
++  d.validate(parent,ROOT_UID,ROOT_GID,0o700)
++  root=os.open(directory.name,d.FLAGS,dir_fd=parent);d.validate(root,ROOT_UID,ROOT_GID,0o700);d.same_entry(parent,directory.name,root)
++  w.require(set(os.listdir(root))==names,'completion_namespace_uncertain');records={};identities={}
++  for name in sorted(names):
++   fd=os.open(name,os.O_RDONLY|os.O_NOFOLLOW|os.O_NONBLOCK|os.O_CLOEXEC,dir_fd=root)
++   try:
++    before=os.fstat(fd);w.require(stat.S_ISREG(before.st_mode) and (before.st_uid,before.st_gid)==(ROOT_UID,ROOT_GID) and stat.S_IMODE(before.st_mode)==0o600 and before.st_nlink==1 and before.st_size<=1024*1024,'completion_record_identity')
++    raw=bytearray()
++    while len(raw)<=1024*1024:
++     chunk=os.read(fd,min(65536,1024*1024+1-len(raw)))
++     if not chunk:break
++     raw.extend(chunk)
++    w.require(len(raw)==before.st_size and signature(before)==signature(os.fstat(fd))==signature(os.stat(name,dir_fd=root,follow_symlinks=False)),'completion_record_changed')
++    records[name]=bytes(raw);identities[name]=signature(before)
++    os.fsync(fd)
++    w.require(signature(before)==signature(os.fstat(fd)),'completion_record_changed')
++   finally:os.close(fd)
++  marker=w.parse(records['complete.json']);w.require(marker==report,'completion_marker_report_mismatch')
++  w.require(marker.get('status')=='QUALIFIED_AND_BOUND_NOT_TRANSPORT_AUTHORIZED' and marker.get('transport_execution_authorized') is False,'completion_marker_authority')
++  previous='0'*64
++  for index,state in enumerate(('CLAIMED',*STEPS)):
++   raw=records[str(index).zfill(2)+'.json'];row=w.parse(raw);w.exact(row,{'format','operation_id','sequence','state','previous_sha256','evidence'})
++   w.require(row['format']=='sysethic-gate1-completion-journal-v1' and row['operation_id']==marker['operation_id'] and type(row['sequence']) is int and row['sequence']==index and row['state']==state and row['previous_sha256']==previous,'completion_chain_invalid');previous=w.digest(raw)
++  expected=dict(marker);expected.pop('completion_journal_sha256',None);w.require(previous==w.hash_value(marker.get('completion_journal_sha256')) and row['evidence']==expected,'completion_anchor_invalid')
++  os.fsync(root);os.fsync(parent)
++  w.require(set(os.listdir(root))==names,'completion_namespace_uncertain')
++  for name,before in identities.items():w.require(before==signature(os.stat(name,dir_fd=root,follow_symlinks=False)),'completion_record_changed')
++  d.same_entry(parent,directory.name,root)
++  other=d.open_directory(directory.parent)
++  try:w.require(d.identity(os.fstat(other))==d.identity(os.fstat(parent)),'completion_root_substitution')
++  finally:os.close(other)
++  return True
++ finally:
++  if root is not None:os.close(root)
++  os.close(parent)
+--- r2/components/startup_launcher.py
++++ r3/components/startup_launcher.py
+@@ -12,7 +12,7 @@
+ import gate_preflight
+ import kernel_guard
+ STAGE=Path('/usr/local/lib/saaoe/manual-qualification/coordinated-workflow-gate-readiness-r2-20261203')
+-CONTRACT_SHA='709cfcba42f9a74a4e0ab8356a4743e06fcff89b837a273589779844cdc2e735'
++CONTRACT_SHA='05325b67c62d9969a343d15c11ea8d491ed85fea28364811faa7255fbb7f577c'
+ TOOL_PINS={'/usr/bin/systemctl': '37ec607113f55f1b385b4fa75588a43402aec0de57927500763b267713f10f63', '/usr/bin/systemd-run': 'de28cc5757d3789efa5f6fed5659893410469f68b42175d4531f5b34d3a09e16'}
+ ENV={'PATH':'/usr/bin:/bin','HOME':'/nonexistent','LANG':'C','PYTHONDONTWRITEBYTECODE':'1'}
+ 
+--- r2/reviewer_reproduce.py
++++ r3/reviewer_reproduce.py
+@@ -0,0 +1,28 @@
++"""Reviewer-run disposable probes. Does not confer independent acceptance."""
++import argparse,hashlib,json,pathlib,sys
++from unittest.mock import patch
++parser=argparse.ArgumentParser();parser.add_argument("candidate");parser.add_argument("--manifest",required=True);args=parser.parse_args();P=pathlib.Path(args.candidate).resolve()
++sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
++assert sha(P/"SHA256SUMS")==args.manifest,"candidate manifest mismatch"
++for line in (P/"SHA256SUMS").read_text().splitlines():
++ digest,name=line.split("  ",1);q=pathlib.Path(name);assert not q.is_absolute() and ".." not in q.parts;assert not (P/q).is_symlink() and sha(P/q)==digest,name
++sys.path.insert(0,str(P/"tests"));from test_completion_journal import Durable,j,w
++results=[]
++for case in ("marker_substitution_rejected","reader_fsync_failure_rejected"):
++ fixture=Durable();fixture.setUp()
++ try:
++  obj=fixture.make();report={"status":"QUALIFIED_AND_BOUND_NOT_TRANSPORT_AUTHORIZED","operation_id":fixture.op,"transport_execution_authorized":False}
++  for step in j.STEPS:obj.advance(step,report if step=="COMPLETE" else {})
++  final=obj.publish_complete(report);rejected=False
++  if case=="marker_substitution_rejected":
++   (fixture.root/fixture.op/"complete.json").write_text("{}\n")
++   try:j.verify_complete(fixture.root/fixture.op,final)
++   except w.Stop:rejected=True
++  else:
++   with patch.object(j.os,"fsync",side_effect=OSError("reviewer synthetic fsync failure")):
++    try:j.verify_complete(fixture.root/fixture.op,final)
++    except OSError:rejected=True
++  results.append({"case":case,"rejected":rejected})
++ finally:fixture.doCleanups()
++print(json.dumps({"candidate_manifest":args.manifest,"observations":results,"reviewer_decision":"NOT_ISSUED_BY_PROBE","production_operations":0,"services_started":0,"b2_requests":0},sort_keys=True))
++sys.exit(0 if all(r["rejected"] for r in results) else 1)
+--- r2/tests/fixtures/tests/test_offhost_recovery.py
++++ r3/tests/fixtures/tests/test_offhost_recovery.py
+@@ -5,6 +5,7 @@
+ import io
+ import json
+ import os
++import stat
+ from pathlib import Path
+ import subprocess
+ import sys
+@@ -250,9 +251,15 @@
+             self.assertFalse((self.root / 'escape').exists())
+ 
+     def test_real_age_public_recipient_encryption(self):
+-        age = Path('/tmp/sysethic-age-test-v1.3.2/age')
+-        if not age.exists():
+-            self.skipTest('Real age executable unavailable; no private identities are generated')
++        age = Path('/usr/bin/age')
++        # Explicit trusted installed tool. Missing or changed tooling is a failure,
++        # never a silently skipped crypto assertion or PATH-based selection.
++        info = age.lstat()
++        self.assertTrue(stat.S_ISREG(info.st_mode))
++        self.assertEqual(info.st_uid, 0)
++        self.assertFalse(stat.S_IMODE(info.st_mode) & 0o022)
++        self.assertEqual(hashlib.sha256(age.read_bytes()).hexdigest(),
++                         '529450dfeaf3055cb24d76789d0b1f5eb8cd23e03dc4add64f84776df1272b02')
+         package = self.seal(age)
+         ciphertext = (package / 'recovery.tar.gz.age').read_bytes()
+         self.assertTrue(ciphertext.startswith(HEADER))
+--- r2/tests/test_completion_journal.py
++++ r3/tests/test_completion_journal.py
+@@ -73,4 +73,81 @@
+  def test_complete_marker_cannot_precede_steps(self):
+   obj=self.make()
+   with self.assertRaises(w.Stop):obj.publish_complete({'status':'QUALIFIED_AND_BOUND_NOT_TRANSPORT_AUTHORIZED','transport_execution_authorized':False})
++ def completed(self):
++  obj=self.make();report={'status':'QUALIFIED_AND_BOUND_NOT_TRANSPORT_AUTHORIZED','operation_id':self.op,'transport_execution_authorized':False}
++  for step in j.STEPS:obj.advance(step,report if step=='COMPLETE' else {})
++  return obj,obj.publish_complete(report)
++ def test_changed_marker_content_rejected(self):
++  obj,report=self.completed();(self.root/self.op/'complete.json').write_text('{}\n')
++  with self.assertRaises(w.Stop):j.verify_complete(self.root/self.op,report)
++ def test_report_substitution_rejected(self):
++  obj,report=self.completed()
++  with self.assertRaises(w.Stop):j.verify_complete(self.root/self.op,dict(report,extra='changed'))
++ def test_marker_symlink_rejected(self):
++  obj,report=self.completed();p=self.root/self.op/'complete.json';p.unlink();p.symlink_to(self.root/'victim')
++  with self.assertRaises(OSError):j.verify_complete(self.root/self.op,report)
++ def test_marker_permissions_rejected(self):
++  obj,report=self.completed();(self.root/self.op/'complete.json').chmod(0o644)
++  with self.assertRaises(w.Stop):j.verify_complete(self.root/self.op,report)
++ def test_marker_hardlink_rejected(self):
++  obj,report=self.completed();os.link(self.root/self.op/'complete.json',self.root/'extra')
++  with self.assertRaises(w.Stop):j.verify_complete(self.root/self.op,report)
++ def test_marker_oversize_rejected(self):
++  obj,report=self.completed();(self.root/self.op/'complete.json').write_bytes(b' '* (1024*1024+1))
++  with self.assertRaises(w.Stop):j.verify_complete(self.root/self.op,report)
++ def test_record_fsync_failure_rejects_acceptance(self):
++  obj,report=self.completed()
++  with patch.object(j.os,'fsync',side_effect=OSError('synthetic sync failure')):
++   with self.assertRaises(OSError):j.verify_complete(self.root/self.op,report)
++ def test_directory_fsync_failure_rejects_acceptance(self):
++  obj,report=self.completed();original=j.os.fsync
++  def sync(fd):
++   if j.stat.S_ISDIR(os.fstat(fd).st_mode):raise OSError('synthetic directory sync failure')
++   return original(fd)
++  with patch.object(j.os,'fsync',side_effect=sync):
++   with self.assertRaises(OSError):j.verify_complete(self.root/self.op,report)
++ def test_verifier_syncs_records_and_both_directories(self):
++  obj,report=self.completed();original=j.os.fsync
++  with patch.object(j.os,'fsync',wraps=original) as sync:
++   self.assertTrue(j.verify_complete(self.root/self.op,report));self.assertEqual(sync.call_count,len(j.STEPS)+4)
++ def test_namespace_mutation_at_sync_rejected(self):
++  obj,report=self.completed();original=j.os.fsync
++  def sync(fd):
++   result=original(fd)
++   if j.stat.S_ISDIR(os.fstat(fd).st_mode):(self.root/self.op/'uncertain').write_text('changed')
++   return result
++  with patch.object(j.os,'fsync',side_effect=sync):
++   with self.assertRaises(w.Stop):j.verify_complete(self.root/self.op,report)
++ def test_marker_mutation_at_sync_rejected(self):
++  obj,report=self.completed();original=j.os.fsync
++  def sync(fd):
++   result=original(fd)
++   if j.stat.S_ISDIR(os.fstat(fd).st_mode):(self.root/self.op/'complete.json').write_text('{}\n')
++   return result
++  with patch.object(j.os,'fsync',side_effect=sync):
++   with self.assertRaises(w.Stop):j.verify_complete(self.root/self.op,report)
++ def test_parent_sync_failure_rejected(self):
++  obj,report=self.completed();original=j.os.fsync;parent=os.stat(self.root)
++  def sync(fd):
++   if j.d.identity(os.fstat(fd))==j.d.identity(parent):raise OSError('synthetic parent sync failure')
++   return original(fd)
++  with patch.object(j.os,'fsync',side_effect=sync):
++   with self.assertRaises(OSError):j.verify_complete(self.root/self.op,report)
++ def test_truncated_marker_rejected(self):
++  obj,report=self.completed();(self.root/self.op/'complete.json').write_bytes(b'{')
++  with self.assertRaises(w.Stop):j.verify_complete(self.root/self.op,report)
++ def test_post_rename_process_exit_requires_reader_sync(self):
++  obj=self.make();report={'status':'QUALIFIED_AND_BOUND_NOT_TRANSPORT_AUTHORIZED','operation_id':self.op,'transport_execution_authorized':False}
++  for step in j.STEPS:obj.advance(step,report if step=='COMPLETE' else {})
++  pid=os.fork()
++  if pid==0:
++   def interrupted(src,name,dst,target):
++    os.rename(name,target,src_dir_fd=src,dst_dir_fd=dst);os._exit(72)
++   with patch.object(j.d,'rename_noreplace',side_effect=interrupted):obj.publish_complete(report)
++   os._exit(73)
++  _,status=os.waitpid(pid,0);self.assertEqual(os.waitstatus_to_exitcode(status),72)
++  final=json.loads((self.root/self.op/'complete.json').read_bytes());original=j.os.fsync
++  with patch.object(j.os,'fsync',wraps=original) as sync:
++   self.assertTrue(j.verify_complete(self.root/self.op,final));self.assertEqual(sync.call_count,len(j.STEPS)+4)
++  with self.assertRaises(FileExistsError):j.Journal(self.op,OperationBudget(self.op))
+ if __name__=='__main__':unittest.main(verbosity=2)
