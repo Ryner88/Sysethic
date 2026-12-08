@@ -1,0 +1,11 @@
+test_actor_owned_attempt_root_is_rejected (__main__.RootGuard.test_actor_owned_attempt_root_is_rejected) ... ok
+test_exhausted_budget_closes_all_descriptors (__main__.RootGuard.test_exhausted_budget_closes_all_descriptors) ... ok
+test_late_addition_rejected (__main__.RootGuard.test_late_addition_rejected) ... ok
+test_namespace_substitution_rejected (__main__.RootGuard.test_namespace_substitution_rejected) ... ok
+test_occupied_attempt_rejected_without_changes (__main__.RootGuard.test_occupied_attempt_rejected_without_changes) ... ok
+test_service_cannot_traverse_but_root_can_observe_absence (__main__.RootGuard.test_service_cannot_traverse_but_root_can_observe_absence) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.045s
+
+OK

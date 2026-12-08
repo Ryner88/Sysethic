@@ -1,0 +1,67 @@
+{
+  "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+  "archive": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-journal-age-r3.tar.gz",
+  "archive_sha256": "2cd177fd0c0a469e10d1ee33026f1e1e37bff5b50717ea3a64111e55e3b0a46c",
+  "root_retest": "59_PASS_ZERO_SKIPS_AUTHENTICATED_EXPORTED",
+  "independent_reproduction": "PENDING_DOT",
+  "independent_acceptance": false,
+  "gate_1": "HOLD",
+  "gate_2": "HOLD",
+  "root_evidence_manifest": "a2e292d4f17aaa5ea150d00a67c2d59d00aaa8168a06fc9a075252ae3fde3c72",
+  "root_suites": [
+    {
+      "expected": 31,
+      "log_sha256": "428d462fb530239e0e77e5320d9dcc8e7a4428deee964fd2a9051a69217b6de6",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "test_completion_journal.py",
+      "tests": 31
+    },
+    {
+      "expected": 2,
+      "log_sha256": "0a9b7cef9238ab0fe19b9705a62830cd2b91b3117039c88ff78907678d4bc40c",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_completion.py",
+      "tests": 2
+    },
+    {
+      "expected": 6,
+      "log_sha256": "66ac5ef9483cb5f79c8f3615bdf49fc8875d9bb0a0f6627f81dedb53f15cda38",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_attempt_guard.py",
+      "tests": 6
+    },
+    {
+      "expected": 4,
+      "log_sha256": "44fe7175cea5190f5c25d83e6c0acbcd27dda4389830b33c79c287a46a915fba",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_boundaries.py",
+      "tests": 4
+    },
+    {
+      "expected": 1,
+      "log_sha256": "f16f51528e7545e09bf56239a08eebbe5bd9d7a1f8d28c9fd5410583419babcf",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_session.py",
+      "tests": 1
+    },
+    {
+      "expected": 15,
+      "log_sha256": "e82fb20a1c3dc8f61e538717d0b3bd2793f0445f875d343e1c65d1b6d81cc84f",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "privileged_adoption_probe.py",
+      "tests": 15
+    }
+  ],
+  "preservation": {
+    "candidate_authentication": true,
+    "production_service_state_unchanged": true,
+    "protected_artifacts_unchanged": true
+  },
+  "runtime_staging": "NOT_CHECKED_NO_R3_RUNTIME_STAGING_PROVISIONED_BY_THIS_TASK"
+}

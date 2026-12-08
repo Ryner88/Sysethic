@@ -1,0 +1,15 @@
+{
+  "status": "R3_ROOT_LOGS_AUTHENTICATED_AND_EXPORTED",
+  "source_manifest": "a2e292d4f17aaa5ea150d00a67c2d59d00aaa8168a06fc9a075252ae3fde3c72",
+  "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+  "files": 9,
+  "writer_uid": 1000,
+  "writer_gid": 1000,
+  "root_source_unchanged": true,
+  "source": "operator-run pinned verifier/exporter; exported copies independently rehashed in workspace",
+  "tests_rerun": 0,
+  "independent_acceptance": false,
+  "production_writes": 0,
+  "services_started": 0,
+  "b2_requests": 0
+}

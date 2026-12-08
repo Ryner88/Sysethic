@@ -1,0 +1,68 @@
+{
+  "b2_requests": 0,
+  "candidate": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-journal-age-r3",
+  "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+  "completed_at_utc": "2026-12-08T21:18:51.260290+00:00",
+  "independent_acceptance": false,
+  "passes": 59,
+  "preservation": {
+    "candidate_authentication": true,
+    "production_service_state_unchanged": true,
+    "protected_artifacts_unchanged": true
+  },
+  "production_operations": 0,
+  "services_started": 0,
+  "staging_performed": false,
+  "status": "ROOT_FIXTURES_PASS_PRODUCTION_HOLD",
+  "systemd_delivery_tested": false,
+  "tests": [
+    {
+      "expected": 31,
+      "log_sha256": "428d462fb530239e0e77e5320d9dcc8e7a4428deee964fd2a9051a69217b6de6",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "test_completion_journal.py",
+      "tests": 31
+    },
+    {
+      "expected": 2,
+      "log_sha256": "0a9b7cef9238ab0fe19b9705a62830cd2b91b3117039c88ff78907678d4bc40c",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_completion.py",
+      "tests": 2
+    },
+    {
+      "expected": 6,
+      "log_sha256": "66ac5ef9483cb5f79c8f3615bdf49fc8875d9bb0a0f6627f81dedb53f15cda38",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_attempt_guard.py",
+      "tests": 6
+    },
+    {
+      "expected": 4,
+      "log_sha256": "44fe7175cea5190f5c25d83e6c0acbcd27dda4389830b33c79c287a46a915fba",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_boundaries.py",
+      "tests": 4
+    },
+    {
+      "expected": 1,
+      "log_sha256": "f16f51528e7545e09bf56239a08eebbe5bd9d7a1f8d28c9fd5410583419babcf",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_session.py",
+      "tests": 1
+    },
+    {
+      "expected": 15,
+      "log_sha256": "e82fb20a1c3dc8f61e538717d0b3bd2793f0445f875d343e1c65d1b6d81cc84f",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "privileged_adoption_probe.py",
+      "tests": 15
+    }
+  ]
+}

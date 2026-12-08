@@ -1,0 +1,21 @@
+{"privileged_gate": "PASS", "tests_run": 15, "failures": 0, "errors": 0, "actual_uid_gid_transitions": true, "production_operations": 0}
+test_actor_cannot_replace_private_creation_parent (__main__.PrivilegedAdoptionTests.test_actor_cannot_replace_private_creation_parent) ... ok
+test_actor_hash_rejects_root_authority (__main__.PrivilegedAdoptionTests.test_actor_hash_rejects_root_authority) ... ok
+test_actor_owned_root_parent_rejected_before_creation (__main__.PrivilegedAdoptionTests.test_actor_owned_root_parent_rejected_before_creation) ... ok
+test_actual_root_source_and_actor_uid_gid_read_access (__main__.PrivilegedAdoptionTests.test_actual_root_source_and_actor_uid_gid_read_access) ... ok
+test_changed_source_hash (__main__.PrivilegedAdoptionTests.test_changed_source_hash) ... ok
+test_destination_substitution_race_fails_closed (__main__.PrivilegedAdoptionTests.test_destination_substitution_race_fails_closed) ... ok
+test_occupied_destination_never_replaced (__main__.PrivilegedAdoptionTests.test_occupied_destination_never_replaced) ... ok
+test_preopen_replacement_rejected_without_metadata_change (__main__.PrivilegedAdoptionTests.test_preopen_replacement_rejected_without_metadata_change) ... ok
+test_root_adoption_rejects_uploader_substitution_before_handoff (__main__.PrivilegedAdoptionTests.test_root_adoption_rejects_uploader_substitution_before_handoff) ... ok
+test_root_symlink_swap_never_changes_synthetic_victim (__main__.PrivilegedAdoptionTests.test_root_symlink_swap_never_changes_synthetic_victim) ... ok
+test_symlink_and_lexical_traversal_or_unauthorized_root (__main__.PrivilegedAdoptionTests.test_symlink_and_lexical_traversal_or_unauthorized_root) ... ok
+test_uid_gid_transition_failure_is_not_success (__main__.PrivilegedAdoptionTests.test_uid_gid_transition_failure_is_not_success) ... ok
+test_wrong_source_group (__main__.PrivilegedAdoptionTests.test_wrong_source_group) ... ok
+test_wrong_source_mode (__main__.PrivilegedAdoptionTests.test_wrong_source_mode) ... ok
+test_wrong_source_owner (__main__.PrivilegedAdoptionTests.test_wrong_source_owner) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 15.108s
+
+OK

@@ -1,0 +1,7 @@
+test_actor_cannot_modify_root_capsule (root_completion.RootCompletion.test_actor_cannot_modify_root_capsule) ... ok
+test_actual_actor_qualification_and_root_adoption (root_completion.RootCompletion.test_actual_actor_qualification_and_root_adoption) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.228s
+
+OK

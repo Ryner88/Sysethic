@@ -9,7 +9,7 @@ Extract candidate-journal-age-r3.tar.gz in disposable storage and authenticate e
 
 Independently run reviewer_reproduce.py with the exact candidate path and --manifest argument. Also run the journal suite and helper suite as described in DOT-REPRODUCTION.md. The author's preserved parent-versus-repair observations show r2 accepts both original bad observations and r3 rejects them; these are not independent reproduction.
 
-Actual privileged r3 retest is pending operator execution of the pinned 59-test disposable driver. Earlier r2 28-test root results must not be counted as r3 evidence. Root staging is absent. Actual systemd delivery, fresh production preflight, production attestation, capture and transport remain separately gated.
+Actual privileged r3 retest completed: 59 passes, zero skips across six suites. Protected evidence manifest: a2e292d4f17aaa5ea150d00a67c2d59d00aaa8168a06fc9a075252ae3fde3c72. The operator authenticated and exported all nine evidence files; their exact bytes and each reported log result were reverified in the workspace. See root-handoff/root-evidence/ and root-handoff/AUTHENTICATION-RECEIPT.json. These are operator/author verification results, not Dot independent reproduction. Earlier r2 results remain historical. Runtime staging was not checked or provisioned by this export; actual systemd delivery, fresh production preflight, production attestation, capture and transport remain separately gated.
 
 Review marker byte authentication, descriptor identity, fsync/error/interruption behavior, uncertain-state handling, bounded reads and residual filesystem races. Validate installed age identity/version and limit acceptance to synthetic public-recipient encryption; no real recovery/decryption is qualified.
 

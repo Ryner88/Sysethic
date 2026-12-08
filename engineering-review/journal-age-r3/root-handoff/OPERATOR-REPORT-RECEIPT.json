@@ -1,0 +1,10 @@
+{
+  "scope": "operator-pasted report received; raw protected evidence not yet authenticated in this session",
+  "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+  "evidence": "/var/tmp/sysethic-root-retest-evidence-djrkyzob",
+  "evidence_manifest": "a2e292d4f17aaa5ea150d00a67c2d59d00aaa8168a06fc9a075252ae3fde3c72",
+  "reported_passes": 59,
+  "reported_skips": 0,
+  "independent_acceptance": false,
+  "production_gates": "HOLD"
+}
