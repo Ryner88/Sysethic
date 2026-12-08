@@ -1,0 +1,97 @@
+[
+  {
+    "path": "DOT-REPRODUCTION.md",
+    "before_sha256": null,
+    "after_sha256": "31303d2dac507c66880884ec4be482d0cf7789d4573a1d2675e1dc6a5c987631"
+  },
+  {
+    "path": "INDEPENDENT-REVIEW-REQUEST.md",
+    "before_sha256": "90494600c401503ed841993964a4534d4861132a848be683fdef652b6c2752ca",
+    "after_sha256": "c6611183831e099b93aaa587364ccc8243603a372b01da3af5ea78fb9e706af6"
+  },
+  {
+    "path": "INHERITED-R2-INDEPENDENT-REVIEW-REQUEST.md",
+    "before_sha256": null,
+    "after_sha256": "90494600c401503ed841993964a4534d4861132a848be683fdef652b6c2752ca"
+  },
+  {
+    "path": "INHERITED-R2-REPORT.json",
+    "before_sha256": null,
+    "after_sha256": "768c36396455ff37424d250783d43ad326634410a261531c42c87be788eabacf"
+  },
+  {
+    "path": "INHERITED-R2-REPORT.md",
+    "before_sha256": null,
+    "after_sha256": "32bd6500f17b34041da75c9c3943d2208bca8f192ef7c567045d63f01fccc1f8"
+  },
+  {
+    "path": "INHERITED-R2-SOURCE-MANIFEST.json",
+    "before_sha256": null,
+    "after_sha256": "1fcff34ac8acd32c0ae7055b845c2eac020b765a3ca1acc447beeac4f2f637b4"
+  },
+  {
+    "path": "REPORT.json",
+    "before_sha256": "768c36396455ff37424d250783d43ad326634410a261531c42c87be788eabacf",
+    "after_sha256": "83503b6488929aed37de7f736919d2dd71cac2cd8eac3abd6c70289fb2b74e29"
+  },
+  {
+    "path": "REPORT.md",
+    "before_sha256": "32bd6500f17b34041da75c9c3943d2208bca8f192ef7c567045d63f01fccc1f8",
+    "after_sha256": "73fc1b7506e1288508572efb669a532f3053f415f45d4dee4995f02907f136fd"
+  },
+  {
+    "path": "broker_entry.py",
+    "before_sha256": "4147cbfb854cfa177985b4912086d72b8f2c9a0122f56e2d26686ce3818fabfe",
+    "after_sha256": "2b69dd500578a8d6f1ef7b19e27bdf7adb06f5dbe7dcfc3067ede4b511d7a8d0"
+  },
+  {
+    "path": "components/completion_journal.py",
+    "before_sha256": "c276c15dde28437411e991e0cd571eb1daefec745a547de533c673f1d7ddcaff",
+    "after_sha256": "00738b84819c6ce882a6f9eccc8fab264def8b6f0c3a64c396802b979728429f"
+  },
+  {
+    "path": "components/startup_launcher.py",
+    "before_sha256": "77beeed14d23703a7e5dc1f1281160fe9a436301bdf625c01e095f3e9043ec99",
+    "after_sha256": "ea7cf86556c6faeff8c61fd89eb8478c445375b20550fa8ca30b5631beedfe95"
+  },
+  {
+    "path": "reviewer_reproduce.py",
+    "before_sha256": null,
+    "after_sha256": "ea584c37480cf3d2d89ac0e28b55a81d86678b09182c1eddaf72d5b32490a06b"
+  },
+  {
+    "path": "startup-contract.json",
+    "before_sha256": "709cfcba42f9a74a4e0ab8356a4743e06fcff89b837a273589779844cdc2e735",
+    "after_sha256": "05325b67c62d9969a343d15c11ea8d491ed85fea28364811faa7255fbb7f577c"
+  },
+  {
+    "path": "static-profiles/sysethic-review-capture.service",
+    "before_sha256": "f7cae41be4ff968b6082edeec6ab8013cfde150bb46bd175f08830a215230847",
+    "after_sha256": "d0e82d10d66f4e05e734b7ee5b5ab0efa125002013ff568e886f57802b8a0b3d"
+  },
+  {
+    "path": "static-profiles/sysethic-review-finalizer.service",
+    "before_sha256": "80f010dcc168e77604b86f8b080ea40faa27988306234a35b99dcbbb03254146",
+    "after_sha256": "c3f828ac70182cab0a622ace86670320b3a80a5c509bba4057f25b5126e3eb74"
+  },
+  {
+    "path": "static-profiles/sysethic-review-verify.service",
+    "before_sha256": "0e3f4518a3f168a60ae5ef58c1bee05b0f98cb948e72f9b1385ad0aa3b5d5628",
+    "after_sha256": "1dc346ccfcd7c27e213a75a529a96be1b112ceed4629923de5b5f18cc101ed66"
+  },
+  {
+    "path": "tests/fixtures/tests/test_offhost_recovery.py",
+    "before_sha256": "61f90b8e06d2420fdc914729501fc238baebb630e254085b58f67724364ff626",
+    "after_sha256": "d035879ef06901394da48b43e3db2039d43d2d5e5d187faf24cdc70236d2e726"
+  },
+  {
+    "path": "tests/test_completion_journal.py",
+    "before_sha256": "47368ca2798f802cc001ab361a35a8a878607074f719c0af902ebe2b03ee7e4f",
+    "after_sha256": "8449747b1c7d6c2354354e927726d3abfbd1913ca74b2950e57c5b7551b1a5a9"
+  },
+  {
+    "path": "worker_entry.py",
+    "before_sha256": "3f03780021555d12fab1914946d7f7a866cd0c11ce6102a802d6d20e00411812",
+    "after_sha256": "a8f0c2dce1ad7be96c417e08735e18a553e33d9bb5122b59a1ed4b3a364eb2a7"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+  "archive": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-journal-age-r3.tar.gz",
+  "archive_sha256": "2cd177fd0c0a469e10d1ee33026f1e1e37bff5b50717ea3a64111e55e3b0a46c",
+  "root_retest": "PENDING",
+  "independent_reproduction": "PENDING_DOT",
+  "independent_acceptance": false,
+  "gate_1": "HOLD",
+  "gate_2": "HOLD"
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "candidate": "candidate-attempt-guard-r2",
+    "manifest": "970e65658c9c1b1314b5e76fcef084d880825667763be9542a0d2b3fbd1cefc4",
+    "returncode": 1,
+    "result": {
+      "b2_requests": 0,
+      "candidate_manifest": "970e65658c9c1b1314b5e76fcef084d880825667763be9542a0d2b3fbd1cefc4",
+      "observations": [
+        {
+          "case": "marker_substitution_rejected",
+          "rejected": false
+        },
+        {
+          "case": "reader_fsync_failure_rejected",
+          "rejected": false
+        }
+      ],
+      "production_operations": 0,
+      "reviewer_decision": "NOT_ISSUED_BY_PROBE",
+      "services_started": 0
+    },
+    "scope": "author execution; independent reviewer execution remains pending"
+  },
+  {
+    "candidate": "candidate-journal-age-r3",
+    "manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+    "returncode": 0,
+    "result": {
+      "b2_requests": 0,
+      "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+      "observations": [
+        {
+          "case": "marker_substitution_rejected",
+          "rejected": true
+        },
+        {
+          "case": "reader_fsync_failure_rejected",
+          "rejected": true
+        }
+      ],
+      "production_operations": 0,
+      "reviewer_decision": "NOT_ISSUED_BY_PROBE",
+      "services_started": 0
+    },
+    "scope": "author execution; independent reviewer execution remains pending"
+  }
+]
