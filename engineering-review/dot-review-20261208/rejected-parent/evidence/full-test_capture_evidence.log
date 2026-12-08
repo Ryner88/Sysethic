@@ -1,0 +1,15 @@
+test_budget_origin_mismatch (__main__.Evidence.test_budget_origin_mismatch) ... ok
+test_duplicate_publication_no_replace (__main__.Evidence.test_duplicate_publication_no_replace) ... ok
+test_failed_unit_not_publishable (__main__.Evidence.test_failed_unit_not_publishable) ... ok
+test_missing_consumption_evidence (__main__.Evidence.test_missing_consumption_evidence) ... ok
+test_original_start_not_reset (__main__.Evidence.test_original_start_not_reset) ... ok
+test_publishes_exact_root_handoff (__main__.Evidence.test_publishes_exact_root_handoff) ... ok
+test_unconsumed_capture_denied (__main__.Evidence.test_unconsumed_capture_denied) ... ok
+test_wrong_operation_before_publication (__main__.Evidence.test_wrong_operation_before_publication) ... ok
+test_wrong_postcapture_grant (__main__.Evidence.test_wrong_postcapture_grant) ... ok
+test_wrong_runtime_invocation (__main__.Evidence.test_wrong_runtime_invocation) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 11.367s
+
+OK

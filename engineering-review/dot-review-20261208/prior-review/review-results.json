@@ -1,0 +1,32 @@
+{
+  "age": {
+    "fixture_adaptation": "Explicit existing fixture seal call with /usr/bin/age instead of obsolete /tmp/sysethic-age-test-v1.3.2/age",
+    "package_owner": "age",
+    "path": "/usr/bin/age",
+    "private_identity_generated": false,
+    "production_plaintext_accessed": false,
+    "sha256": "529450dfeaf3055cb24d76789d0b1f5eb8cd23e03dc4add64f84776df1272b02",
+    "version": "1.1.1"
+  },
+  "b2_requests": 0,
+  "candidate_files": 310,
+  "candidate_manifest": "de174cd4181d052b9e71c224382dae043454d1ce8d5d2860a97a20df4362ceaf",
+  "candidate_synthetic_baseline": {
+    "passes": 905,
+    "scope": "authenticated existing evidence; full suite not rerun in this review",
+    "skips": 1
+  },
+  "candidate_unchanged": true,
+  "independent_acceptance": false,
+  "interpretation": "Three probes establish a blocking production-layout incompatibility; one passes equivalent real-age synthetic encryption. Not candidate acceptance.",
+  "observed_at_utc": "2026-12-08T17:36:43.761619+00:00",
+  "operator_root_baseline": {
+    "passes": 22,
+    "scope": "operator-reported; root-private evidence files not independently read in this session"
+  },
+  "probe_errors": 0,
+  "probe_failures": 0,
+  "production_operations": 0,
+  "review_probes": 4,
+  "systemd_executed": false
+}

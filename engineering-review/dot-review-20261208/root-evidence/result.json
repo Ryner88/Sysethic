@@ -1,0 +1,60 @@
+{
+  "b2_requests": 0,
+  "candidate": "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-attempt-guard-r2",
+  "candidate_manifest": "970e65658c9c1b1314b5e76fcef084d880825667763be9542a0d2b3fbd1cefc4",
+  "completed_at_utc": "2026-12-08T17:58:36.554432+00:00",
+  "independent_acceptance": false,
+  "passes": 28,
+  "preservation": {
+    "candidate_authentication": true,
+    "production_service_state_unchanged": true,
+    "protected_artifacts_unchanged": true
+  },
+  "production_operations": 0,
+  "services_started": 0,
+  "staging_performed": false,
+  "status": "ROOT_FIXTURES_PASS_PRODUCTION_HOLD",
+  "systemd_delivery_tested": false,
+  "tests": [
+    {
+      "expected": 2,
+      "log_sha256": "b1db43fc7060bc0213bc84088ff6764b82a54e87e17342d62ef0faba5c7c411f",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_completion.py",
+      "tests": 2
+    },
+    {
+      "expected": 6,
+      "log_sha256": "66ac5ef9483cb5f79c8f3615bdf49fc8875d9bb0a0f6627f81dedb53f15cda38",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_attempt_guard.py",
+      "tests": 6
+    },
+    {
+      "expected": 4,
+      "log_sha256": "4f8bcd88af3586ae091065afc29a028a8742c59ad676c5c1bf9c7829053951fd",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_boundaries.py",
+      "tests": 4
+    },
+    {
+      "expected": 1,
+      "log_sha256": "f16f51528e7545e09bf56239a08eebbe5bd9d7a1f8d28c9fd5410583419babcf",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "root_session.py",
+      "tests": 1
+    },
+    {
+      "expected": 15,
+      "log_sha256": "39fa6086c696bf56378eb5cbfee3515aba255b339082a642a814e60c3cbf0a55",
+      "returncode": 0,
+      "skips": 0,
+      "suite": "privileged_adoption_probe.py",
+      "tests": 15
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "$id": "urn:sysethic:proposed:deployment-attestation:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "DESIGN ONLY. File max8MiB, JSON depth16, duplicate keys/NaN/unknown fields forbidden. Cross-field digests, exact reference authority and operation binding are normative checks beyond JSON Schema. No fresh release-archive hash exists before capture; link it in a later immutable qualification receipt without modifying this file.",
+  "properties": {
+    "authority": {
+      "additionalProperties": false,
+      "properties": {
+        "approved_reference_bundle_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "issuer_implementation_manifest_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "kind": {
+          "const": "root-controlled-reference-approval"
+        },
+        "reference_approval_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "type": "string"
+        },
+        "uid": {
+          "const": 0
+        }
+      },
+      "required": [
+        "kind",
+        "uid",
+        "reference_approval_id",
+        "approved_reference_bundle_sha256",
+        "issuer_implementation_manifest_sha256"
+      ],
+      "type": "object"
+    },
+    "created_at_utc": {
+      "description": "Explicit UTC offset; preserve precision; creation is not live observation time.",
+      "format": "date-time",
+      "maxLength": 40,
+      "type": "string"
+    },
+    "deployment": {
+      "additionalProperties": false,
+      "properties": {
+        "hostname": {
+          "const": "racknerd-f79a40a"
+        },
+        "root": {
+          "const": "/opt/saaoe"
+        },
+        "source_database": {
+          "additionalProperties": false,
+          "properties": {
+            "device": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "gid": {
+              "const": 987
+            },
+            "inode": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "mode": {
+              "const": "0600"
+            },
+            "path": {
+              "const": "/opt/saaoe/data/saaoe.db"
+            },
+            "uid": {
+              "const": 996
+            }
+          },
+          "required": [
+            "path",
+            "device",
+            "inode",
+            "uid",
+            "gid",
+            "mode"
+          ],
+          "type": "object"
+        },
+        "source_service_invocation_id": {
+          "pattern": "^[a-f0-9]{32}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "hostname",
+        "root",
+        "source_database",
+        "source_service_invocation_id"
+      ],
+      "type": "object"
+    },
+    "format": {
+      "const": "sysethic-deployment-attestation-v1"
+    },
+    "format_version": {
+      "const": 1
+    },
+    "implementations": {
+      "additionalProperties": false,
+      "properties": {
+        "approved_workflow_manifest_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "offhost_helper_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "qualification_producer_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "recovery_helper_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "specification_generator_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "transport_runner_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "trusted_interpreter_path": {
+          "const": "/usr/bin/python3.12"
+        },
+        "trusted_interpreter_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "recovery_helper_sha256",
+        "offhost_helper_sha256",
+        "transport_runner_sha256",
+        "qualification_producer_sha256",
+        "specification_generator_sha256",
+        "approved_workflow_manifest_sha256",
+        "trusted_interpreter_path",
+        "trusted_interpreter_sha256"
+      ],
+      "type": "object"
+    },
+    "operation_id": {
+      "pattern": "^[a-f0-9]{32}$",
+      "type": "string"
+    },
+    "policy": {
+      "additionalProperties": false,
+      "properties": {
+        "approved_policy_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "mount_policy_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "profile_id": {
+          "const": "sysethic-attestation-reader-limits-v1"
+        },
+        "tracked_link_allowlist_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "untracked_namespace_policy_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "profile_id",
+        "approved_policy_sha256",
+        "tracked_link_allowlist_sha256",
+        "untracked_namespace_policy_sha256",
+        "mount_policy_sha256"
+      ],
+      "type": "object"
+    },
+    "purpose": {
+      "const": "operation-bound-approved-reference-not-live-immutability"
+    },
+    "records": {
+      "description": "Strictly sorted by UTF8 path bytes; unique paths; reject file/link ancestor conflicts. Exactly the externally approved reference set, not merely any list below the cap.",
+      "items": {
+        "oneOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "git_blob_oid": {
+                "pattern": "^[a-f0-9]{40}$",
+                "type": "string"
+              },
+              "git_mode": {
+                "enum": [
+                  "100644",
+                  "100755"
+                ]
+              },
+              "kind": {
+                "const": "file"
+              },
+              "path": {
+                "description": "Also enforce <=4096 UTF8 bytes, <=32 components, canonical relative path, no NUL/absolute/dot/dotdot components; exact bytes, no Unicode normalization.",
+                "maxLength": 4096,
+                "minLength": 1,
+                "type": "string"
+              },
+              "sha256": {
+                "pattern": "^[a-f0-9]{64}$",
+                "type": "string"
+              },
+              "size_bytes": {
+                "maximum": 33554432,
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "path",
+              "kind",
+              "git_mode",
+              "git_blob_oid",
+              "sha256",
+              "size_bytes"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "git_blob_oid": {
+                "pattern": "^[a-f0-9]{40}$",
+                "type": "string"
+              },
+              "git_mode": {
+                "const": "120000"
+              },
+              "kind": {
+                "const": "symlink"
+              },
+              "path": {
+                "description": "Also enforce <=4096 UTF8 bytes, <=32 components, canonical relative path, no NUL/absolute/dot/dotdot components; exact bytes, no Unicode normalization.",
+                "maxLength": 4096,
+                "minLength": 1,
+                "type": "string"
+              },
+              "sha256": {
+                "pattern": "^[a-f0-9]{64}$",
+                "type": "string"
+              },
+              "size_bytes": {
+                "maximum": 4096,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "target_policy": {
+                "enum": [
+                  "approved-internal-data-leaf",
+                  "approved-external-data-leaf"
+                ]
+              },
+              "target_utf8": {
+                "description": "Exact UTF8 text from approved hash-verified blob; <=4096 encoded bytes; no NUL or controls; never followed.",
+                "maxLength": 4096,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "kind",
+              "git_mode",
+              "git_blob_oid",
+              "sha256",
+              "size_bytes",
+              "target_utf8",
+              "target_policy"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "maxItems": 16384,
+      "minItems": 1,
+      "type": "array"
+    },
+    "reference": {
+      "additionalProperties": false,
+      "properties": {
+        "commit": {
+          "pattern": "^[a-f0-9]{40}$",
+          "type": "string"
+        },
+        "commit_object_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "expected_content_bytes": {
+          "maximum": 536870912,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "provenance_manifest_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "record_count": {
+          "maximum": 16384,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "record_table_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "tree_oid": {
+          "pattern": "^[a-f0-9]{40}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "commit",
+        "tree_oid",
+        "commit_object_sha256",
+        "provenance_manifest_sha256",
+        "record_table_sha256",
+        "record_count",
+        "expected_content_bytes"
+      ],
+      "type": "object"
+    },
+    "release_reference": {
+      "additionalProperties": false,
+      "properties": {
+        "historical_archive_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "historical_manifest_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "members": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "path": {
+                "description": "Also enforce <=4096 UTF8 bytes, <=32 components, canonical relative path, no NUL/absolute/dot/dotdot components; exact bytes, no Unicode normalization.",
+                "maxLength": 4096,
+                "minLength": 1,
+                "type": "string"
+              },
+              "sha256": {
+                "pattern": "^[a-f0-9]{64}$",
+                "type": "string"
+              },
+              "size_bytes": {
+                "maximum": 33554432,
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "path",
+              "sha256",
+              "size_bytes"
+            ],
+            "type": "object"
+          },
+          "maxItems": 256,
+          "type": "array"
+        }
+      },
+      "required": [
+        "historical_manifest_sha256",
+        "historical_archive_sha256",
+        "members"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "format",
+    "format_version",
+    "purpose",
+    "operation_id",
+    "created_at_utc",
+    "authority",
+    "deployment",
+    "reference",
+    "records",
+    "release_reference",
+    "implementations",
+    "policy"
+  ],
+  "title": "PROPOSED root-controlled expected-deployment attestation; NOT an instance or authority",
+  "type": "object"
+}

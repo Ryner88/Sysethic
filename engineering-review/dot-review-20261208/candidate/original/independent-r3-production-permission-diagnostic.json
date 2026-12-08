@@ -1,0 +1,57 @@
+{
+  "configuration_keys": [
+    "branch.main.merge",
+    "branch.main.remote",
+    "core.bare",
+    "core.filemode",
+    "core.logallrefupdates",
+    "core.repositoryformatversion",
+    "remote.origin.fetch",
+    "remote.origin.url"
+  ],
+  "configuration_policy": "PASS",
+  "configuration_values_and_remote_urls": "SUPPRESSED",
+  "directory_metadata": [
+    {
+      "device": 64770,
+      "gid": 987,
+      "inode": 34602,
+      "mode": "0750",
+      "path": "/opt/saaoe",
+      "policy_pass": true,
+      "uid": 996
+    },
+    {
+      "device": 64770,
+      "gid": 987,
+      "inode": 34703,
+      "mode": "0775",
+      "path": "/opt/saaoe/.git",
+      "policy_pass": false,
+      "uid": 996
+    },
+    {
+      "device": 64770,
+      "gid": 987,
+      "inode": 36076,
+      "mode": "0775",
+      "path": "/opt/saaoe/.git/objects",
+      "policy_pass": false,
+      "uid": 996
+    },
+    {
+      "device": 64770,
+      "gid": 987,
+      "inode": 36072,
+      "mode": "0775",
+      "path": "/opt/saaoe/.git/refs",
+      "policy_pass": false,
+      "uid": 996
+    }
+  ],
+  "observation_timestamp": "NOT_RECORDED_IN_FOLLOWUP_OUTPUT",
+  "production_repository_modified": false,
+  "services_started": 0,
+  "source": "authenticated_operator_terminal_sanitized_result",
+  "writes": 0
+}

@@ -1,0 +1,15 @@
+test_arbitrary_unit_denied (__main__.Lifetime.test_arbitrary_unit_denied) ... ok
+test_conserved_operation_partitions (__main__.Lifetime.test_conserved_operation_partitions) ... ok
+test_expired_budget_prevents_reference (__main__.Lifetime.test_expired_budget_prevents_reference) ... ok
+test_fixed_refunit_and_authenticated_sender (__main__.Lifetime.test_fixed_refunit_and_authenticated_sender) ... ok
+test_forged_sender_denied (__main__.Lifetime.test_forged_sender_denied) ... ok
+test_installed_library_hash_and_symbols (__main__.Lifetime.test_installed_library_hash_and_symbols) ... ok
+test_native_error_fail_closed (__main__.Lifetime.test_native_error_fail_closed) ... ok
+test_nonroot_lease_rejected_before_bus (__main__.Lifetime.test_nonroot_lease_rejected_before_bus) ... ok
+test_tail_reads_cannot_exceed_reserved_partition (__main__.Lifetime.test_tail_reads_cannot_exceed_reserved_partition) ... ok
+test_tail_reservation_is_cumulative (__main__.Lifetime.test_tail_reservation_is_cumulative) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.021s
+
+OK

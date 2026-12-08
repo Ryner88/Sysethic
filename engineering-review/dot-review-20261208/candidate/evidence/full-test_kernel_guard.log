@@ -1,0 +1,8 @@
+test_actual_read_only_kernel_policy (__main__.Kernel.test_actual_read_only_kernel_policy) ... ok
+test_disabled_policy_rejected (__main__.Kernel.test_disabled_policy_rejected) ... ok
+test_unbounded_policy_rejected (__main__.Kernel.test_unbounded_policy_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK

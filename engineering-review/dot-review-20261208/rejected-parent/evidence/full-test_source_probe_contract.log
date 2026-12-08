@@ -1,0 +1,12 @@
+test_bad_protocol (__main__.ProbeTests.test_bad_protocol) ... ok
+test_get_once_no_body_or_credentials (__main__.ProbeTests.test_get_once_no_body_or_credentials) ... ok
+test_header_budget (__main__.ProbeTests.test_header_budget) ... ok
+test_no_redirect_or_auth_library (__main__.ProbeTests.test_no_redirect_or_auth_library) ... ok
+test_reviewed_functions_present (__main__.ProbeTests.test_reviewed_functions_present) ... ok
+test_truncated_header (__main__.ProbeTests.test_truncated_header) ... ok
+test_wrong_status_no_retry (__main__.ProbeTests.test_wrong_status_no_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.018s
+
+OK

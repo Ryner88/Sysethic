@@ -1,0 +1,54 @@
+test_ancestor (test_attestation.Schema.test_ancestor) ... ok
+test_changed_commit (test_attestation.Schema.test_changed_commit) ... ok
+test_changed_order (test_attestation.Schema.test_changed_order) ... ok
+test_changed_tree (test_attestation.Schema.test_changed_tree) ... ok
+test_depth (test_attestation.Schema.test_depth) ... ok
+test_duplicate_json (test_attestation.Schema.test_duplicate_json) ... ok
+test_duplicate_record (test_attestation.Schema.test_duplicate_record) ... ok
+test_exact (test_attestation.Schema.test_exact) ... ok
+test_integer_bound (test_attestation.Schema.test_integer_bound) ... ok
+test_link_binding (test_attestation.Schema.test_link_binding) ... ok
+test_naive_timestamp (test_attestation.Schema.test_naive_timestamp) ... ok
+test_nan (test_attestation.Schema.test_nan) ... ok
+test_size (test_attestation.Schema.test_size) ... ok
+test_traversal (test_attestation.Schema.test_traversal) ... ok
+test_unknown_field (test_attestation.Schema.test_unknown_field) ... ok
+test_unsupported_git_mode (test_attestation.Schema.test_unsupported_git_mode) ... ok
+test_wrong_operation (test_attestation.Schema.test_wrong_operation) ... ok
+test_budget_poisoned (__main__.Trees.test_budget_poisoned) ... ok
+test_changed (__main__.Trees.test_changed) ... ok
+test_changed_link (__main__.Trees.test_changed_link) ... ok
+test_directory_budget (__main__.Trees.test_directory_budget) ... ok
+test_directory_replace (__main__.Trees.test_directory_replace) ... ok
+test_exact (__main__.Trees.test_exact) ... ok
+test_exclusion_is_not_link_permission (__main__.Trees.test_exclusion_is_not_link_permission) ... ok
+test_fd_budget (__main__.Trees.test_fd_budget) ... ok
+test_git_execution_impossible (__main__.Trees.test_git_execution_impossible) ... ok
+test_individual_bound (__main__.Trees.test_individual_bound) ... ok
+test_interrupted (__main__.Trees.test_interrupted) ... ok
+test_large_stream (__main__.Trees.test_large_stream) ... ok
+test_link (__main__.Trees.test_link) ... ok
+test_metadata_budget (__main__.Trees.test_metadata_budget) ... ok
+test_midstream_mutation (__main__.Trees.test_midstream_mutation) ... ok
+test_missing (__main__.Trees.test_missing) ... ok
+test_mount_transition (__main__.Trees.test_mount_transition) ... ok
+test_mutate_between_passes (__main__.Trees.test_mutate_between_passes) ... ok
+test_namespace_addition (__main__.Trees.test_namespace_addition) ... ok
+test_namespace_budget (__main__.Trees.test_namespace_budget) ... ok
+test_regular_substituted_by_link (__main__.Trees.test_regular_substituted_by_link) ... ok
+test_time_budget (__main__.Trees.test_time_budget) ... ok
+test_untracked_fifo (__main__.Trees.test_untracked_fifo) ... ok
+test_untracked_link (__main__.Trees.test_untracked_link) ... ok
+test_no_overwrite (__main__.Publications.test_no_overwrite) ... ok
+test_publish (__main__.Publications.test_publish) ... ok
+test_readwrite_fd_rejected (__main__.Publications.test_readwrite_fd_rejected) ... ok
+test_symlink_stage (__main__.Publications.test_symlink_stage) ... ok
+test_uncertain_kept (__main__.Publications.test_uncertain_kept) ... ok
+test_wrong_mode (__main__.Publications.test_wrong_mode) ... ok
+test_wrong_operation_publication (__main__.Publications.test_wrong_operation_publication) ... ok
+test_wrong_owner (__main__.Publications.test_wrong_owner) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.972s
+
+OK

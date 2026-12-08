@@ -1,0 +1,8 @@
+{
+  "tests": 49,
+  "passes": 49,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "scope": "legacy schema/verifier/publication assertions ported to mandatory context; obsolete v1 delivery API excluded"
+}

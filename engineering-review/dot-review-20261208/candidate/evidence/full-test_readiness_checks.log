@@ -1,0 +1,15 @@
+test_actual_pinned_release_allowlist_without_execution (__main__.Admission.test_actual_pinned_release_allowlist_without_execution) ... ok
+test_capacity_includes_verification_copy (__main__.Admission.test_capacity_includes_verification_copy) ... ok
+test_changed_source_pin_rejected (__main__.Admission.test_changed_source_pin_rejected) ... ok
+test_content_growth_fails_closed (__main__.Admission.test_content_growth_fails_closed) ... ok
+test_exact_capacity_boundary (__main__.Admission.test_exact_capacity_boundary) ... ok
+test_inode_shortage (__main__.Admission.test_inode_shortage) ... ok
+test_negative_measurement_rejected (__main__.Admission.test_negative_measurement_rejected) ... ok
+test_path_traversal_rejected (__main__.Admission.test_path_traversal_rejected) ... ok
+test_restore_allocation_not_silently_assumed (__main__.Admission.test_restore_allocation_not_silently_assumed) ... ok
+test_unsupported_execution_expression_rejected (__main__.Admission.test_unsupported_execution_expression_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.016s
+
+OK

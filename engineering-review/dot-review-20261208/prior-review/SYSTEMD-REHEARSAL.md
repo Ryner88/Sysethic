@@ -1,0 +1,3 @@
+# Systemd rehearsal report — NOT EXECUTED
+
+Blocked by F-01 and missing independent acceptance. No units were started. Existing static profile checks and historical rehearsals do not establish this candidate's runtime acceptance. After a repaired candidate is independently accepted, prepare an exact hash-bound synthetic rehearsal with unique units, actual PID1/caller verification, root-to-service descriptors, root-private attempt layout, timeout/cancellation, sandbox restrictions, journal correlation and unloaded-unit cleanup. Obtain separate explicit authorization and subsequent independent runtime acceptance.

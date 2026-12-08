@@ -1,0 +1,15 @@
+test_capability_expansion (__main__.Identity.test_capability_expansion) ... ok
+test_changed_manager_owner (__main__.Identity.test_changed_manager_owner) ... ok
+test_empty_invocation (__main__.Identity.test_empty_invocation) ... ok
+test_exact_identity (__main__.Identity.test_exact_identity) ... ok
+test_notification_extension (__main__.Identity.test_notification_extension) ... ok
+test_restart_policy (__main__.Identity.test_restart_policy) ... ok
+test_write_path_expansion (__main__.Identity.test_write_path_expansion) ... ok
+test_wrong_cgroup (__main__.Identity.test_wrong_cgroup) ... ok
+test_wrong_main_pid (__main__.Identity.test_wrong_main_pid) ... ok
+test_wrong_unit (__main__.Identity.test_wrong_unit) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.025s
+
+OK

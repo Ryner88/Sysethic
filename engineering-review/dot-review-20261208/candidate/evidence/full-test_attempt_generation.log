@@ -1,0 +1,15 @@
+test_boolean_is_not_authority (__main__.Generation.test_boolean_is_not_authority) ... ok
+test_generation_does_not_traverse_private_attempt_root (__main__.Generation.test_generation_does_not_traverse_private_attempt_root) ... ok
+test_late_occupied_attempt_prevents_draft (__main__.Generation.test_late_occupied_attempt_prevents_draft) ... ok
+test_legacy_without_root_observer_still_rejects_private_root (__main__.Generation.test_legacy_without_root_observer_still_rejects_private_root) ... ok
+test_replayed_phase_rejected (__main__.Generation.test_replayed_phase_rejected) ... ok
+test_transport_authority_rejected (__main__.Generation.test_transport_authority_rejected) ... ok
+test_wrong_authorization_hash_rejected (__main__.Generation.test_wrong_authorization_hash_rejected) ... ok
+test_wrong_capture_hash_rejected (__main__.Generation.test_wrong_capture_hash_rejected) ... ok
+test_wrong_operation_rejected (__main__.Generation.test_wrong_operation_rejected) ... ok
+test_wrong_path_rejected (__main__.Generation.test_wrong_path_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 10.131s
+
+OK

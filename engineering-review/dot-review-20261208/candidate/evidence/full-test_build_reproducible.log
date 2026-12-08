@@ -1,0 +1,7 @@
+test_hash_literals_are_not_diagnostic_codes (__main__.Reproducible.test_hash_literals_are_not_diagnostic_codes) ... ok
+test_two_consecutive_builds_have_identical_hashes (__main__.Reproducible.test_two_consecutive_builds_have_identical_hashes) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 2.589s
+
+OK

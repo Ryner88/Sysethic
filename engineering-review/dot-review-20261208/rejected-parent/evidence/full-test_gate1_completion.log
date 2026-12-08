@@ -1,0 +1,16 @@
+test_budget_reset_before_claim (__main__.Completion.test_budget_reset_before_claim) ... ok
+test_continuation_preserves_deadline_and_spent_counters (__main__.Completion.test_continuation_preserves_deadline_and_spent_counters) ... ok
+test_continuation_rejects_other_boot (__main__.Completion.test_continuation_rejects_other_boot) ... ok
+test_end_to_end_qualification_specification_and_completion (__main__.Completion.test_end_to_end_qualification_specification_and_completion) ... ok
+test_exhausted_content_budget_before_claim (__main__.Completion.test_exhausted_content_budget_before_claim) ... ok
+test_expired_authorization_before_claim (__main__.Completion.test_expired_authorization_before_claim) ... ok
+test_failed_adoption_never_completes_or_retries (__main__.Completion.test_failed_adoption_never_completes_or_retries) ... ok
+test_failed_context_before_claim (__main__.Completion.test_failed_context_before_claim) ... ok
+test_unauthorized_operation (__main__.Completion.test_unauthorized_operation) ... ok
+test_wrong_scope_before_claim (__main__.Completion.test_wrong_scope_before_claim) ... ok
+test_wrong_source_invocation_before_claim (__main__.Completion.test_wrong_source_invocation_before_claim) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 15.681s
+
+OK

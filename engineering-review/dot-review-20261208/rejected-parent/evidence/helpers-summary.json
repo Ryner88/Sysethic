@@ -1,0 +1,11 @@
+{
+  "scope": "inherited tests executed against current candidate components",
+  "tests": 65,
+  "passes": 64,
+  "failures": 0,
+  "errors": 0,
+  "skips": 1,
+  "skip_reasons": [
+    "Real age executable unavailable; no private identities are generated"
+  ]
+}

@@ -1,0 +1,15 @@
+test_different_candidate (__main__.Entry.test_different_candidate) ... ok
+test_duplicate_json_fields_rejected (__main__.Entry.test_duplicate_json_fields_rejected) ... ok
+test_exact_synthetic_acceptances (__main__.Entry.test_exact_synthetic_acceptances) ... ok
+test_future_acceptance_not_valid (__main__.Entry.test_future_acceptance_not_valid) ... ok
+test_invalid_reviewer (__main__.Entry.test_invalid_reviewer) ... ok
+test_missing_independent_evidence (__main__.Entry.test_missing_independent_evidence) ... ok
+test_no_review_no_authority (__main__.Entry.test_no_review_no_authority) ... ok
+test_no_runtime_acceptance (__main__.Entry.test_no_runtime_acceptance) ... ok
+test_nonroot_main_cannot_reach_source_observation (__main__.Entry.test_nonroot_main_cannot_reach_source_observation) ... ok
+test_oversized_acceptance_rejected (__main__.Entry.test_oversized_acceptance_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.012s
+
+OK

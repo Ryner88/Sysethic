@@ -1,0 +1,10 @@
+test_duplicate_claim_prevents_second_start (__main__.Launcher.test_duplicate_claim_prevents_second_start) ... ok
+test_fixed_finalizer_only (__main__.Launcher.test_fixed_finalizer_only) ... ok
+test_hash_substitution (__main__.Launcher.test_hash_substitution) ... ok
+test_occupied_unit_rejected (__main__.Launcher.test_occupied_unit_rejected) ... ok
+test_wrong_runtime_authorization (__main__.Launcher.test_wrong_runtime_authorization) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.155s
+
+OK

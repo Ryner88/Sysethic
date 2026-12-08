@@ -1,0 +1,28 @@
+{
+  "actual_privileged_test_gate": "UNVERIFIED",
+  "approved_v3_sha256": "7663b873500178a995385812151d05b41b330c86912c956dd43946480ad98697",
+  "baseline_manifest_sha256": "3fbc685fbff4076c100e9d93a5aa81fab022e6fbcfd1d42c80a3d3c109099647",
+  "baseline_staging": "/usr/local/lib/saaoe/manual-qualification/coordinated-workflow-v1-20261115",
+  "complete_v1_to_v2_diff_sha256": "35ed7d8bcfbe860739998793d9a3f92b0d6ac98d39d7d51c1fe8f3ef0b2b4e0e",
+  "component_sha256": {
+    "dispatcher_entry.py": "416c42a56f985ab8909cb4c8b4863642c2ad3e2f157bbf02cb0ff6a2c7af9d4d",
+    "privileged_adoption.py": "39f9427ebcf198c7523a66f883df46a1eded73ae493d973ec6c2a0e7b2f24284",
+    "privileged_dispatcher.py": "e3aba829bbfeb677389a0f05be86afbf326cbc078a4a9cadd371c18b2a640693",
+    "qualification_producer.py": "0bc4ca919bc420b19530a3041233dacb0e0456d15f387984cf5c8ec464c1ece9",
+    "specification_generator.py": "43c32c660bb16296c16d35415a44ee13e4f84f92347b2551fe98318113c11b29",
+    "v3_contract.json": "6752d76ee9dd3a03cee63effa9f043342c3465d27bcd86f0f929e202cae7df3b",
+    "v3_semantics.py": "8e01947281066a53bbe46401c9e72d89300ffb00a091c3c1ba5a46f8a57bb262",
+    "workflow_common.py": "5e4c3b538b92e2507f6d3ad75af8608632d133e5c07eea9e4029bca5d5793936"
+  },
+  "created_at_utc": "2026-11-15T03:57:42.594552+00:00",
+  "current_review_workspace": "/tmp/sysethic-workflow-review-v2-20261115",
+  "frozen_offhost_sha256": "bfb291db766af78ac84295cf5cb09f795d13468658c2eef230da52db26fb961a",
+  "frozen_recovery_sha256": "78af78eaadbbe22fbb57d106c69492af66b3026b588c7913e30ba3306b001ae7",
+  "frozen_test_dependencies": "copied from repository as data; no writable-repository imports in privileged probe",
+  "intended_staging_root": "/usr/local/lib/saaoe/manual-qualification/coordinated-workflow-v2-20261115",
+  "local_journal_documentation": "/usr/share/man/man7/systemd.journal-fields.7.gz",
+  "production_execution": "HOLD",
+  "readiness_change": "new test copy only; exclusive atomic publication of fully written PID",
+  "test_diff_sha256": "346ceb0948bc4f97a104374a4ae9120d80c5fc1218307094bcc274a25a77b9bf",
+  "v3_semantics_derivation": "literal source extraction; every extracted function AST identical"
+}

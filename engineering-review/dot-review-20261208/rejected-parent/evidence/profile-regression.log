@@ -1,0 +1,26 @@
+test_actual_trusted_runtime_image (__main__.Profiles.test_actual_trusted_runtime_image) ... ok
+test_capability_expansion (__main__.Profiles.test_capability_expansion) ... ok
+test_changed_runtime_hash (__main__.Profiles.test_changed_runtime_hash) ... ok
+test_credentials_must_be_hidden (__main__.Profiles.test_credentials_must_be_hidden) ... ok
+test_cross_operation_output (__main__.Profiles.test_cross_operation_output) ... ok
+test_exact_profile (__main__.Profiles.test_exact_profile) ... ok
+test_family_blacklist_not_allowlist (__main__.Profiles.test_family_blacklist_not_allowlist) ... ok
+test_later_unit_start_cannot_extend_absolute_deadline (__main__.Profiles.test_later_unit_start_cannot_extend_absolute_deadline) ... ok
+test_missing_no_new_privileges (__main__.Profiles.test_missing_no_new_privileges) ... ok
+test_missing_noexec (__main__.Profiles.test_missing_noexec) ... ok
+test_network_family_expansion (__main__.Profiles.test_network_family_expansion) ... ok
+test_notify_extension_disallowed (__main__.Profiles.test_notify_extension_disallowed) ... ok
+test_oversized_fd_limit (__main__.Profiles.test_oversized_fd_limit) ... ok
+test_permissive_umask (__main__.Profiles.test_permissive_umask) ... ok
+test_profile_factory_refuses_exhausted_launch_window (__main__.Profiles.test_profile_factory_refuses_exhausted_launch_window) ... ok
+test_profile_factory_subtracts_elapsed_and_startup (__main__.Profiles.test_profile_factory_subtracts_elapsed_and_startup) ... ok
+test_service_writable_python_path_rejected (__main__.Profiles.test_service_writable_python_path_rejected) ... ok
+test_stop_grace_cannot_extend_absolute_deadline (__main__.Profiles.test_stop_grace_cannot_extend_absolute_deadline) ... ok
+test_timeout_expansion (__main__.Profiles.test_timeout_expansion) ... ok
+test_untrusted_operation_string (__main__.Profiles.test_untrusted_operation_string) ... ok
+test_wrong_output_root (__main__.Profiles.test_wrong_output_root) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.128s
+
+OK

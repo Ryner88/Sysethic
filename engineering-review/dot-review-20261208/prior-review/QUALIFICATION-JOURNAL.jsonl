@@ -1,0 +1,4 @@
+{"candidate_manifest": "de174cd4181d052b9e71c224382dae043454d1ce8d5d2860a97a20df4362ceaf", "event": "SEALED_CANDIDATE_AUTHENTICATED", "time": "2026-12-08T17:36:43.761619+00:00"}
+{"event": "F01_REPRODUCED_IN_DISPOSABLE_FIXTURE", "production_operations": 0, "time": "2026-12-08T17:36:43.761619+00:00"}
+{"event": "SUPPLEMENTAL_SYNTHETIC_REAL_AGE_ENCRYPTION_PASS", "original_skip_unchanged": true, "time": "2026-12-08T17:36:43.761619+00:00"}
+{"event": "SECURITY_ACCEPTANCE_BLOCKED", "finding": "F-01", "independent_acceptance": false, "time": "2026-12-08T17:36:43.761619+00:00"}

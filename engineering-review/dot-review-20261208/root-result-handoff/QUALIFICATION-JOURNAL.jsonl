@@ -1,0 +1,3 @@
+{"candidate_manifest": "970e65658c9c1b1314b5e76fcef084d880825667763be9542a0d2b3fbd1cefc4", "event": "SEALED_REPAIR_REAUTHENTICATED"}
+{"event": "OPERATOR_ROOT_FIXTURES_PASS", "evidence_manifest": "7c71a46278264b37846174a1e458fa2b328f58536ce56559b2822ab011e7b4fb", "independent_acceptance": false, "passes": 28}
+{"event": "INDEPENDENT_REVIEW_REQUIRED", "production_execution": "HOLD", "systemd_runtime": "UNVERIFIED"}

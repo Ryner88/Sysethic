@@ -1,0 +1,9 @@
+test_completion_fixture_changes_attempt_root_to_actor_ownership (__main__.Review.test_completion_fixture_changes_attempt_root_to_actor_ownership) ... ok
+test_production_transport_requires_root_private_attempt_parent (__main__.Review.test_production_transport_requires_root_private_attempt_parent) ... ok
+test_real_age_equivalent_fixture_with_installed_trusted_binary (__main__.Review.test_real_age_equivalent_fixture_with_installed_trusted_binary) ... ok
+test_valid_qualification_cannot_generate_spec_with_inaccessible_attempt_parent (__main__.Review.test_valid_qualification_cannot_generate_spec_with_inaccessible_attempt_parent) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.216s
+
+OK

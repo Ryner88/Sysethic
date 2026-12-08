@@ -1,0 +1,96 @@
+{
+  "candidate_reader_sha256": "c0f220e34828c479e6fd37b23dbf3a1ac79fb01d119847afcd1c3ccfbc84ff7e",
+  "production_operations": 0,
+  "results": [
+    {
+      "accepted": true,
+      "accounting": {
+        "continuation_lines": 0,
+        "logical_fields": 4,
+        "maximum_field_bytes": 24,
+        "physical_header_lines": 4,
+        "repeated_occurrences": 0
+      },
+      "bytes": 25885,
+      "email_defects": [],
+      "email_logical_fields": 604,
+      "identity": [
+        "Synthetic-Package",
+        "1.0"
+      ],
+      "probe": "unicode_separator_logical_header_budget",
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "accounting": {
+        "continuation_lines": 0,
+        "logical_fields": 4,
+        "maximum_field_bytes": 24,
+        "physical_header_lines": 4,
+        "repeated_occurrences": 0
+      },
+      "bytes": 90385,
+      "email_defects": [],
+      "email_logical_fields": 2104,
+      "identity": [
+        "Synthetic-Package",
+        "1.0"
+      ],
+      "probe": "unicode_separator_physical_header_budget",
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "accounting": {
+        "continuation_lines": 0,
+        "logical_fields": 4,
+        "maximum_field_bytes": 24,
+        "physical_header_lines": 4,
+        "repeated_occurrences": 0
+      },
+      "bytes": 200504,
+      "email_defects": [],
+      "email_logical_fields": 5,
+      "identity": [
+        "Synthetic-Package",
+        "1.0"
+      ],
+      "probe": "unicode_separator_folded_field_budget",
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "accounting": {
+        "continuation_lines": 0,
+        "logical_fields": 4,
+        "maximum_field_bytes": 24,
+        "physical_header_lines": 4,
+        "repeated_occurrences": 0
+      },
+      "bytes": 5504,
+      "email_defects": [],
+      "email_logical_fields": 5,
+      "identity": [
+        "Synthetic-Package",
+        "1.0"
+      ],
+      "probe": "unicode_separator_continuation_budget",
+      "reason": null
+    },
+    {
+      "credential_loaded": false,
+      "fixture_only": true,
+      "hook_executed": true,
+      "probe": "service_writable_git_fsmonitor_hook",
+      "workflow_environment_reproduced": true
+    },
+    {
+      "actual_records_after": 3,
+      "change_detected": false,
+      "fixture_only": true,
+      "probe": "metadata_root_addition_during_second_pass",
+      "returned_records": 2
+    }
+  ]
+}

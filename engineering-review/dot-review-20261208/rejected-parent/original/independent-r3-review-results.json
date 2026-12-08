@@ -1,0 +1,108 @@
+{
+  "application_inventory": "PASS_EXACT_28_RECORDS",
+  "new_findings": [
+    {
+      "detail": "Production Git metadata directories0775 fail unchanged directory trust policy; commit/clean/object acceptance not reached.",
+      "id": "R3-COMPAT-01",
+      "severity": "MEDIUM_OPERATIONAL_BLOCKER"
+    },
+    {
+      "detail": "Git reference traversal has no global directory-visit budget; proof-record limit counts files, not empty directories. Reduced-threshold synthetic probe accepted75 visited directories with limit16 and4 proof records.",
+      "id": "R3-RESOURCE-02",
+      "severity": "LOW"
+    }
+  ],
+  "original_findings": {
+    "git_executable_integrations": "PASS",
+    "late_inventory_namespace_mutation": "PASS_WITH_DOCUMENTED_OBSERVATION_WINDOWS",
+    "unicode_framing": "PASS"
+  },
+  "production_execution": "HOLD",
+  "production_repository": "FAIL_DIRECTORY_POLICY",
+  "recommendation": "READY FOR TARGETED REPAIR",
+  "regressions": {
+    "boundary_and_window_followup": {
+      "errors": 0,
+      "failures": 0,
+      "skips": 0,
+      "tests_run": 4
+    },
+    "candidate": {
+      "denied_network_events": [],
+      "errors": 0,
+      "failures": 0,
+      "mode": "candidate",
+      "production_credentials_loaded": false,
+      "production_workflow_executed": false,
+      "skips": 0,
+      "tests_run": 280
+    },
+    "fresh_privileged": {
+      "actual_uid_gid_transitions": true,
+      "errors": 0,
+      "failures": 0,
+      "tests_run": 14
+    },
+    "helpers": {
+      "denied_network_events": [],
+      "errors": 0,
+      "failures": 0,
+      "mode": "helpers",
+      "production_credentials_loaded": false,
+      "production_workflow_executed": false,
+      "skips": 1,
+      "tests_run": 65
+    },
+    "historical": {
+      "errors": 0,
+      "failures": 0,
+      "skips": 0,
+      "tests_run": 17
+    },
+    "reviewer_adversarial_initial": {
+      "errors": 0,
+      "explanation": "Two mutations before first file observation and two after final file observation were accepted; initial assertion demanded rejection outside observable windows.",
+      "failed_methods": 1,
+      "failed_subtest_assertions": 4,
+      "passed_methods": 9,
+      "skips": 0,
+      "test_methods": 10
+    }
+  },
+  "report_prepared_at_utc": "2026-11-17T19:07:25.313177+00:00",
+  "root_audit": {
+    "actor_gid": 987,
+    "actor_uid": 996,
+    "application_inventory_compatibility": "PASS",
+    "b2_requests": 0,
+    "candidate_files": 97,
+    "candidate_manifest_sha256": "471ff1831b3f2ef86e3729103caad54e94f9f578fff98052f97886c6a6b7ec67",
+    "completed_at_utc": "2026-11-17T18:58:33.703860+00:00",
+    "evidence_manifest_sha256": "d356026aef1551a676f26c12b397798d7e2432065ad1366c76b455e9a0168e73",
+    "evidence_path": "/tmp/sysethic-independent-metadata-r3-root-2rs2l0mr",
+    "fresh_privileged_tests": {
+      "actual_uid_gid_transitions": true,
+      "errors": 0,
+      "failures": 0,
+      "tests_run": 14
+    },
+    "historical_and_operation_evidence_unchanged": true,
+    "prior_evidence_files": 6,
+    "prior_evidence_manifest_sha256": "6c3b661d23d0eaf39de3a20e101d3885b4e5ec6276beb2dd0b05884b159630b2",
+    "production_execution": "HOLD",
+    "production_git_reason": "metadata_directory_owner_or_mode",
+    "production_git_unchanged": true,
+    "production_operations": 0,
+    "production_repository_compatibility": "FAIL",
+    "root_ownership_permissions": "PASS:root:root directories0700 files0600 no_symlinks",
+    "services_started": 0,
+    "source": "authenticated_operator_terminal_sanitized_result",
+    "started_at_utc": "2026-11-17T18:58:07.828178+00:00"
+  },
+  "sandbox": {
+    "runtime": "UNVERIFIED_NOT_STARTED",
+    "separate_authorization_required": true,
+    "static_verification": "PASS"
+  },
+  "trusted_interpreter": "PASS"
+}

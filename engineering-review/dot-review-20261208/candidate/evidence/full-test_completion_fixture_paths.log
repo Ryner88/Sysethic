@@ -1,0 +1,9 @@
+test_attempt_parent_excluded_from_actor_ownership_list (__main__.Paths.test_attempt_parent_excluded_from_actor_ownership_list) ... ok
+test_inaccessible_parent_fails_before_attempt_allocation (__main__.Paths.test_inaccessible_parent_fails_before_attempt_allocation) ... ok
+test_private_searchable_parent_does_not_create_attempt (__main__.Paths.test_private_searchable_parent_does_not_create_attempt) ... ok
+test_root_fixture_asserts_private_empty_attempt_namespace (__main__.Paths.test_root_fixture_asserts_private_empty_attempt_namespace) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK

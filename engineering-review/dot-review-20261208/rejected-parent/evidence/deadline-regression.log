@@ -1,0 +1,15 @@
+test_absolute_deadline_can_only_reduce (__main__.Deadlines.test_absolute_deadline_can_only_reduce) ... ok
+test_authorization_expiry_during_progress_rejected (__main__.Deadlines.test_authorization_expiry_during_progress_rejected) ... ok
+test_budget_checked_after_native_return_without_callback (__main__.Deadlines.test_budget_checked_after_native_return_without_callback) ... ok
+test_budget_checked_after_original_callback (__main__.Deadlines.test_budget_checked_after_original_callback) ... ok
+test_expired_absolute_deadline_rejected (__main__.Deadlines.test_expired_absolute_deadline_rejected) ... ok
+test_expiry_during_native_progress_rejected (__main__.Deadlines.test_expiry_during_native_progress_rejected) ... ok
+test_no_second_native_backup_after_progress_failure (__main__.Deadlines.test_no_second_native_backup_after_progress_failure) ... ok
+test_original_callback_and_parameters_preserved (__main__.Deadlines.test_original_callback_and_parameters_preserved) ... ok
+test_original_callback_exception_not_swallowed (__main__.Deadlines.test_original_callback_exception_not_swallowed) ... ok
+test_original_expired_before_native_probe_rejected (__main__.Deadlines.test_original_expired_before_native_probe_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.017s
+
+OK

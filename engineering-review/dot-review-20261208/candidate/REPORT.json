@@ -1,0 +1,85 @@
+{
+  "status": "ENGINEERING_REPAIR_PASS_PRIVILEGED_VERIFICATION_PENDING",
+  "candidate": "/tmp/sysethic-capture-bootstrap-r2-tqb533ph",
+  "parent_manifest": "1dc10869907134ccf6a78e52dd38a11c19f8692f3d031216f4b80b9870dcf60f",
+  "parent_privileged_evidence_manifest": "c0e993c7cf180b0c9a332973dab1d8652f702bc747770632c6800f3d79ca55a2",
+  "r1_review_manifest": "0c92c6289ef19e9965f358083e844646b1f42a4c0e05bd8fd5763200b5dc4ccb",
+  "passing_test_executions": 655,
+  "failures": 0,
+  "errors": 0,
+  "skips": 1,
+  "targeted": {
+    "deadline": {
+      "returncode": 0,
+      "tests": 10,
+      "log_sha256": "2cde98ab38d18dacc9dbf0b748c0c89314291faacea4f1abf75c149eae087d87"
+    },
+    "session": {
+      "returncode": 0,
+      "tests": 35,
+      "log_sha256": "672e7ef19472e8e79b132e72f5a1c1047f496b819709da20f4171e1152ad330c"
+    },
+    "profile": {
+      "returncode": 0,
+      "tests": 20,
+      "log_sha256": "801e76d0376a8ddb93837db5f95b48723b1f1f50039f78805895a44a115a63b3"
+    },
+    "coordinator": {
+      "returncode": 0,
+      "tests": 12,
+      "log_sha256": "c49daff53b92645d22332e56493b1221fae6224a5a31fc499d72d7ca4d61d90a"
+    },
+    "inventory": {
+      "returncode": 0,
+      "tests": 12,
+      "log_sha256": "2c4a44dcc0df6db9b2e9c03714b98e3231b1dc9ea84e9bbd4f8ab6a1ca6c3d12"
+    },
+    "adapter": {
+      "returncode": 0,
+      "tests": 35,
+      "log_sha256": "6168e44df9066d61bf338c892e5ac97491482f068428b39d4f5fddbbeaa88bf0"
+    },
+    "attestation": {
+      "returncode": 0,
+      "tests": 112,
+      "log_sha256": "98f89faafeea1621d49ce014c50ad238666ca895796fc368deb27c7cbbf8824e"
+    },
+    "core": {
+      "returncode": 0,
+      "tests": 49,
+      "log_sha256": "ad492fe8aa60fa93b07aed5d4efb3d3477da7005e0523797e1904342f54a7275"
+    }
+  },
+  "baseline": {
+    "scope": "inherited tests executed against current candidate components",
+    "tests": 306,
+    "passes": 306,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "skip_reasons": []
+  },
+  "helpers": {
+    "scope": "inherited tests executed against current candidate components",
+    "tests": 65,
+    "passes": 64,
+    "failures": 0,
+    "errors": 0,
+    "skips": 1,
+    "skip_reasons": [
+      "Real age executable unavailable; no private identities are generated"
+    ]
+  },
+  "privileged_tests_pending": 19,
+  "systemd_delivery_tested": false,
+  "production_execution": "HOLD",
+  "production_operations": 0,
+  "b2_requests": 0,
+  "limitations": [
+    "Production entry remains disabled; no launcher installed",
+    "Independent security acceptance and actual sandbox qualification required",
+    "Filesystem verification remains non-atomic",
+    "Progress guards do not preempt uninterruptible native syscalls; actual timeout/cleanup evidence still required",
+    "Root-owned attestation publication and Gate 1/Gate 2/restore approvals remain separate"
+  ]
+}

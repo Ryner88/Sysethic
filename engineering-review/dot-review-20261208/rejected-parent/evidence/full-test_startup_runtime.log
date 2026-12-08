@@ -1,0 +1,17 @@
+test_control_exact (__main__.Runtime.test_control_exact) ... ok
+test_control_invalid_digest (__main__.Runtime.test_control_invalid_digest) ... ok
+test_control_missing_phase (__main__.Runtime.test_control_missing_phase) ... ok
+test_control_wrong_caller_invocation (__main__.Runtime.test_control_wrong_caller_invocation) ... ok
+test_control_wrong_caller_pid (__main__.Runtime.test_control_wrong_caller_pid) ... ok
+test_control_wrong_operation (__main__.Runtime.test_control_wrong_operation) ... ok
+test_control_wrong_scope_unit (__main__.Runtime.test_control_wrong_scope_unit) ... ok
+test_expired_root_budget_blocks_completion (__main__.Runtime.test_expired_root_budget_blocks_completion) ... ok
+test_failed_exit_not_accepted (__main__.Runtime.test_failed_exit_not_accepted) ... ok
+test_restarted_unit_not_accepted (__main__.Runtime.test_restarted_unit_not_accepted) ... ok
+test_success_requires_exact_invocation (__main__.Runtime.test_success_requires_exact_invocation) ... ok
+test_unloaded_unit_not_inferred_success (__main__.Runtime.test_unloaded_unit_not_inferred_success) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.014s
+
+OK

@@ -1,0 +1,320 @@
+{
+  "scope": "fresh sequential synthetic executions; inherited tests overlap; root transitions and systemd observations modeled where specified; no real B2",
+  "suites": [
+    {
+      "suite": "capture_and_attestation",
+      "returncode": 0,
+      "tests": 286,
+      "failures": null,
+      "errors": null,
+      "skips": null,
+      "log_sha256": "4d0df18e969f833501827551e81d8b660347663454b115fd1147d34ad43c82ed",
+      "elapsed_seconds": 40.2
+    },
+    {
+      "suite": "baseline",
+      "returncode": 0,
+      "tests": 306,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "14a2dc539f6f59c6f08d60be81853b53af01b9fe30ea1857271d2c1ea4e00078",
+      "elapsed_seconds": 113.959
+    },
+    {
+      "suite": "helpers",
+      "returncode": 0,
+      "tests": 65,
+      "failures": 0,
+      "errors": 0,
+      "skips": 1,
+      "log_sha256": "84162447cd08a3d6f5e44bb5588c29177c0ea44a8e09185f903e48ec5e8db811",
+      "elapsed_seconds": 26.774
+    },
+    {
+      "suite": "test_startup_bridge",
+      "returncode": 0,
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "5a6c12c984aa1fec272982b6d8e4dd0da8d03c38fcbdb1c132823c9041a11799",
+      "elapsed_seconds": 0.475
+    },
+    {
+      "suite": "test_startup_broker_identity",
+      "returncode": 0,
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "4aac7fb861cdecefa910a57e95393cb0189c9d0f49cd62cc4420c2cc60a1e09c",
+      "elapsed_seconds": 0.492
+    },
+    {
+      "suite": "test_startup_build",
+      "returncode": 0,
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "6adbebbdab709adcd03bb48be6a431178efe53ebcd66d97dad2b630af2489bd2",
+      "elapsed_seconds": 0.703
+    },
+    {
+      "suite": "test_build_reproducible",
+      "returncode": 0,
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "3ce26a65ced81012c021a7f54d2b525262c774a267164f9531cda2d0a24ad808",
+      "elapsed_seconds": 2.531
+    },
+    {
+      "suite": "test_startup_credentials",
+      "returncode": 0,
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "f3cadcd2a2617240604174ec85efb6078abf27da9e0e378fe01944e572cb36ac",
+      "elapsed_seconds": 0.392
+    },
+    {
+      "suite": "test_startup_launcher",
+      "returncode": 0,
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "2077ad7343774938ed183616c68dcbd8879ba91f9ebbb5ccebcc60c803cad6d6",
+      "elapsed_seconds": 1.077
+    },
+    {
+      "suite": "test_startup_runtime",
+      "returncode": 0,
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "aa48f4f0e2e63fc3873cb518e6193aa2d3113e132a9b5b7d10b8fe7124fe614b",
+      "elapsed_seconds": 0.872
+    },
+    {
+      "suite": "test_captured_qualification",
+      "returncode": 0,
+      "tests": 21,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "e334293ab9ab05f770f9b835c34c27e7d8d8105cd0bd8db8d064df849bcd0892",
+      "elapsed_seconds": 26.02
+    },
+    {
+      "suite": "test_completion_journal",
+      "returncode": 0,
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "eaa84a542981e882fcf6cc5c6cb982b0c571510026d1ace4485cccf72aa9864c",
+      "elapsed_seconds": 0.532
+    },
+    {
+      "suite": "test_capture_evidence",
+      "returncode": 0,
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "28df68d433cfdc28d13da3ebfe893c4869d1ffc41cf8655261bbf428ce550e98",
+      "elapsed_seconds": 12.014
+    },
+    {
+      "suite": "test_gate1_completion",
+      "returncode": 0,
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "62e42199dbfd39c80eecac2b87096caf6bcc386731073fdc11a40c15768c92a4",
+      "elapsed_seconds": 16.356
+    },
+    {
+      "suite": "test_completion_observer",
+      "returncode": 0,
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "305516179ee24f6f3c68994bbf3991b8c78c50e8d438bfc5880f63783ce2ee72",
+      "elapsed_seconds": 9.404
+    },
+    {
+      "suite": "test_completion_profile",
+      "returncode": 0,
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "d7b331c07220732aeb5d2998725174def6a9d8e0f323160eb269d5257a122505",
+      "elapsed_seconds": 0.479
+    },
+    {
+      "suite": "test_finalizer_launcher",
+      "returncode": 0,
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "7b072151a16afd55d9c664197cef9aa4c99412ee91ef94c59ec38dc5ef38fbce",
+      "elapsed_seconds": 0.768
+    },
+    {
+      "suite": "test_operator_entry",
+      "returncode": 0,
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "22cb8ba2183947147fdd7864011285b9550dc3270384e0523bf90458d1ab5b5e",
+      "elapsed_seconds": 0.256
+    },
+    {
+      "suite": "test_authority_fixture_contract",
+      "returncode": 0,
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "d5a4b7ae9144ab344fca67ebce271730c46432b75a7db107fcbd010fe68625a4",
+      "elapsed_seconds": 0.337
+    },
+    {
+      "suite": "test_completion_fixture_identity",
+      "returncode": 0,
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "be152658d5569975b77df41728404f76e414ad69f539e017ce6e99888541189c",
+      "elapsed_seconds": 6.933
+    },
+    {
+      "suite": "test_completion_fixture_paths",
+      "returncode": 0,
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "115fc9f181296e506ca881e724b8e4da3f5e8317ab6aea81c9abc1f60bcab6ba",
+      "elapsed_seconds": 0.203
+    },
+    {
+      "suite": "test_artifact_descriptors",
+      "returncode": 0,
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "d2811ef53dd6cc0d5266bdba8236ff2cd82146c3b556f0ebe26ade592815ad55",
+      "elapsed_seconds": 0.276
+    },
+    {
+      "suite": "test_safe_validation",
+      "returncode": 0,
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "ab73c31a743c63e13ebb42d2c6e29b249d2b91ea7fb2197aee1cffc0d1b0658b",
+      "elapsed_seconds": 0.305
+    },
+    {
+      "suite": "test_gate_preflight",
+      "returncode": 0,
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "efc4d2463ef644980ee2db1ebf2d982cc040f6b628ff436e476f8fa30ef1e75c",
+      "elapsed_seconds": 0.238
+    },
+    {
+      "suite": "test_readiness_checks",
+      "returncode": 0,
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "6c3035aaa29d1d3faff4598e312b4dd75ba2451cd388cfe4900d3018650f89cb",
+      "elapsed_seconds": 0.297
+    },
+    {
+      "suite": "test_unit_lifetime",
+      "returncode": 0,
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "2635dc4870357c38dfbaf7537327209898f839ac2e2bc1148f7880a8405794a4",
+      "elapsed_seconds": 0.533
+    },
+    {
+      "suite": "test_isolated_verify",
+      "returncode": 0,
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "a6a34dfde27141a35f36fa2abc8e823efda4b44178c9312dd7fa4bf454c60450",
+      "elapsed_seconds": 0.721
+    },
+    {
+      "suite": "test_kernel_guard",
+      "returncode": 0,
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "182e2ddac97d8a081ddfd74e8bbcafe5493219221972636a4da1f615986762d4",
+      "elapsed_seconds": 0.558
+    },
+    {
+      "suite": "test_source_probe_contract",
+      "returncode": 0,
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "67e516bdc9b3b3bf6374ce93d23bb123fec13c402a9855385c35a78e9f0ca46c",
+      "elapsed_seconds": 0.321
+    },
+    {
+      "suite": "test_completion_rpc_deadline",
+      "returncode": 0,
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "8edd6c1cd529c1575eaf9a8d3172f5feddea54dfab3e78604818460098de9448",
+      "elapsed_seconds": 0.431
+    },
+    {
+      "suite": "test_deployment_scale",
+      "returncode": 0,
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "log_sha256": "f27c12c415b63dc1e5ddad36d2e9bce500e0b5dbe689ab55e43b24cb3e707fb4",
+      "elapsed_seconds": 54.944
+    }
+  ],
+  "tests": 906,
+  "all_suites_pass": true,
+  "actual_privileged_execution": false,
+  "actual_systemd_execution": false,
+  "production_operations": 0
+}

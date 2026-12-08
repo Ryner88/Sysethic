@@ -1,0 +1,67 @@
+{
+  "actual_no_new_privileges_kernel_test": "PASS_disposable_unprivileged_child",
+  "actual_platform_journal_fields": "UNVERIFIED_ROOT_REQUIRED",
+  "actual_privileged_uid_gid_gate": "UNVERIFIED",
+  "actual_production_systemd_sandbox": "UNVERIFIED_NOT_INVOKED",
+  "approved_v3_modified": false,
+  "final_suites": {
+    "frozen_helper_recovery_retry_endpoint": {
+      "errors": 0,
+      "failures": 0,
+      "seconds": 60.054,
+      "tests": 46
+    },
+    "integration": {
+      "errors": 0,
+      "failures": 0,
+      "seconds": 35.578,
+      "tests": 35
+    },
+    "v3_repaired_fixture": {
+      "errors": 0,
+      "failures": 0,
+      "seconds": 101.228,
+      "tests": 65
+    },
+    "workflow": {
+      "errors": 0,
+      "failures": 0,
+      "seconds": 106.171,
+      "tests": 43
+    }
+  },
+  "final_unique_tests": 189,
+  "independent_integration_review": "PENDING",
+  "initial_integration_run": {
+    "errors": 4,
+    "failures": 1,
+    "passed": 17,
+    "reason": "pure semantic path inspection attempted protected production path metadata; split lexical versus root-only live checks; no DB content opened",
+    "tests": 22
+  },
+  "installed_helpers_modified": false,
+  "privilege_limit_reasons": [
+    "sudo password required",
+    "user namespace uid_map denied by kernel"
+  ],
+  "privileged_tests_executed": 0,
+  "privileged_tests_prepared": 9,
+  "production_attempt_directory_created": false,
+  "production_b2_requests": 0,
+  "production_credentials_loaded": false,
+  "production_execution": "HOLD",
+  "production_operation_specification_created": false,
+  "production_snapshot_created": false,
+  "readiness_stress": {
+    "errors": 0,
+    "failures": 0,
+    "parallel_processes": 2,
+    "repeats_per_process": 8,
+    "seconds_per_process": [
+      10.708,
+      9.902
+    ],
+    "tests": 16
+  },
+  "recorded_at_utc": "2026-11-15T03:57:42.552211+00:00"
+}

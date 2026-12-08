@@ -1,0 +1,20 @@
+test_capsule_operation_mismatch (__main__.Launcher.test_capsule_operation_mismatch) ... ok
+test_changed_source_invocation_cannot_start (__main__.Launcher.test_changed_source_invocation_cannot_start) ... ok
+test_cross_operation_cannot_start (__main__.Launcher.test_cross_operation_cannot_start) ... ok
+test_exact_pinned_unit_and_entry (__main__.Launcher.test_exact_pinned_unit_and_entry) ... ok
+test_existing_intent_not_reused (__main__.Launcher.test_existing_intent_not_reused) ... ok
+test_expired_capture_cannot_start (__main__.Launcher.test_expired_capture_cannot_start) ... ok
+test_missing_fresh_preflight_prevents_start (__main__.Launcher.test_missing_fresh_preflight_prevents_start) ... ok
+test_no_capture_authority_consumed_by_startup (__main__.Launcher.test_no_capture_authority_consumed_by_startup) ... ok
+test_occupied_unit_cannot_start (__main__.Launcher.test_occupied_unit_cannot_start) ... ok
+test_publication_scope_cannot_start (__main__.Launcher.test_publication_scope_cannot_start) ... ok
+test_source_code_hash_substitution (__main__.Launcher.test_source_code_hash_substitution) ... ok
+test_stale_source_cannot_start (__main__.Launcher.test_stale_source_cannot_start) ... ok
+test_start_failure_preserves_intent (__main__.Launcher.test_start_failure_preserves_intent) ... ok
+test_transport_scope_cannot_start (__main__.Launcher.test_transport_scope_cannot_start) ... ok
+test_worker_early_exit_not_success (__main__.Launcher.test_worker_early_exit_not_success) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.501s
+
+OK

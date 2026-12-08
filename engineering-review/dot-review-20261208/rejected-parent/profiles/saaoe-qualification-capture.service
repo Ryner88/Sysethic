@@ -1,0 +1,34 @@
+[Unit]
+Description=Review-only capture r2; disabled execution barrier
+
+[Service]
+ExecStart=/usr/bin/false
+Type=oneshot
+NotifyAccess=none
+User=saaoe
+Group=saaoe
+UMask=0077
+WorkingDirectory=/
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateNetwork=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX
+Restart=no
+TimeoutStartSec=240
+TimeoutStopSec=10
+KillMode=control-group
+SendSIGKILL=yes
+LimitNOFILE=64
+MemoryMax=128M
+TasksMax=64
+NoExecPaths=/opt/saaoe /var/lib/saaoe-backups
+ReadWritePaths=/var/lib/saaoe-backups/.qualification-11111111111111111111111111111111/capture
+Environment=PATH=/usr/bin:/bin HOME=/nonexistent LANG=C PYTHONDONTWRITEBYTECODE=1

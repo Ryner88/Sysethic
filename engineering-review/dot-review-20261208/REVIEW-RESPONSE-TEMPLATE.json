@@ -1,0 +1,14 @@
+{
+  "reviewer": "Dot",
+  "candidate_manifest_sha256": "970e65658c9c1b1314b5e76fcef084d880825667763be9542a0d2b3fbd1cefc4",
+  "decision": "PENDING_DOT_REVIEW",
+  "reviewed_at_utc": null,
+  "independently_executed_tests": null,
+  "findings": null,
+  "skip_disposition": null,
+  "residual_risks": null,
+  "root_staging": "ABSENT_NOT_PROVISIONED",
+  "systemd_delivery": "UNVERIFIED_FOR_THIS_CANDIDATE",
+  "conditions": null,
+  "production_authorized": false
+}

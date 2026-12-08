@@ -1,0 +1,47 @@
+[
+  {
+    "suite": "test_startup_build",
+    "returncode": 0,
+    "sha256": "b0791340df4ec819b65008b60efff0649994e452b53cbc006545cc188e0208bf"
+  },
+  {
+    "suite": "test_startup_launcher",
+    "returncode": 0,
+    "sha256": "a3e85c9f0428036199abbc52514b9fbb8cc23138df46532c799d2d3325d84262"
+  },
+  {
+    "suite": "test_startup_runtime",
+    "returncode": 0,
+    "sha256": "b4c170a76d3d61ddd3d16d2e6d7eea640b9392381d7a1885220ffe391146aa02"
+  },
+  {
+    "suite": "test_capture_evidence",
+    "returncode": 0,
+    "sha256": "2e8f20c3339d122f44b548544fa4f42d2f4a7f638d4f6d63e66218bc7e80a148"
+  },
+  {
+    "suite": "test_completion_observer",
+    "returncode": 0,
+    "sha256": "a085e6bee87b4fda6cc6dbd26322ff85fff2a4d713014c1de59d71f74b2f1e0d"
+  },
+  {
+    "suite": "test_finalizer_launcher",
+    "returncode": 0,
+    "sha256": "58b52588393db90ab530269df3e839e817f5e4f56ec5149e9beecb67aa1ee46d"
+  },
+  {
+    "suite": "test_unit_lifetime",
+    "returncode": 0,
+    "sha256": "c62738efa96be2794cb47735d0602027ef02a47468aeb329ac645739a4938df8"
+  },
+  {
+    "suite": "test_isolated_verify",
+    "returncode": 0,
+    "sha256": "87fbb58f165be1ac4e08759a01a68b8f7814eb37b17ccfe0367912e2e1aefdd9"
+  },
+  {
+    "suite": "test_build_reproducible",
+    "returncode": 0,
+    "sha256": "b7a9c47c441ea029860af49aba9b0c77bd575bed46ed6b05ef6bad99349ccae7"
+  }
+]

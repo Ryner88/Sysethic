@@ -1,0 +1,46 @@
+[
+  {
+    "id": "F-01",
+    "severity": "MEDIUM",
+    "blocking": true,
+    "status": "CONFIRMED",
+    "requirement": "Repair root-private attempt-path integration in a new candidate; repeat applicable qualification."
+  },
+  {
+    "id": "F-02",
+    "severity": "LOW",
+    "blocking": "reviewer decision",
+    "status": "SUPPLEMENTAL_REAL_AGE_FIXTURE_PASS",
+    "requirement": "Independent acceptance of installed tool/version and explicit skip disposition; sealed skip unchanged."
+  },
+  {
+    "id": "A-01",
+    "blocking": true,
+    "status": "PENDING",
+    "requirement": "Independent reviewer acceptance; current assessment is author-side."
+  },
+  {
+    "id": "A-02",
+    "blocking": true,
+    "status": "NOT_PERFORMED",
+    "requirement": "Root-owned staging authentication and exact-candidate sandbox runtime acceptance, with separate authorization."
+  },
+  {
+    "id": "A-03",
+    "blocking": true,
+    "status": "PENDING",
+    "requirement": "Separately authorized fresh production preflight and attestation approval."
+  },
+  {
+    "id": "R-01",
+    "blocking": "runtime acceptance",
+    "status": "RESIDUAL",
+    "requirement": "Non-atomic filesystem race windows, native libsystemd lifetime, minimal capabilities and operation-wide resource margins require explicit acceptance."
+  },
+  {
+    "id": "R-02",
+    "blocking": "Gate 2 and restore",
+    "status": "UNVERIFIED",
+    "requirement": "Credential scope/availability/expiry, operator timing, exact live readback and isolated recovery remain separately gated."
+  }
+]

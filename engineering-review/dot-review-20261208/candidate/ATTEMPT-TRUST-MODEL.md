@@ -1,0 +1,17 @@
+# Root-private attempt integration — repair trust model
+
+The authoritative attempt root remains /var/lib/saaoe-helper-rollbacks, root:root 0700. No service-user search/write permission is added. The approved v3 transport runner and installed helpers remain unchanged.
+
+Captured completion now exposes one new method on its existing private parent-child RPC socket: ATTEMPT, with exactly one fixed phase argument. Legacy sessions and calls before captured preflight are rejected. An actor cannot select a root, path, operation, hash, executable or arbitrary filesystem predicate.
+
+The root backend owns a Guard bound to the authenticated operation, v2 authorization SHA-256, root capture-evidence SHA-256, current source-service/context checks and existing authoritative operation budget. Guard opens only the configured root through no-follow descriptors, validates root ownership/mode, checks mount IDs and directory identity, and uses a descriptor-relative non-following stat of the exact fresh-transport-<operation> leaf. Any existing file, directory, symlink or special entry is occupied. Missing metadata, substitutions, budget exhaustion and context revocation reject. No attempt, lock, marker or reservation is created by observation.
+
+Actor code receives exact-schema non-secret observation records and checks operation/path/phase/auth/capture bindings. A boolean or altered receipt is rejected. Those actor checks alone do not establish authority: the root controller independently requires that both observations occurred in its own Guard state before adopting anything. It rechecks the root namespace before sealing, after adoption and before completion, and binds an observation into the durable journal. Tests demonstrate that forged actor callbacks without the RPC observations fail before root sealing.
+
+The fixed phases are single-use and ordered. Same root device/inode/owner/mode/mount identity must persist between observations. The new reader registers descriptors before potentially failing accounting calls and closes every opened descriptor on exceptions. All read/mount/directory accounting uses the original shared budget; the 240-second deadline and existing 64-descriptor maximum are unchanged.
+
+An absence observation is not an atomic reservation. A separately privileged process could create an attempt after a check. This repair detects persistent changes at the later checks; it does not claim atomic namespace consistency. Actual Gate 2 remains separately authorized, and the unchanged v3 guard_attempt exclusive creation is the final concurrency/single-use boundary. No automatic retry, capture replacement, timestamp reset or transport authority is introduced.
+
+The current broker/finalizer completion path uses the new callback/RPC. The generator's previous default path retains its strict local checks for legacy callers; it is not a fallback for a failed root observation. Existing approved legacy dispatch behavior is not silently promoted to production compatibility.
+
+New root fixtures must keep the attempt root root-owned 0700, demonstrate that UID996 cannot traverse it, and verify root observation, occupied entries, late creation, directory substitution, wrong ownership and budget failure. Completion must succeed without allocating a transport attempt. Actual systemd sandbox behavior, root staging and independent security acceptance remain separate gates.

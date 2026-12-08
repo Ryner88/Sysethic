@@ -1,0 +1,224 @@
+test_budget_origin_mismatch (__main__.Evidence.test_budget_origin_mismatch) ... ERROR
+test_duplicate_publication_no_replace (__main__.Evidence.test_duplicate_publication_no_replace) ... ERROR
+test_failed_unit_not_publishable (__main__.Evidence.test_failed_unit_not_publishable) ... ERROR
+test_missing_consumption_evidence (__main__.Evidence.test_missing_consumption_evidence) ... ERROR
+test_original_start_not_reset (__main__.Evidence.test_original_start_not_reset) ... ERROR
+test_publishes_exact_root_handoff (__main__.Evidence.test_publishes_exact_root_handoff) ... ERROR
+test_unconsumed_capture_denied (__main__.Evidence.test_unconsumed_capture_denied) ... ERROR
+test_wrong_operation_before_publication (__main__.Evidence.test_wrong_operation_before_publication) ... ERROR
+test_wrong_postcapture_grant (__main__.Evidence.test_wrong_postcapture_grant) ... ERROR
+test_wrong_runtime_invocation (__main__.Evidence.test_wrong_runtime_invocation) ... ERROR
+
+======================================================================
+ERROR: test_budget_origin_mismatch (__main__.Evidence.test_budget_origin_mismatch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 53, in test_budget_origin_mismatch
+    with self.assertRaises(c.Reject):self.call()
+                                     ^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 24, in call
+    with patch.object(e.os,'geteuid',return_value=0),patch.object(e.os,'getegid',return_value=0):return e.publish(self.root.w,self.proof)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/capture_evidence.py", line 23, in publish
+    from completion_observer import Authority
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/completion_observer.py", line 8, in <module>
+    import isolated_verify
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/isolated_verify.py", line 11, in <module>
+    import startup_launcher
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
+
+======================================================================
+ERROR: test_duplicate_publication_no_replace (__main__.Evidence.test_duplicate_publication_no_replace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 28, in test_duplicate_publication_no_replace
+    self.call()
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 24, in call
+    with patch.object(e.os,'geteuid',return_value=0),patch.object(e.os,'getegid',return_value=0):return e.publish(self.root.w,self.proof)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/capture_evidence.py", line 23, in publish
+    from completion_observer import Authority
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/completion_observer.py", line 8, in <module>
+    import isolated_verify
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/isolated_verify.py", line 11, in <module>
+    import startup_launcher
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
+
+======================================================================
+ERROR: test_failed_unit_not_publishable (__main__.Evidence.test_failed_unit_not_publishable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 41, in test_failed_unit_not_publishable
+    with self.assertRaises(c.Reject):self.call()
+                                     ^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 24, in call
+    with patch.object(e.os,'geteuid',return_value=0),patch.object(e.os,'getegid',return_value=0):return e.publish(self.root.w,self.proof)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/capture_evidence.py", line 23, in publish
+    from completion_observer import Authority
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/completion_observer.py", line 8, in <module>
+    import isolated_verify
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/isolated_verify.py", line 11, in <module>
+    import startup_launcher
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
+
+======================================================================
+ERROR: test_missing_consumption_evidence (__main__.Evidence.test_missing_consumption_evidence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 47, in test_missing_consumption_evidence
+    with self.assertRaises(KeyError):self.call()
+                                     ^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 24, in call
+    with patch.object(e.os,'geteuid',return_value=0),patch.object(e.os,'getegid',return_value=0):return e.publish(self.root.w,self.proof)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/capture_evidence.py", line 23, in publish
+    from completion_observer import Authority
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/completion_observer.py", line 8, in <module>
+    import isolated_verify
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/isolated_verify.py", line 11, in <module>
+    import startup_launcher
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
+
+======================================================================
+ERROR: test_original_start_not_reset (__main__.Evidence.test_original_start_not_reset)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 44, in test_original_start_not_reset
+    with self.assertRaises(c.Reject):self.call()
+                                     ^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 24, in call
+    with patch.object(e.os,'geteuid',return_value=0),patch.object(e.os,'getegid',return_value=0):return e.publish(self.root.w,self.proof)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/capture_evidence.py", line 23, in publish
+    from completion_observer import Authority
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/completion_observer.py", line 8, in <module>
+    import isolated_verify
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/isolated_verify.py", line 11, in <module>
+    import startup_launcher
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
+
+======================================================================
+ERROR: test_publishes_exact_root_handoff (__main__.Evidence.test_publishes_exact_root_handoff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 26, in test_publishes_exact_root_handoff
+    result=self.call();path=self.root.storage/result['name'];self.assertEqual(c.sha(path.read_bytes()),result['sha256']);self.assertEqual(json.loads(path.read_bytes())['operation_budget']['started_monotonic_ns'],int(self.b.start*1000000000));self.assertEqual(path.stat().st_mode&0o777,0o600)
+           ^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 24, in call
+    with patch.object(e.os,'geteuid',return_value=0),patch.object(e.os,'getegid',return_value=0):return e.publish(self.root.w,self.proof)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/capture_evidence.py", line 23, in publish
+    from completion_observer import Authority
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/completion_observer.py", line 8, in <module>
+    import isolated_verify
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/isolated_verify.py", line 11, in <module>
+    import startup_launcher
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
+
+======================================================================
+ERROR: test_unconsumed_capture_denied (__main__.Evidence.test_unconsumed_capture_denied)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 32, in test_unconsumed_capture_denied
+    with self.assertRaises(c.Reject):self.call()
+                                     ^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 24, in call
+    with patch.object(e.os,'geteuid',return_value=0),patch.object(e.os,'getegid',return_value=0):return e.publish(self.root.w,self.proof)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/capture_evidence.py", line 23, in publish
+    from completion_observer import Authority
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/completion_observer.py", line 8, in <module>
+    import isolated_verify
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/isolated_verify.py", line 11, in <module>
+    import startup_launcher
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
+
+======================================================================
+ERROR: test_wrong_operation_before_publication (__main__.Evidence.test_wrong_operation_before_publication)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 50, in test_wrong_operation_before_publication
+    with self.assertRaises(c.Reject):self.call()
+                                     ^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 24, in call
+    with patch.object(e.os,'geteuid',return_value=0),patch.object(e.os,'getegid',return_value=0):return e.publish(self.root.w,self.proof)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/capture_evidence.py", line 23, in publish
+    from completion_observer import Authority
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/completion_observer.py", line 8, in <module>
+    import isolated_verify
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/isolated_verify.py", line 11, in <module>
+    import startup_launcher
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
+
+======================================================================
+ERROR: test_wrong_postcapture_grant (__main__.Evidence.test_wrong_postcapture_grant)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 35, in test_wrong_postcapture_grant
+    with self.assertRaises(c.Reject):self.call()
+                                     ^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 24, in call
+    with patch.object(e.os,'geteuid',return_value=0),patch.object(e.os,'getegid',return_value=0):return e.publish(self.root.w,self.proof)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/capture_evidence.py", line 23, in publish
+    from completion_observer import Authority
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/completion_observer.py", line 8, in <module>
+    import isolated_verify
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/isolated_verify.py", line 11, in <module>
+    import startup_launcher
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
+
+======================================================================
+ERROR: test_wrong_runtime_invocation (__main__.Evidence.test_wrong_runtime_invocation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 38, in test_wrong_runtime_invocation
+    with self.assertRaises(c.Reject):self.call()
+                                     ^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_capture_evidence.py", line 24, in call
+    with patch.object(e.os,'geteuid',return_value=0),patch.object(e.os,'getegid',return_value=0):return e.publish(self.root.w,self.proof)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/capture_evidence.py", line 23, in publish
+    from completion_observer import Authority
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/completion_observer.py", line 8, in <module>
+    import isolated_verify
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/isolated_verify.py", line 11, in <module>
+    import startup_launcher
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
+
+----------------------------------------------------------------------
+Ran 10 tests in 10.537s
+
+FAILED (errors=10)

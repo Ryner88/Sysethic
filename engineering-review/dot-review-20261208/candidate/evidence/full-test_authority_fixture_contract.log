@@ -1,0 +1,13 @@
+test_actor_reader_still_rejects_separate_owner (__main__.AuthorityFixtureContract.test_actor_reader_still_rejects_separate_owner) ... ok
+test_changed_authority_changes_digest (__main__.AuthorityFixtureContract.test_changed_authority_changes_digest) ... ok
+test_real_root_suite_retains_assertions_and_adds_domain_regression (__main__.AuthorityFixtureContract.test_real_root_suite_retains_assertions_and_adds_domain_regression) ... ok
+test_root_reader_exact_identity_domain (__main__.AuthorityFixtureContract.test_root_reader_exact_identity_domain) ... ok
+test_symlink_still_rejected (__main__.AuthorityFixtureContract.test_symlink_still_rejected) ... ok
+test_three_original_assertions_use_authority_reader (__main__.AuthorityFixtureContract.test_three_original_assertions_use_authority_reader) ... ok
+test_wrong_mode_still_rejected (__main__.AuthorityFixtureContract.test_wrong_mode_still_rejected) ... ok
+test_wrong_owner_rejection_propagates_and_closes_directory (__main__.AuthorityFixtureContract.test_wrong_owner_rejection_propagates_and_closes_directory) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.025s
+
+OK

@@ -1,0 +1,18 @@
+test_exact_fresh_acceptance (__main__.Preflight.test_exact_fresh_acceptance) ... ok
+test_missing_field (__main__.Preflight.test_missing_field) ... ok
+test_namespace_policy_mismatch (__main__.Preflight.test_namespace_policy_mismatch) ... ok
+test_no_held_kernel_event (__main__.Preflight.test_no_held_kernel_event) ... ok
+test_old_evidence (__main__.Preflight.test_old_evidence) ... ok
+test_pending_operation (__main__.Preflight.test_pending_operation) ... ok
+test_prior_source_witness_time (__main__.Preflight.test_prior_source_witness_time) ... ok
+test_source_descriptor_pid_mismatch (__main__.Preflight.test_source_descriptor_pid_mismatch) ... ok
+test_storage_deficit (__main__.Preflight.test_storage_deficit) ... ok
+test_verification_can_follow_held_event_without_retimestamping (__main__.Preflight.test_verification_can_follow_held_event_without_retimestamping) ... ok
+test_wrong_attestation (__main__.Preflight.test_wrong_attestation) ... ok
+test_wrong_operation (__main__.Preflight.test_wrong_operation) ... ok
+test_wrong_source_invocation (__main__.Preflight.test_wrong_source_invocation) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.002s
+
+OK

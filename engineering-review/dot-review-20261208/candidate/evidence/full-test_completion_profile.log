@@ -1,0 +1,15 @@
+test_exact_profile_and_identity (__main__.Profile.test_exact_profile_and_identity) ... ok
+test_expanded_capabilities (__main__.Profile.test_expanded_capabilities) ... ok
+test_expanded_write_paths (__main__.Profile.test_expanded_write_paths) ... ok
+test_expired_budget_blocks_profile (__main__.Profile.test_expired_budget_blocks_profile) ... ok
+test_fixed_minimum_capability_profile (__main__.Profile.test_fixed_minimum_capability_profile) ... ok
+test_network_namespace_required (__main__.Profile.test_network_namespace_required) ... ok
+test_timeout_extension (__main__.Profile.test_timeout_extension) ... ok
+test_wrong_main_pid (__main__.Profile.test_wrong_main_pid) ... ok
+test_wrong_unit (__main__.Profile.test_wrong_unit) ... ok
+test_zero_invocation (__main__.Profile.test_zero_invocation) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.012s
+
+OK

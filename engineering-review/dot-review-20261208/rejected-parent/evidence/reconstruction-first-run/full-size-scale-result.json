@@ -1,0 +1,22 @@
+{
+  "scope": "SYNTHETIC_BYTES_APPROVED_PATH_AND_SIZE_SHAPE_NOT_PRODUCTION",
+  "tracked_entries": 8191,
+  "tracked_bytes": 338484845,
+  "extra_directories": 1204,
+  "extra_regular_files": 9202,
+  "used": {
+    "content": 1353939248,
+    "metadata": 322624504,
+    "directories": 7720,
+    "namespace": 77288,
+    "fds": 0,
+    "tracked": 32764,
+    "symlinks": 16
+  },
+  "metadata_limit": 402653184,
+  "metadata_limit_previous_worker": 268435456,
+  "old_limit_would_be_exceeded": true,
+  "peak_fds": 29,
+  "process_peak_rss_kib": 51820,
+  "atomic_consistency": false
+}

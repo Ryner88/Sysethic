@@ -1,0 +1,58 @@
+{
+  "actual_root_adoption": "UNVERIFIED; not represented by simulated handoff",
+  "adoption": [
+    "unchanged_v3_semantic_AST",
+    "full_fixed_field_substitution_matrix",
+    "conservative_start_and_operation",
+    "verified_artifact_hashes",
+    "occupied_attempt",
+    "lexical_alias_symlink_rejection",
+    "fd_copy_exclusive_owner_group_mode",
+    "opened_directory_substitution",
+    "injected_fchown_failure",
+    "real_nonroot_adoption_denial_blocks_transport"
+  ],
+  "dispatch": [
+    "root_gate",
+    "exact_authorization_scope_and_expiry",
+    "fixed_capture_argv_journal_output",
+    "ordered_single_use_rpc",
+    "request_frame_eof",
+    "bounded_request_count",
+    "bounded_command_time_and_output",
+    "clean_environment",
+    "pending_orphaned_snapshot_guards"
+  ],
+  "journal_origin": [
+    "manager_uid_gid_pid_boot_exe_transport",
+    "worker_done_impersonation",
+    "missing_trusted_fields",
+    "manager_failure_conflict",
+    "missing_duplicate_completion",
+    "root_collector_independent_rejection"
+  ],
+  "lifecycle": [
+    "all_65_v3_regressions_including_both_termination_refusal_probes",
+    "16_atomic_readiness_stress_repetitions"
+  ],
+  "privileged_probe": [
+    "root_owned_source",
+    "actual_service_uid_gid_read_and_root_denial",
+    "wrong_source_uid_gid_mode",
+    "source_hash",
+    "occupied_destination",
+    "destination_race",
+    "symlink_traversal_unauthorized_root",
+    "transition_failure"
+  ],
+  "test_transport": "fake B2 only; socket connects denied in fixture tests",
+  "workflow": [
+    "all_43_qualification_tests",
+    "root_RPC_synthetic_capture_to_specification",
+    "simulated_nonprivileged_fd_handoff_then_fake_B2_readback",
+    "real_adoption_gate_failure_stops_phase_chain",
+    "900_second_upload_start_expiry",
+    "3600_second_readback_expiry",
+    "ack_loss_and_no_retransmission"
+  ]
+}

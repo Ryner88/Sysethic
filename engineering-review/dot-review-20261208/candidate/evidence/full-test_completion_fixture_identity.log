@@ -1,0 +1,11 @@
+test_identity_selected_before_capsule_acceptance (__main__.Identity.test_identity_selected_before_capsule_acceptance) ... ok
+test_original_fixture_mismatch_is_rejected (__main__.Identity.test_original_fixture_mismatch_is_rejected) ... ok
+test_original_times_and_manager_provenance_preserved (__main__.Identity.test_original_times_and_manager_provenance_preserved) ... ok
+test_wrong_declared_fixture_identity_rejected (__main__.Identity.test_wrong_declared_fixture_identity_rejected) ... ok
+test_wrong_invocation_stays_rejected (__main__.Identity.test_wrong_invocation_stays_rejected) ... ok
+test_wrong_worker_identity_not_accepted (__main__.Identity.test_wrong_worker_identity_not_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 6.499s
+
+OK

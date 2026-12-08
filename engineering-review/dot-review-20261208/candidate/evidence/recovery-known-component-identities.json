@@ -1,0 +1,26 @@
+[
+  {
+    "path": "components/inventory_reader.py",
+    "actual": "3844ac0dc865dbcd43535ecfdf2ac276bd6dfec9af32b842212730e58cd2c0a2",
+    "expected": "3844ac0dc865dbcd43535ecfdf2ac276bd6dfec9af32b842212730e58cd2c0a2",
+    "matches": true
+  },
+  {
+    "path": "original/v3_transport.py",
+    "actual": "7663b873500178a995385812151d05b41b330c86912c956dd43946480ad98697",
+    "expected": "7663b873500178a995385812151d05b41b330c86912c956dd43946480ad98697",
+    "matches": true
+  },
+  {
+    "path": "test-fixtures/offline-object-reference.json",
+    "actual": "fabf9805676c6f8992a5a375a5c84f9ec5c262d9433f7fdcb74fa0d15968a9ea",
+    "expected": "fabf9805676c6f8992a5a375a5c84f9ec5c262d9433f7fdcb74fa0d15968a9ea",
+    "matches": true
+  },
+  {
+    "path": "operational/source-get-probe.py",
+    "actual": "5be1fb2c604b6381d0178ae905231803e27c3c8a1c8bac120d4373e09d5310ce",
+    "expected": "5be1fb2c604b6381d0178ae905231803e27c3c8a1c8bac120d4373e09d5310ce",
+    "matches": true
+  }
+]

@@ -1,0 +1,1 @@
+{"accepted": true, "configured_directory_record_threshold_under_test": 16, "production_operations": 0, "proof_file_records": 4, "ref_directories_visited": 75, "scope": "synthetic_reduced_threshold; source count increments only for files", "total_directory_count_not_enforced": true}

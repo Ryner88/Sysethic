@@ -1,0 +1,26 @@
+test_bad_verification (__main__.Captured.test_bad_verification) ... ok
+test_captured_rpc_cannot_recapture (__main__.Captured.test_captured_rpc_cannot_recapture) ... ok
+test_changed_bundle (__main__.Captured.test_changed_bundle) ... ok
+test_changed_start_file (__main__.Captured.test_changed_start_file) ... ok
+test_changed_version (__main__.Captured.test_changed_version) ... ok
+test_duplicate_completion_denied (__main__.Captured.test_duplicate_completion_denied) ... ok
+test_exact_captured_qualification_and_v3_specification (__main__.Captured.test_exact_captured_qualification_and_v3_specification) ... ok
+test_interruption_after_rename_preserves_uncertainty (__main__.Captured.test_interruption_after_rename_preserves_uncertainty) ... ok
+test_missing_journal (__main__.Captured.test_missing_journal) ... ok
+test_no_second_capture_method_exists (__main__.Captured.test_no_second_capture_method_exists) ... ok
+test_observed_backend_denies_capture (__main__.Captured.test_observed_backend_denies_capture) ... ok
+test_stale_original_start (__main__.Captured.test_stale_original_start) ... ok
+test_symlink_bundle_rejected (__main__.Captured.test_symlink_bundle_rejected) ... ok
+test_unsupported_transport_authority (__main__.Captured.test_unsupported_transport_authority) ... ok
+test_writable_capsule_fd_rejected (__main__.Captured.test_writable_capsule_fd_rejected) ... ok
+test_wrong_capsule_digest (__main__.Captured.test_wrong_capsule_digest) ... ok
+test_wrong_invocation (__main__.Captured.test_wrong_invocation) ... ok
+test_wrong_operation (__main__.Captured.test_wrong_operation) ... ok
+test_wrong_package_order (__main__.Captured.test_wrong_package_order) ... ok
+test_wrong_release_count (__main__.Captured.test_wrong_release_count) ... ok
+test_wrong_worker_pid (__main__.Captured.test_wrong_worker_pid) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 23.952s
+
+OK

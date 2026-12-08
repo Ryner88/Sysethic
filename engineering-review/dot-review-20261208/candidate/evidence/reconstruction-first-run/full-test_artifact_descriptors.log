@@ -1,0 +1,13 @@
+test_exact_descriptor_hash (__main__.Descriptors.test_exact_descriptor_hash) ... ok
+test_file_metadata_rejected (__main__.Descriptors.test_file_metadata_rejected) ... ok
+test_hardlink_rejected (__main__.Descriptors.test_hardlink_rejected) ... ok
+test_parent_replacement_during_hash_rejected (__main__.Descriptors.test_parent_replacement_during_hash_rejected) ... ok
+test_semantic_reader_nofollow (__main__.Descriptors.test_semantic_reader_nofollow) ... ok
+test_symlink_leaf_rejected (__main__.Descriptors.test_symlink_leaf_rejected) ... ok
+test_symlink_parent_rejected (__main__.Descriptors.test_symlink_parent_rejected) ... ok
+test_workflow_reader_nofollow (__main__.Descriptors.test_workflow_reader_nofollow) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.022s
+
+OK

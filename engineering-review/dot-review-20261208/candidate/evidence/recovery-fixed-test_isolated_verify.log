@@ -1,0 +1,11 @@
+test_command_failure_is_uncertain_no_success (__main__.Verify.test_command_failure_is_uncertain_no_success) ... ok
+test_fixed_uid996_readonly_unit (__main__.Verify.test_fixed_uid996_readonly_unit) ... ok
+test_missing_expectation_prevents_start (__main__.Verify.test_missing_expectation_prevents_start) ... ok
+test_occupied_unit_not_reused (__main__.Verify.test_occupied_unit_not_reused) ... ok
+test_wrong_expectation_prevents_start (__main__.Verify.test_wrong_expectation_prevents_start) ... ok
+test_wrong_input_parent_rejected (__main__.Verify.test_wrong_input_parent_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.146s
+
+OK

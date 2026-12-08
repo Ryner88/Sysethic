@@ -1,0 +1,8 @@
+{"deadline": {"returncode": 0, "tests": 10, "log_sha256": "fc3b605a33c18cd823b28225647f43bbd2b79cb0f74dc82ceebb840faaf3b0fe"}}
+{"inventory": {"returncode": 0, "tests": 12, "log_sha256": "f7aa2614d5b653eabf2a0033299071589e91a8f997f5ebb37ca527c22a1669fd"}}
+{"adapter": {"returncode": 0, "tests": 35, "log_sha256": "41dd5fef1e07541a8961aa2171b34ac152fcea0c3c15e2479ae8181f8f1a8289"}}
+{"session": {"returncode": 0, "tests": 35, "log_sha256": "deb8b4f304330eb06ef20473aaf30f3cfdf9143e0e36022d41aba96cc69ca86d"}}
+{"profile": {"returncode": 0, "tests": 21, "log_sha256": "d99ad7000e06fc8b63d8712270b5e085e1439385c6b051732ec0a6bcb688ed40"}}
+{"coordinator": {"returncode": 0, "tests": 12, "log_sha256": "ad2a6b1975747a72c636f11d1425196c298e86c4b44bd33a5478ec6b629b19c1"}}
+{"core": {"returncode": 0, "tests": 49, "log_sha256": "069d567229c7328d20ee2a8db25aa1d70d9b119794c30b2eb5a531ee2a576802"}}
+{"attestation": {"returncode": 0, "tests": 112, "log_sha256": "732ee4e00fa22d1f70ed342f9080f6d9d92ba710093f92e60e26f028f7c51a7e"}}

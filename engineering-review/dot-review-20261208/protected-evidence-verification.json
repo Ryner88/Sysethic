@@ -1,0 +1,18 @@
+{
+  "b2_requests": 0,
+  "candidate_manifest": "970e65658c9c1b1314b5e76fcef084d880825667763be9542a0d2b3fbd1cefc4",
+  "database_opened": false,
+  "evidence": "/var/tmp/sysethic-root-retest-evidence-hah365y4",
+  "evidence_manifest": "7c71a46278264b37846174a1e458fa2b328f58536ce56559b2822ab011e7b4fb",
+  "independent_acceptance": false,
+  "production_writes": 0,
+  "provenance": "Operator returned JSON from pinned read-only se-review-evidence.py; root log hashes verified by that script. Original file bytes are to be exported for reviewer access.",
+  "root_passes": 28,
+  "runtime_staging": {
+    "path": "/usr/local/lib/saaoe/manual-qualification/coordinated-workflow-gate-readiness-r2-20261203",
+    "status": "ABSENT_NOT_PROVISIONED"
+  },
+  "status": "ROOT_REVIEW_EVIDENCE_AUTHENTICATED",
+  "systemd_executed": false,
+  "tests_rerun": 0
+}

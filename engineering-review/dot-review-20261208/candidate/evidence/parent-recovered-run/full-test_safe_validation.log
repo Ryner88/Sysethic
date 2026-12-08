@@ -1,0 +1,13 @@
+test_data_read_matches (__main__.Adapter.test_data_read_matches) ... ok
+test_descriptor_hash_matches (__main__.Adapter.test_descriptor_hash_matches) ... ok
+test_each_clone_has_independent_globals (__main__.Adapter.test_each_clone_has_independent_globals) ... ok
+test_growth_is_bounded_then_rejected (__main__.Adapter.test_growth_is_bounded_then_rejected) ... ok
+test_original_code_objects_preserved (__main__.Adapter.test_original_code_objects_preserved) ... ok
+test_private_globals_do_not_mutate_original (__main__.Adapter.test_private_globals_do_not_mutate_original) ... ok
+test_read_only_facade (__main__.Adapter.test_read_only_facade) ... ok
+test_symlink_not_followed (__main__.Adapter.test_symlink_not_followed) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.013s
+
+OK

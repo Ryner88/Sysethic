@@ -1,0 +1,9 @@
+test_actor_owned_descriptor_not_authority (__main__.RootBoundaries.test_actor_owned_descriptor_not_authority) ... ok
+test_real_actor_root_fd_and_one_snapshot (__main__.RootBoundaries.test_real_actor_root_fd_and_one_snapshot) ... ok
+test_root_write_descriptor_denied (__main__.RootBoundaries.test_root_write_descriptor_denied) ... ok
+test_world_readable_root_data_not_private_authority (__main__.RootBoundaries.test_world_readable_root_data_not_private_authority) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.207s
+
+OK

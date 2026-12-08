@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_unit_lifetime.py", line 5, in <module>
+    import unit_lifetime as u
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/unit_lifetime.py", line 9, in <module>
+    from startup_launcher import held
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined

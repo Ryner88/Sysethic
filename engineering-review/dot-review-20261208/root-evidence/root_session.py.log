@@ -1,0 +1,7 @@
+{"status": "ROOT_ACTOR_CAPTURE_SESSION_PASS", "uid": 996, "gid": 987, "root_ticket_write_denied": true, "sqlite_backup_calls": 1, "source_uid": 996, "distribution_count": 28, "phases": ["postcapture", "preflight"], "fds_remaining": 0, "systemd_provenance_tested": false, "production_operations": 0}
+test_real_root_actor_session (__main__.RootSession.test_real_root_actor_session) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.266s
+
+OK

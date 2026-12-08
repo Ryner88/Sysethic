@@ -1,0 +1,7 @@
+{
+  "candidate": "/tmp/sysethic-capture-bootstrap-r1-pvv1y5to",
+  "candidate_manifest": "1dc10869907134ccf6a78e52dd38a11c19f8692f3d031216f4b80b9870dcf60f",
+  "root_evidence": "c0e993c7cf180b0c9a332973dab1d8652f702bc747770632c6800f3d79ca55a2",
+  "finding_evidence": "/tmp/sysethic-capture-composition-review-va8bzmrk/progress-probe.json",
+  "production_execution": "HOLD"
+}

@@ -1,0 +1,35 @@
+# INERT STATIC REVIEW COPY. No runtime authorization.
+[Unit]
+Description=SysEthic isolated policy syntax review
+[Service]
+ExecStart=/usr/bin/false
+Type=oneshot
+NotifyAccess=none
+User=saaoe
+Group=saaoe
+UMask=0077
+WorkingDirectory=/
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateNetwork=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX
+Restart=no
+TimeoutStartSec=209998629us
+TimeoutStopSec=10
+KillMode=control-group
+SendSIGKILL=yes
+LimitNOFILE=64
+MemoryMax=128M
+TasksMax=64
+InaccessiblePaths=/opt/saaoe/.env /var/lib/saaoe-offhost
+NoExecPaths=/opt/saaoe /var/lib/saaoe-backups
+ReadWritePaths=/var/lib/saaoe-backups/.qualification-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/capture
+Environment=PATH=/usr/bin:/bin HOME=/nonexistent LANG=C PYTHONDONTWRITEBYTECODE=1

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_finalizer_launcher.py", line 5, in <module>
+    import test_startup_launcher as fixture
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/tests/test_startup_launcher.py", line 8, in <module>
+    import startup_launcher as l
+  File "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/candidate-recovered-r1/components/startup_launcher.py", line 16, in <module>
+    TOOL_PINS=__TOOL_PINS__
+              ^^^^^^^^^^^^^
+NameError: name '__TOOL_PINS__' is not defined
