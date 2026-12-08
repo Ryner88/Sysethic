@@ -1,0 +1,31 @@
+SysEthic r3 independent technical security review
+Reviewer: Dot, independent AI technical reviewer; not the implementer
+Date: December 8, 2026
+Verdict: BLOCKED for independent acceptance. Do not proceed to systemd rehearsal. Gate 1 and Gate 2 remain on HOLD. No human acceptance or operational authorization is implied.
+Artifact identity and provenance
+Reviewed the pinned r3 handoff. R3 is a new review candidate; the original r2 is unchanged, not the candidate to which the new test results apply.
+Artifact	Independently observed SHA-256
+R3 candidate manifest	8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58
+R3 compressed candidate archive	2cd177fd0c0a469e10d1ee33026f1e1e37bff5b50717ea3a64111e55e3b0a46c
+R3 protected root-evidence manifest	a2e292d4f17aaa5ea150d00a67c2d59d00aaa8168a06fc9a075252ae3fde3c72
+R3 root handoff archive	08b980406bf0fb59f2758f6e6da05ae944ed5780380743ce559ec30bee6422ad
+Original R2 compressed review archive	12f409be4912a7c16e79253cc4aae1069f43e7dbf9512d601bfd4df01d079170
+
+The r3 packet contains 416 regular files including the candidate manifest. Verified the other 415 file digests and exact file set; checked all 128 source-manifest entries. Verified the r2 manifest and all 19 declared before-and-after hashes independently against the original packet and r3 archive. The supplied patch reproduced all 19 declared file changes on disposable copies. Six previously indexed files are absent from the r3 source index but still present, byte-identical and covered by the outer r3 candidate manifest. Frozen v3 transport and both helper implementations, the inherited root attempt observer and the production finalizer are byte-identical to r2.
+
+The separate root archive matches the 17-file GitHub export. The nested checksums and linked candidate and evidence digests match. This authenticates the exported bytes and recorded provenance; Dot did not observe the operator's historical on-host execution or verify staging.
+Test evidence and skipped-test disposition
+- R3 synthetic: Verified the 33 suite summaries and underlying result log digests and totals, including the nested capture/attestation logs. 953 recorded passes, zero skips. Compared with r2 (938 passes and one skip), the fresh run records 14 additional executions in the journal suite and the formerly skipped age assertion as a pass. These are recorded suite executions, not unique security assertions.
+- R3 privileged: The six bound logs end in success and their file digests and test totals agree with the export record: 59 passes, zero skips. The increase over r2's 28 is the new 31-test journal run; r2 logs are not counted as r3 evidence.
+- Age disposition: The former skip is resolved in recorded r3 evidence, not rewritten in r2. The test now requires a root-owned, non-group/world-writable regular binary at /usr/bin/age and checks hash 529450dfeaf3055cb24d76789d0b1f5eb8cd23e03dc4add64f84776df1272b02 (recorded as 1.1.1). The current helper log records the assertion as passed. This supports synthetic public-recipient encryption only, not decryption or recovery. Dot's environment lacks that pinned age binary and the required /usr/bin/python3.12; the available Python 3.12.16 is a different executable and was used only to read evidence. No candidate suite or privileged fixture was run independently.
+- Methods: Git pinned-commit blob reads, SHA-256, tar member validation, a patch comparison on a copy, source inspection, and log digest/count reconciliation. No attempt was made to recreate an acceptance bypass.
+Findings and acceptance criteria
+Severity	Finding / decision
+High (acceptance blocker)	Independent reproduction remains open. The handoff requires independent execution under pinned tooling. The author comparison and authenticated operator logs are separate evidence and do not satisfy this requirement. The inherited root-private attempt review also cannot be marked independently reproduced on this evidence.
+Medium (residual)	The prior journal defect is addressed at source level. components/completion_journal.py:72–117 authenticates the actual marker and chain against the report, checks descriptor identity and private ownership, synchronizes files and directories, then checks identities again. Sync and I/O errors propagate instead of returning success. This verifies the present evidence, not whether the original writer acknowledged success. Continue to require authenticated finalizer success and matching invocation (components/finalizer_launcher.py:47–64); a visible marker is not operational authorization.
+Low (residual)	Record reads are bounded; total verifier work is not bounded solely by the record limit. The two directory enumerations in completion_journal.py:85,108 materialize names before exact-set rejection, and synchronous filesystem I/O can stall. Root-controlled paths reduce exposure. Confirm end-to-end runtime bounds, cancellation and storage behavior during the authorized rehearsal, after acceptance.
+Informational	Evidence is not runtime qualification. Process-exit coverage is not a hardware power-loss test. Descriptor and namespace rechecks are bounded race detection, not an atomic snapshot or proof against concurrent privileged mutation. The export did not verify or provision root staging and did not test systemd delivery.
+
+Disposition by requirement: archive, manifest, change provenance, and published log integrity verified; reader repair supported by source and recorded evidence; pinned age execution independently unverified; required independent reproduction and acceptance BLOCKED. The unchanged inherited authorization and transport code is not newly requalified by this delta review. No Critical vulnerability was established in the inspected delta.
+
+Next: Obtain an independent reviewer’s pinned-tool reproduction and acceptance evidence for this exact r3 manifest. Then verify authenticated root-controlled staging and obtain separate authorization for a nonproduction systemd rehearsal. Fresh production preflight, explicit attestation approval, and gate-specific authorizations remain separate. No production access, credentials, database capture, service start, B2 call, or restore was performed.

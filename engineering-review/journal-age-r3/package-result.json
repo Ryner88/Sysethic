@@ -63,5 +63,9 @@
     "production_service_state_unchanged": true,
     "protected_artifacts_unchanged": true
   },
-  "runtime_staging": "NOT_CHECKED_NO_R3_RUNTIME_STAGING_PROVISIONED_BY_THIS_TASK"
+  "runtime_staging": "NOT_CHECKED_NO_R3_RUNTIME_STAGING_PROVISIONED_BY_THIS_TASK",
+  "independent_review_decision": "BLOCKED",
+  "independent_execution": "NOT_PERFORMED_PER_DOT_REPORT",
+  "systemd_rehearsal": "BLOCKED_DO_NOT_START",
+  "review_provenance": "user-supplied Dot review text; no detached signature supplied"
 }

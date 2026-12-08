@@ -1,0 +1,13 @@
+{
+  "source": "review text supplied by the user in this conversation, attributed to Dot; no detached signature supplied",
+  "reviewer": "Dot",
+  "review_date": "2026-12-08",
+  "review_verdict": "BLOCKED",
+  "report_sha256": "a27dd2776731aeac4070e8241b9128958c3ce110039d9ee273d62c2614adf09f",
+  "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+  "independent_execution": "NOT_PERFORMED_PER_DOT_REPORT",
+  "independent_acceptance": false,
+  "systemd_rehearsal": "BLOCKED_DO_NOT_START",
+  "gate_1": "HOLD",
+  "gate_2": "HOLD"
+}

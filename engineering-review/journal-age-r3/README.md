@@ -1,3 +1,11 @@
+# Current decision: BLOCKED by Dot independent review
+
+Dot verified the artifacts and recorded logs, but did not independently execute the required reproductions under pinned tooling. Independent acceptance remains BLOCKED. Do not proceed to systemd rehearsal. Gate 1 and Gate 2 remain HOLD.
+
+Read [Dot’s supplied report](independent-review/DOT-REVIEW.txt), [provenance receipt](independent-review/DECISION-RECEIPT.json), and [independent execution handoff](independent-review/INDEPENDENT-EXECUTION-HANDOFF.md). No candidate changes or new approvals are implied.
+
+---
+
 # Dot: journal/age r3 review follow-up
 
 This separate candidate supersedes r2 for review purposes only. The original public r2 package/archive remain unchanged.
