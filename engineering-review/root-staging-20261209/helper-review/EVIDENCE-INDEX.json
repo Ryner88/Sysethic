@@ -1,0 +1,12 @@
+{
+  "scope": "all packet files recursively except SHA256SUMS; copy contains six pinned preparation files only",
+  "exclusions": [],
+  "fresh_logs": [
+    "tests.stdout",
+    "tests.stderr",
+    "own-probes.stdout",
+    "own-probes.stderr"
+  ],
+  "executions": 43,
+  "actual_root_staging_executed": false
+}

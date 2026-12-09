@@ -1,0 +1,54 @@
+[
+  {
+    "name": "tests",
+    "argv": [
+      "/usr/bin/python3.12",
+      "-I",
+      "-S",
+      "-B",
+      "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/staging-auth-independent-review-20261209-030000Z/test_checker.py"
+    ],
+    "env": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/nonexistent",
+      "LANG": "C.UTF-8",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "/tmp",
+    "exit": 0
+  },
+  {
+    "name": "atlas-checker-rejection",
+    "argv": [
+      "/usr/bin/python3.12",
+      "-I",
+      "-S",
+      "-B",
+      "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/staging-auth-independent-review-20261209-030000Z/authenticate_exact_r3.py"
+    ],
+    "env": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/nonexistent",
+      "LANG": "C.UTF-8",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "/tmp",
+    "exit": 1
+  },
+  {
+    "name": "sudo-n-availability",
+    "argv": [
+      "/usr/bin/sudo",
+      "-n",
+      "/usr/bin/true"
+    ],
+    "env": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/nonexistent",
+      "LANG": "C.UTF-8",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "/tmp",
+    "exit": 1
+  }
+]

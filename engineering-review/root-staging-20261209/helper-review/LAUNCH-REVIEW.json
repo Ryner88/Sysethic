@@ -1,0 +1,29 @@
+{
+  "bootstrap_sha256": "f1d81e7c102fcd717ed82ac00959ace59ff7ce3a5b04efe64272776bcff357e2",
+  "command_sha256": "1154c020442055f166e3e7f52a43374845e8f348a535beb3b915927bfe6cbd41",
+  "syntax_command": [
+    "/bin/bash",
+    "-n",
+    "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/staging-helper-independent-review-20261209-023000Z/PROPOSED-COMMAND.sh"
+  ],
+  "syntax_exit": 0,
+  "bootstrap_ast_parse": "PASS",
+  "heredoc_exactly_matches_bootstrap": true,
+  "tools_independently_measured": {
+    "/usr/bin/env": {
+      "sha256": "886e5fa8be716b03eeda48856e0f04493f2969fc148fb7812594ffac647fa050",
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0
+    },
+    "/usr/bin/sudo": {
+      "sha256": "6ae6665cc51295ea8aaba94a3377dafa563f950aafc6296c0704fb33401a31ff",
+      "mode": "0o4755",
+      "uid": 0,
+      "gid": 0
+    }
+  },
+  "sudo_or_bootstrap_executed": false,
+  "short_helper_not_created_by_reviewer": true,
+  "condition": "Exact reviewed bytes must be supplied by operator literal command; no direct workspace-path script execution"
+}

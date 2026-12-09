@@ -1,0 +1,40 @@
+test_actual_no_replace_keeps_both_entries (__main__.Staging.test_actual_no_replace_keeps_both_entries) ... ok
+test_capacity_uses_available_not_root_reserved_blocks (__main__.Staging.test_capacity_uses_available_not_root_reserved_blocks) ... ok
+test_cli_cannot_override_roots (__main__.Staging.test_cli_cannot_override_roots) ... ok
+test_created_directory_replacement_rejected (__main__.Staging.test_created_directory_replacement_rejected) ... ok
+test_cumulative_budget_cannot_reset_between_reads (__main__.Staging.test_cumulative_budget_cannot_reset_between_reads) ... ok
+test_cumulative_read_limit (__main__.Staging.test_cumulative_read_limit) ... ok
+test_cumulative_visit_limit (__main__.Staging.test_cumulative_visit_limit) ... ok
+test_exact_copy_and_modes_without_code_execution (__main__.Staging.test_exact_copy_and_modes_without_code_execution) ... ok
+test_existing_final_unchanged (__main__.Staging.test_existing_final_unchanged) ... ok
+test_existing_pending_rejected (__main__.Staging.test_existing_pending_rejected) ... ok
+test_expired_duration_rejected (__main__.Staging.test_expired_duration_rejected) ... ok
+test_extra_source_entry_rejected (__main__.Staging.test_extra_source_entry_rejected) ... ok
+test_fifo_source_rejected_without_blocking (__main__.Staging.test_fifo_source_rejected_without_blocking) ... ok
+test_final_symlink_never_followed (__main__.Staging.test_final_symlink_never_followed) ... ok
+test_fsync_failure_never_publishes (__main__.Staging.test_fsync_failure_never_publishes) ... ok
+test_insufficient_capacity_before_creation (__main__.Staging.test_insufficient_capacity_before_creation) ... ok
+test_measured_untrusted_source_root_mode (__main__.Staging.test_measured_untrusted_source_root_mode) ... ok
+test_missing_source_file_before_creation (__main__.Staging.test_missing_source_file_before_creation) ... ok
+test_modified_protected_artifact_rejects_before_publish (__main__.Staging.test_modified_protected_artifact_rejects_before_publish) ... ok
+test_mount_identity_mismatch_rejected (__main__.Staging.test_mount_identity_mismatch_rejected) ... ok
+test_new_stage_never_expands_allowed_scope (__main__.Staging.test_new_stage_never_expands_allowed_scope) ... ok
+test_parent_symlink_rejected_by_real_walk (__main__.Staging.test_parent_symlink_rejected_by_real_walk) ... ok
+test_post_publish_content_mutation_rejected (__main__.Staging.test_post_publish_content_mutation_rejected) ... ok
+test_post_publish_fsync_uncertain_rejected (__main__.Staging.test_post_publish_fsync_uncertain_rejected) ... ok
+test_rename_failure_retains_private_partial (__main__.Staging.test_rename_failure_retains_private_partial) ... ok
+test_source_hardlink_rejected (__main__.Staging.test_source_hardlink_rejected) ... ok
+test_symlink_source_rejected (__main__.Staging.test_symlink_source_rejected) ... ok
+test_total_content_limit (__main__.Staging.test_total_content_limit) ... ok
+test_traversal_path_rejected (__main__.Staging.test_traversal_path_rejected) ... ok
+test_unexpected_source_root_mode_rejected (__main__.Staging.test_unexpected_source_root_mode_rejected) ... ok
+test_untrusted_execution_environment_rejected (__main__.Staging.test_untrusted_execution_environment_rejected) ... ok
+test_wrong_manifest_before_creation (__main__.Staging.test_wrong_manifest_before_creation) ... ok
+test_wrong_source_hash_before_creation (__main__.Staging.test_wrong_source_hash_before_creation) ... ok
+test_wrong_source_mode_rejected (__main__.Staging.test_wrong_source_mode_rejected) ... ok
+test_zero_write_retains_private_partial (__main__.Staging.test_zero_write_retains_private_partial) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.268s
+
+OK

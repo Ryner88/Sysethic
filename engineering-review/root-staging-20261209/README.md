@@ -1,0 +1,13 @@
+# R3 engineering-storage gate satisfied; runtime remains unqualified
+
+The exact technically reviewed r3 candidate remains manifest 8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58. Its416-file root-owned engineering copy at /usr/local/lib/saaoe/manual-qualification/coordinated-workflow-gate-readiness-r3-20261209 has passed the separately authored two-pass read-only checker. The separate reviewer reconciled the returned identity/counts/resource bounds and satisfied the present-state engineering-storage evidence gate. This is operator-run reviewer-authored authentication, not reviewer-controlled root execution or a detached signature.
+
+Read independent-disposition/REPORT.md and MILESTONE-STATUS.json. The packet retains exact helper preparation, separate helper review43 mapped-owner executions, reviewer-authored checker10 executions, operator root results and supplemental independent disposition. Candidate technical953-test execution and historical59 root passes remain separate evidence; they are not rerun by this packet.
+
+Current controls:415 components/416 total files, root:root0700 directories/0600 files, manifest/hash namespace checks, two hash passes, no candidate execution or services. The creator's durable no-replace assertion is historical; a read-only recheck does not replay that transaction or establish atomic/power-loss consistency. Original candidate and archives remain unchanged.
+
+Next is a NEW separately sealed nonproduction rehearsal artifact with complete path/unit/schema/hash derivation, real synthetic fixtures, explicit rehearsal-only authorization and independent review. The source still binds old R2 runtime paths and production units. Do not alias/populate those paths, modify sealed r3, run native entries from the new engineering copy, or invent production implementation/runtime acceptance records to bypass first-rehearsal circularity. See independent-disposition/REPORT.md for the seven concrete acceptance constraints.
+
+No runtime execution is authorized. After the exact derived package and command are independently reviewed, seek separate operator permission for synthetic transient units; actual evidence needs a new independent runtime decision. Fresh production preflight, production attestation approval, Gate1 capture, Gate2 transport, restore and scheduling remain separate. Both production gates HOLD.
+
+This publication copies only manifest-indexed preparation/review files and the named operator receipts. Source preparation scratch cache was preserved elsewhere and is excluded. No production DB, credentials, network/B2, services or staging mutation occurred while consolidating these workspace artifacts.

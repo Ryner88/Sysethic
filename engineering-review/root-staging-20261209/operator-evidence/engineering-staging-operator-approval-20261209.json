@@ -1,0 +1,15 @@
+{
+  "user_statement": "yes",
+  "authorized_scope": "create only the separately reviewed root-owned r3 engineering staging copy",
+  "target": "/usr/local/lib/saaoe/manual-qualification/coordinated-workflow-gate-readiness-r3-20261209",
+  "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+  "helper_sha256": "38ee6ea3325b6f2fb08d054f56cbed8de462624abcbb59273270d2b107a6eaa4",
+  "reviewed_command_sha256": "1154c020442055f166e3e7f52a43374845e8f348a535beb3b915927bfe6cbd41",
+  "attempt_result": "sudo password required; helper not executed",
+  "staging_created": false,
+  "production_authorized": false,
+  "systemd_authorized": false,
+  "gate_1": "HOLD",
+  "gate_2": "HOLD",
+  "recorded_at_utc": "2026-12-09T17:28:09.170157+00:00"
+}

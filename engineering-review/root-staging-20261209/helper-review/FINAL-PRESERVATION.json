@@ -1,0 +1,11 @@
+{
+  "preparation_indexed_files_unchanged": true,
+  "preparation_manifest_unchanged": true,
+  "final_exact_preparation_namespace": true,
+  "initial_unindexed_files": [
+    "__pycache__/stage_r3.cpython-312.pyc"
+  ],
+  "cache_disposition": "Parent reports moving its diagnostic-generated cache to separate scratch; rechecked cache absent from preparation, exact namespace now matches. No indexed byte changed.",
+  "candidate_all415_files_unchanged": true,
+  "candidate_manifest_unchanged": true
+}

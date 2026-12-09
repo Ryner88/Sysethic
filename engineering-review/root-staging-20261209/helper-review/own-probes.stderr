@@ -1,0 +1,13 @@
+test_actual_source_collect_only (__main__.Independent.test_actual_source_collect_only) ... ok
+test_real_trusted_chain_rejects_tmp_write_permissions (__main__.Independent.test_real_trusted_chain_rejects_tmp_write_permissions) ... ok
+test_unmapped_root_requirement_rejects_atlas_before_walk (__main__.Independent.test_unmapped_root_requirement_rejects_atlas_before_walk) ... ok
+test_actual_preserve_read_and_complete_copy (__main__.OwnFixture.test_actual_preserve_read_and_complete_copy) ... ok
+test_bad_preservation_pin_prevents_any_destination (__main__.OwnFixture.test_bad_preservation_pin_prevents_any_destination) ... ok
+test_fsync_failure_retains_pending_without_fd_leak (__main__.OwnFixture.test_fsync_failure_retains_pending_without_fd_leak) ... ok
+test_partial_write_loop_completes (__main__.OwnFixture.test_partial_write_loop_completes) ... ok
+test_post_publication_preservation_change_is_hold (__main__.OwnFixture.test_post_publication_preservation_change_is_hold) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.449s
+
+OK

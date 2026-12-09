@@ -1,7 +1,7 @@
-# SysEthic review evidence
+# SysEthic gate-readiness evidence
 
-Current candidate: journal/age r3, manifest `8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58`.
+Current r3 candidate: manifest `8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58`.
 
-[Current scoped technical review and next gates](journal-age-r3/README.md). A separate AI reviewer independently ran953 tests, zero failures/skips, and approved technical implementation only. Actual independent root/UID transitions and systemd runtime remain untested. Root staging and all operational approvals remain separate. Gate1 and Gate2 remain HOLD.
+[Technical review](journal-age-r3/README.md): separate AI953-test run passed without failures/skips. [Root-owned engineering storage](root-staging-20261209/README.md): operator-run, reviewer-authored two-pass verification reconciled by separate reviewer. Historical59 privileged passes remain separate.
 
-[Original Dot/r2 handoff](dot-review-20261208/START-HERE.md) and both original candidate archives are historical artifacts, preserved unchanged. Dot’s later r3 blocked review is retained under journal-age-r3/independent-review/. The newer reviewer’s report does not rewrite Dot’s decision or grant human/production authority.
+Next engineering work: separately derived/sealed nonproduction rehearsal package, exact path/unit/authorization bindings and independent review. No systemd rehearsal, installation, production attestation/capture/transport, restore or scheduling authorized. Gate1 and Gate2 remain HOLD. All older candidate archives and reviews remain unchanged.

@@ -1,0 +1,56 @@
+{
+  "reviewer": "independent_r3_reviewer, delegated AI technical reviewer, separate from implementer, same VPS environment",
+  "decision": "READ_ONLY_EXACT_R3_CHECKER_READY_FOR_OPERATOR_EXECUTION",
+  "checker_sha256": "78296009ab97d5d0912a8617a57703d3204db0897191494a891f32b2a524f846",
+  "original_checker_sha256": "8bac8eeb4e1f18b07870559bc368a131aae66dfbbf37499b757a841f6aa07b5a",
+  "bootstrap_sha256": "2b92a0a6703221297320d3606f0674060b2b4d64df33e3e8cce3a27e16c3d98d",
+  "proposed_command_sha256": "21de3956f44e1854f97ada3f2e08154072183b46370bc36b009a12618486e449",
+  "tools": {
+    "/usr/bin/python3.12": {
+      "sha256": "6aadb2fdb67d93edade833a074619e6be6b060d25ef47b0cebb6f0aa952bd410",
+      "mode": "0o755"
+    },
+    "/usr/bin/env": {
+      "sha256": "886e5fa8be716b03eeda48856e0f04493f2969fc148fb7812594ffac647fa050",
+      "mode": "0o755"
+    },
+    "/usr/bin/sudo": {
+      "sha256": "6ae6665cc51295ea8aaba94a3377dafa563f950aafc6296c0704fb33401a31ff",
+      "mode": "0o4755"
+    }
+  },
+  "checker_test_executions": 10,
+  "test_failures": 0,
+  "test_errors": 0,
+  "test_skips": 0,
+  "actual_root_authentication_executed": false,
+  "root_staging_independently_authenticated": false,
+  "sudo_noninteractive_available": false,
+  "sudo_probe_exit": 1,
+  "sudo_probe_reason": "sudo: a password is required",
+  "operator_staging_success": "reported by operator; not independently observed here",
+  "candidate_all_indexed_files_unchanged": true,
+  "staging_modified": false,
+  "units_started": 0,
+  "network_b2": 0,
+  "production_access": 0,
+  "runtime_rehearsal_ready": false,
+  "runtime_blockers": [
+    "No independently controlled root observation yet; use sealed checker operator-run if root cannot be delegated",
+    "Accepted bytes retain old R2 STAGE and fixed production paths/units; require separate derived sealed nonproduction rehearsal artifact and independent review/authorization"
+  ],
+  "checker_limits": {
+    "read_bytes": 167772160,
+    "component_bytes": 67108864,
+    "file_bytes": 8388608,
+    "visits": 65536,
+    "namespace_entries_per_pass": 4096,
+    "depth": 16,
+    "checked_seconds": 240
+  },
+  "syntax_only_checks": {
+    "bootstrap_ast": "PASS",
+    "bash_n_exit": 0,
+    "root_command_executed": false
+  }
+}

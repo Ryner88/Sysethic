@@ -1,0 +1,13 @@
+{
+  "scope": "operator-run independently authored read-only authentication; not reviewer-controlled root execution",
+  "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+  "authenticated_engineering_path": "/usr/local/lib/saaoe/manual-qualification/coordinated-workflow-gate-readiness-r3-20261209",
+  "operator_result_sha256": "d6d58b01b9daf51edf77fdc505527e2b805cfe021d9bdf90f116f8ca0dfdbfa5",
+  "checker_sha256": "78296009ab97d5d0912a8617a57703d3204db0897191494a891f32b2a524f846",
+  "two_pass_components": 415,
+  "total_files": 416,
+  "runtime_installed": false,
+  "sandbox_execution_authorized": false,
+  "gate_1": "HOLD",
+  "gate_2": "HOLD"
+}

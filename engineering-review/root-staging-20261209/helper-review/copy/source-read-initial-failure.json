@@ -1,0 +1,10 @@
+{
+  "scope": "preserved author diagnostic observation from initial source-only check",
+  "result": "REJECTED_BEFORE_STAGING",
+  "reason": "directory_metadata",
+  "measured_source_root_mode": "0o775",
+  "original_assumption": "0o700",
+  "correction": "accept exact measured untrusted source root metadata while authenticating every byte against independently reviewed manifest; root destination policy unchanged",
+  "source_modified": false,
+  "root_staging_created": false
+}

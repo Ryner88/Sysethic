@@ -1,0 +1,15 @@
+test_bad_hash_rejected (__main__.Fixtures.test_bad_hash_rejected) ... ok
+test_deadline_rejects (__main__.Fixtures.test_deadline_rejects) ... ok
+test_extra_entry_rejected (__main__.Fixtures.test_extra_entry_rejected) ... ok
+test_mutation_between_read_passes_rejected (__main__.Fixtures.test_mutation_between_read_passes_rejected) ... ok
+test_read_error_closes_descriptors (__main__.Fixtures.test_read_error_closes_descriptors) ... ok
+test_symlink_rejected (__main__.Fixtures.test_symlink_rejected) ... ok
+test_valid_two_pass_read_only (__main__.Fixtures.test_valid_two_pass_read_only) ... ok
+test_wrong_file_mode (__main__.Fixtures.test_wrong_file_mode) ... ok
+test_real_root_policy_blocks_atlas (__main__.Policy.test_real_root_policy_blocks_atlas) ... ok
+test_real_trusted_walk_rejects_tmp (__main__.Policy.test_real_trusted_walk_rejects_tmp) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.657s
+
+OK

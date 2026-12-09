@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/usr/bin/python3.12",
+    "-I",
+    "-S",
+    "-B",
+    "/home/atlas/apps/Sysethic/engineering-evidence/gate-recovery-20261208/staging-helper-independent-review-20261209-023000Z/own_probes.py"
+  ],
+  "cwd": "/tmp",
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "HOME": "/nonexistent",
+    "LANG": "C.UTF-8",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "exit": 0
+}

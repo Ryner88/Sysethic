@@ -1,0 +1,27 @@
+{
+  "atomic_consistency": false,
+  "b2_requests": 0,
+  "candidate_executed": false,
+  "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+  "capacity_precheck": {
+    "available_bytes": 4687278080,
+    "maximum_estimated_staging_allocation": 15138816,
+    "reserve_bytes": 1998771405
+  },
+  "component_files": 415,
+  "durable_no_replace_publication": true,
+  "gate_1": "HOLD",
+  "gate_2": "HOLD",
+  "path": "/usr/local/lib/saaoe/manual-qualification/coordinated-workflow-gate-readiness-r3-20261209",
+  "permissions": "root:root directories0700 files0600 no_symlinks",
+  "production_attestation_created": false,
+  "production_authorization_created": false,
+  "production_operations": 0,
+  "protected_artifacts_unchanged": true,
+  "root_staging_authenticated": true,
+  "runtime_installed": false,
+  "services_started": 0,
+  "status": "ROOT_ENGINEERING_STAGING_VERIFIED",
+  "tests_executed": 0,
+  "total_files": 416
+}

@@ -1,0 +1,21 @@
+{
+  "atomic_consistency": false,
+  "b2_requests": 0,
+  "candidate_executed": false,
+  "candidate_manifest": "8f697096530cb4ab80188929e75976220b0223048d8521e77f9dc54926421b58",
+  "component_bytes": 5706344,
+  "component_files": 415,
+  "gate_1": "HOLD",
+  "gate_2": "HOLD",
+  "path": "/usr/local/lib/saaoe/manual-qualification/coordinated-workflow-gate-readiness-r3-20261209",
+  "production_operations": 0,
+  "read_bytes": 11667454,
+  "read_passes": 2,
+  "reviewer_controlled_root_execution": false,
+  "root_staging_authenticated": true,
+  "services_started": 0,
+  "status": "EXACT_R3_ENGINEERING_STORAGE_AUTHENTICATED",
+  "total_files": 416,
+  "visits": 3552,
+  "writes": 0
+}

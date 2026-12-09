@@ -1,0 +1,10 @@
+{
+  "status": "SOURCE_ONLY_READ_CHECK_PASS",
+  "files": 416,
+  "content_bytes": 5751734,
+  "cumulative_read_bytes": 5833787,
+  "cumulative_visits": 1778,
+  "source_root_mode": "0o775; untrusted data input authenticated by manifest",
+  "root_staging_created": false,
+  "candidate_executed": false
+}
